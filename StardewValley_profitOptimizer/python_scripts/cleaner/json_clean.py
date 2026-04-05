@@ -1,0 +1,370 @@
+import json
+import os
+import re
+from typing import List, Dict, Any, Union
+
+
+class DataCleaner:
+    def __init__(self, data: Dict[str, Any]):
+        self.data = data
+
+    # ---------- Helpers ---------- #
+    @staticmethod
+    def parse_duration(duration_str: str) -> int:
+        '''For buff duration, processing time'''
+        duration_str = duration_str.lower()
+        
+        day_match = re.findall(r'(\d+)\s*(d|day|days)', duration_str)
+        if day_match:
+            days = max(int(match[0]) for match in day_match) #Mention in data - max
+            return days * 24 * 60
+
+        hour_match = re.findall(r'(\d+)\s*(h|hour|hours)', duration_str)
+        if hour_match:
+            hours = int(hour_match[0][0])
+            return hours * 60
+
+        minute_match = re.findall(r'(\d+)\s*m', duration_str)
+        minutes = int(minute_match[0]) if minute_match else 0
+
+        second_match = re.findall(r'(\d+)\s*s', duration_str)
+        seconds = int(second_match[0]) if second_match else 0
+
+        return minutes + (seconds / 60)
+    
+    @staticmethod
+    def _to_snake_case(key):
+        if not isinstance(key, str):
+            return key
+        
+        # Replace spaces, hyphens, and special chars with underscores
+        key = re.sub(r'[\s\-\.]+', '_', key)
+        # Add underscore before uppercase letters (for camelCase)
+        key = re.sub(r'([a-z0-9])([A-Z])', r'\1_\2', key)
+        # Convert to lowercase and remove leading/trailing underscores
+        key = key.lower().strip('_')
+        # Remove consecutive underscores
+        key = re.sub(r'_+', '_', key)
+        return key
+
+
+    @staticmethod
+    def to_int(val: str) -> Union[int, List[int], tuple, dict, None]:
+        if not val or not isinstance(val, str):
+            return val
+        
+        val = val.strip()
+        low = val.lower()
+
+        # Handle invalids
+        if "not sold" in low or "n/a" in low:
+            return None
+        
+        match = re.search(r'data-sort-value="?(\d+)"?', val)
+        if match:
+            return int(match.group(1))
+        
+        formula_pattern = r'^\s*(\d+(?:\.\d+)?)\s*[×x*]\s*([A-Za-z ]+)(?:\s*\+\s*(\d+))?\s*$'
+        match_formula = re.match(formula_pattern, val, flags=re.IGNORECASE)
+        if match_formula:
+            return {
+                "multiplier": float(match_formula.group(1)),
+                "base": match_formula.group(2).strip(),
+                "bonus": int(match_formula.group(3)) if match_formula.group(3) else 0,
+                "raw": val
+            }
+        
+        if "-" in val:
+            nums = re.findall(r'\d+', val.replace(",", ""))
+            if len(nums) == 2:
+                return int(nums[0]), int(nums[1])
+            
+        if "," in val:
+            nums = re.findall(r'\d+', val.replace(",", " "))
+            return [int(n) for n in nums]
+        
+        return None
+
+    @staticmethod
+    def clean_buffs(buff_str: str) -> Union[List[Dict[str, Any]], None]:
+        if not buff_str or buff_str.lower() in ["n/a", "na", ""]:
+            return None
+        buffs = []
+        for match in re.finditer(r'([A-Za-z\s]+)\s*\(\+?(-?\d+)\)', buff_str):
+            buffs.append({
+                "type": match.group(1).strip().lower(),
+                "value": int(match.group(2))
+            })
+        return buffs or None
+
+    # ---------- Cleaning Methods ---------- #
+    
+    def delete_keys(self, keys: List[str]) -> None:
+        for name, info in self.data.items():
+            for key in keys:
+                info.pop(key, None)
+
+    def convert_int(self, keys: List[str]) -> None:
+        """Convert top-level fields to int/list/range."""
+        for name, info in self.data.items():
+            for key in keys:
+                if key in info:
+                    info[key] = self.to_int(info[key])
+
+    
+    def keys_to_snake_case_inplace(self):
+        """
+        Convert all dictionary keys to lowercase snake_case using BFS.
+        """
+        from collections import deque
+        queue = deque([self.data])
+        
+        while queue:
+            current = queue.popleft()
+            
+            if isinstance(current, dict):
+                keys = list(current.keys())
+                for key in keys:
+                    value = current[key]
+                    snake_key = self._to_snake_case(key)
+                    
+                    if snake_key != key:
+                        current[snake_key] = value
+                        del current[key]
+                    
+                    # Add nested structures to queue
+                    if isinstance(value, (dict, list)):
+                        queue.append(value)
+            
+            elif isinstance(current, list):
+                for item in current:
+                    if isinstance(item, (dict, list)):
+                        queue.append(item)
+
+    def convert_nested(self, file_name: str) -> None:
+        for name, info in self.data.items():
+
+            # ---------- Seeds ----------
+            if file_name == "seeds":
+                info.pop("null", None)
+
+                shops = info.get("Purchase Prices", {})
+                for shop, price in shops.items():
+                    shops[shop] = self.to_int(price)
+
+            # ---------- Crops ----------
+            if file_name == "crops":
+                for key in ["Energy", "Health"]:
+                    if key in info and isinstance(info[key], str) and info[key].lower() == "inedible":
+                        info[key] = None
+
+            # ---------- Goods ----------
+            if file_name == "goods":
+                # Processing Time
+                if "Processing Time" in info:
+                    info["Processing Time"] = self.parse_duration(info["Processing Time"])
+
+                # Sell Price
+                if "Sell Price" in info:
+                    info["Sell Price"] = self.to_int(info["Sell Price"])
+
+                # Source
+                if "Source" in info:
+                    val = info["Source"]
+                    info["Source"] = [part.strip() for part in val.split("\u2022") if part.strip()]
+
+                # Ingredients
+                if "Ingredients" in info:
+                    info["Ingredients"] = self._parse_ingredients(info["Ingredients"])
+
+                # Buffs
+                info["Buff(s)"] = self.clean_buffs(info.get("Buff(s)"))
+                info["Buff Duration"] = self._parse_buff_durations(info.get("Buff Duration"))
+
+                # Aged Price
+                aged_prices = info.get("Aged Price", {})
+                for quality, details in aged_prices.items():
+                    # Price
+                    if "price" in details:
+                        details["price"] = self.to_int(details["price"])
+
+                    # Aged days
+                    aged_str = details.get("aged")
+                    if aged_str:
+                        details["aged_days"] = self.parse_duration(aged_str)
+                        details.pop("aged", None)
+
+                    # Total days
+                    total_str = details.get("total")
+                    if total_str:
+                        details["total_aged_days"] = self.parse_duration(total_str)
+                        details.pop("total", None)
+
+            # ---------- Tools ----------
+            if file_name == "tools":
+                if "Sell Price" in info:
+                    match = re.search(r'\d+', str(info["Sell Price"]))
+                    info["Sell Price"] = int(match.group()) if match else None
+
+                if "Ingredients" in info:
+                    print("Raw:", info["Ingredients"])
+                    info["Ingredients"] = self._parse_ingredients(info["Ingredients"])
+
+                if "Recipe Source" in info:
+                    info["Recipe Source"] = self._parse_recipe_sources(info["Recipe Source"])
+
+
+    def season_list(self) -> None:
+        """Normalize seasons into lists and expand 'All'."""
+        season_order = {"Spring": 0, "Summer": 1, "Fall": 2, "Winter": 3}
+        for _, crop_info in self.data.items():
+            season_val = crop_info.get("Season")
+            if not season_val:
+                continue
+            if season_val.lower() == "all":
+                crop_info["Season"] = list(season_order.keys())
+            else:
+                seasons = re.split(r'[•,]', season_val)
+                seasons = [s.strip().capitalize() for s in seasons if s.strip()]
+                crop_info["Season"] = sorted(seasons, key=lambda s: season_order.get(s, 99))
+
+    def recipe_standard(self) -> None: 
+        """Standardize recipe fields: sources, ingredients, buffs, durations, time."""
+        for crop, crop_info in self.data.items(): #the _ can also be used so it shows that variable wont be use (keep in mind)
+            recipes = crop_info.get("Recipes", {})
+            for name, recipe_info in recipes.items():
+                recipe_info.pop("Image", None)
+                recipe_info.pop("Description", None)
+                # Recipe sources
+                if "Recipe Source(s)" in recipe_info:
+                    recipe_info["Recipe Source(s)"] = self._parse_recipe_sources(recipe_info["Recipe Source(s)"])
+
+                # Ingredients
+                ingredients = recipe_info.get("Ingredients") or recipe_info.get("Ingredient")
+                if ingredients is not None:
+                    print("Raw Ingredients:", ingredients)
+                    recipe_info["Ingredients"] = self._parse_ingredients(ingredients)
+                    # Remove "Ingredient" key if it exists and is different from "Ingredients"
+                    if "Ingredient" in recipe_info and "Ingredient" != "Ingredients":
+                        recipe_info.pop("Ingredient")
+
+                # Sell price
+                if "Sell price" in recipe_info:
+                    recipe_info["Sell price"] = self.to_int(recipe_info["Sell price"])
+
+                # Buffs
+                recipe_info["Buff(s)"] = self.clean_buffs(recipe_info.get("Buff(s)"))
+                # Buff durations
+                recipe_info["Buff Duration"] = self._parse_buff_durations(recipe_info.get("Buff Duration"))
+                # Time
+                if "Time" in recipe_info and "Ready the next morning" in recipe_info["Time"]:
+                    recipe_info["Time"] = 24 * 60
+
+    def _parse_recipe_sources(self, source_txt: str) -> List[Dict[str, Any]]:
+        sources = []
+
+        mail_match = re.match(r'^(.*?)\s*\(Mail\s*-\s*(\d+)\+?\s*\)', source_txt)
+        if mail_match:
+            sources.append({
+                "type": "mail", 
+                "villager": mail_match.group(1).strip(),
+                "hearts": int(mail_match.group(2))
+            })
+
+        level_match = re.match(r'^(.*?)\s*(?:\(?Level\s*[-]?\s*(\d+)\+?\)?)$', source_txt)
+        if level_match:
+            sources.append({
+                "type": "level", 
+                "skill": level_match.group(1).strip(), 
+                "level": int(level_match.group(2))
+            })
+        
+        tv_match = re.match(r'^(The Queen of Sauce)\s+(\d+)\s+(\w+),\s+Year\s+(\d+)', source_txt)
+        if tv_match:
+            sources.append({
+                "type": "tv", 
+                "source": tv_match.group(1), 
+                "day": int(tv_match.group(2)),
+                "season": tv_match.group(3).lower(),
+                "year": int(tv_match.group(4))
+            })
+
+        shop_match = re.search(r'(Stardrop Saloon).*?data-sort-value="(\d+)"', source_txt)
+        if shop_match:
+            sources.append({
+                "type": "shop",
+                "shop": shop_match.group(1),
+                "price": int(shop_match.group(2))
+            })
+        else:
+            shop_match2 = re.match(r'^(.*?)\s+(\d+)g$', source_txt)
+            if shop_match2:
+                sources.append({
+                    "type": "shop", 
+                    "shop": shop_match2.group(1).strip(), 
+                    "price": int(shop_match2.group(2))
+                })
+        
+        return sources
+
+    def _parse_ingredients(self, ingredients) -> Dict[str, int]: 
+        """Convert ingredient list to dict {item: qty}.""" 
+        result = {}
+    
+        if isinstance(ingredients, str):
+            # Parse string like "Slime (50) Hardwood (20) Gold Bar (1)"
+            matches = re.findall(r'([^()]+?)\((\d+)\)', ingredients)
+            for item_name, quantity in matches:
+                result[item_name.strip()] = result.get(item_name.strip(), 0) + int(quantity)
+        
+        elif isinstance(ingredients, list):
+            # Handle list format (if you ever have it)
+            for ingredient_string in ingredients:
+                matches = re.findall(r'([^()]+?)\((\d+)\)', ingredient_string)
+                for item_name, quantity in matches:
+                    result[item_name.strip()] = result.get(item_name.strip(), 0) + int(quantity)
+        
+        return result
+
+
+    def _parse_buff_durations(self, buff_dur: str) -> Union[List[Dict[str, Any]], None]:
+        if not buff_dur or buff_dur.lower() in ["n/a", "na", ""]:
+            return None
+        durations = []
+        for match in re.finditer(r'(\d+m\s*\d*s?)\s*\((.*?)\)?', buff_dur):
+            dur_str = match.group(1).strip()
+            buff_name = match.group(2).strip().lower() if match.group(2) else None
+            durations.append({
+                "buff": buff_name,
+                "duration": self.parse_duration(dur_str)
+            })
+        return durations or None
+    
+    #to lower standard and snake
+    
+
+    def run_all(self, name: str) -> Dict[str, Any]:
+        if name == "crops":
+            self.convert_int(["XP", "Growth Time"]) 
+            self.convert_nested(name)
+            self.season_list()
+            self.recipe_standard()
+            self.keys_to_snake_case_inplace()
+            return self.data
+        if name == "seeds":
+            self.delete_keys(["null"])
+            self.convert_int(["Growth Time", "Sell Price"]) 
+            self.convert_nested(name)
+            self.season_list()
+            self.keys_to_snake_case_inplace()
+            return self.data
+        if name == "tools":
+            self.convert_nested(name)
+            self.keys_to_snake_case_inplace()
+            return self.data
+        if name == "goods":
+            self.convert_nested(name)
+            self.keys_to_snake_case_inplace()
+            return self.data
+    
+        

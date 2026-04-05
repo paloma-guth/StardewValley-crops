@@ -1,0 +1,2367 @@
+{
+  "aged_roe": {
+    "source": [
+      "Artisan Goods"
+    ],
+    "energy": {
+      "normal": 100
+    },
+    "health": {
+      "normal": 45
+    },
+    "sell_prices": {
+      "base": {},
+      "artisan(+40%)": {}
+    },
+    "equipment": "Preserves Jar",
+    "processing_time": 5760,
+    "ingredients": {
+      "roe": 1
+    },
+    "villager_reactions": {
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "15 Aged Roe are one of the options for the Fish Farmer's Bundle in the Pantry (Remixed)."
+    },
+    "quests": {
+      "text": "Aged Roe is not used in any quests."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "beer": {
+    "source": [
+      "Artisan Goods The Saloon Ginger Island Resort"
+    ],
+    "buff(s)": null,
+    "buff_duration": null,
+    "energy": {
+      "normal": 50,
+      "silver": 70,
+      "gold": 90,
+      "iridium": 130
+    },
+    "health": {
+      "normal": 22,
+      "silver": 31,
+      "gold": 40,
+      "iridium": 58
+    },
+    "sell_prices": {
+      "base": {
+        "beer": {
+          "normal": 200,
+          "silver": 250,
+          "gold": 300,
+          "iridium": 400
+        }
+      },
+      "artisan(+40%)": {
+        "beer": {
+          "normal": 280,
+          "silver": 350,
+          "gold": 420,
+          "iridium": 560
+        }
+      }
+    },
+    "equipment": "Keg",
+    "processing_time": 1740,
+    "ingredients": {
+      "wheat": 1
+    },
+    "aged_price": {
+      "normal_quality": {
+        "price": null
+      },
+      "silver_quality(x_1_25)": {
+        "price": null,
+        "aged_days": 10080
+      },
+      "gold_quality(x_1_5)": {
+        "price": null,
+        "aged_days": 10080,
+        "total_aged_days": 20160
+      },
+      "iridium_quality(x_2)": {
+        "price": null,
+        "aged_days": 20160,
+        "total_aged_days": 40320
+      }
+    },
+    "villager_reactions": {
+      "love": [
+        "Pam",
+        "Shane"
+      ],
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Leo",
+        "Penny",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Beer is not used in any bundles."
+    },
+    "quests": {
+      "text": "Beer is not used in any quests."
+    }
+  },
+  "caviar": {
+    "source": [
+      "Artisan Goods"
+    ],
+    "energy": {
+      "normal": 175
+    },
+    "health": {
+      "normal": 78
+    },
+    "sell_prices": {
+      "base": {
+        "caviar": {
+          "normal": 500
+        }
+      },
+      "artisan(+40%)": {
+        "caviar": {
+          "normal": 700
+        }
+      }
+    },
+    "equipment": "Preserves Jar",
+    "processing_time": 5760,
+    "ingredients": {
+      "sturgeon_roe": 1
+    },
+    "villager_reactions": {
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Caviar is an option for the The Missing Bundle in the abandoned JojaMart."
+    },
+    "quests": {
+      "text": "Caviar is not used in any quests."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "cheese": {
+    "source": [
+      "Artisan Goods",
+      "Desert Trader",
+      "Cat"
+    ],
+    "energy": {
+      "normal": 125,
+      "silver": 175,
+      "gold": 225,
+      "iridium": 325
+    },
+    "health": {
+      "normal": 56,
+      "silver": 78,
+      "gold": 101,
+      "iridium": 146
+    },
+    "sell_prices": {
+      "base": {
+        "cheese": {
+          "normal": 230,
+          "silver": 287,
+          "gold": 345,
+          "iridium": 460
+        }
+      },
+      "rancher(+20%)": {
+        "cheese": {
+          "normal": 276,
+          "silver": 344,
+          "gold": 414,
+          "iridium": 552
+        }
+      },
+      "artisan(+40%)": {
+        "cheese": {
+          "normal": 322,
+          "silver": 401,
+          "gold": 483,
+          "iridium": 644
+        }
+      }
+    },
+    "equipment": "Cheese Press",
+    "processing_time": 180,
+    "ingredients": {
+      "milk": 1,
+      "or_large_milk": 1
+    },
+    "aged_price": {
+      "normal_quality": {
+        "price": null
+      },
+      "silver_quality(x_1_25)": {
+        "price": null,
+        "aged_days": 4320
+      },
+      "gold_quality(x_1_5)": {
+        "price": null,
+        "aged_days": 5760,
+        "total_aged_days": 10080
+      },
+      "iridium_quality(x_2)": {
+        "price": null,
+        "aged_days": 10080,
+        "total_aged_days": 20160
+      }
+    },
+    "villager_reactions": {
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "dislike": [
+        "Harvey"
+      ],
+      "hate": [
+        "Jas",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Cheese is an option for the Artisan Bundle in the Pantry."
+    },
+    "quests": {
+      "text": "Cheese is not used in any quests."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "cloth": {
+    "source": [
+      "Artisan Goods Recycling Mummy Desert Trader Traveling Cart"
+    ],
+    "sell_prices": {
+      "base": {
+        "cloth": {
+          "normal": 470
+        }
+      },
+      "rancher(+20%)": {
+        "cloth": {
+          "normal": 564
+        }
+      },
+      "artisan(+40%)": {
+        "cloth": {
+          "normal": 658
+        }
+      }
+    },
+    "equipment": "Loom",
+    "processing_time": 240,
+    "ingredients": {
+      "wool": 1
+    },
+    "villager_reactions": {
+      "love": [
+        "Emily"
+      ],
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Cloth is an option for the Artisan Bundle in the Pantry."
+    },
+    "quests": {
+      "text": "Cloth is not used in any quests."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "coffee": {
+    "source": [
+      "Keg",
+      "The Saloon",
+      "SquidFest festival",
+      "Desert Festival",
+      "Mystery Box",
+      "Coffee Maker"
+    ],
+    "buff(s)": [
+      {
+        "type": "speed",
+        "value": 1
+      }
+    ],
+    "buff_duration": null,
+    "energy": {
+      "normal": 3
+    },
+    "health": {
+      "normal": 1
+    },
+    "sell_price": 150,
+    "equipment": "Keg",
+    "processing_time": 120,
+    "ingredients": {
+      "coffee_bean": 5
+    },
+    "villager_reactions": {
+      "love": [
+        "Harvey"
+      ],
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "neutral": [
+        "Leo"
+      ],
+      "hate": [
+        "Jas",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Coffee is not used in any bundles."
+    },
+    "quests": {
+      "text": "Coffee is not used in any quests."
+    }
+  },
+  "dinosaur_mayonnaise": {
+    "source": [
+      "Artisan Goods"
+    ],
+    "energy": {
+      "normal": 125
+    },
+    "health": {
+      "normal": 56
+    },
+    "sell_prices": {
+      "base": {
+        "dinosaur_mayonnaise": {
+          "normal": 800
+        }
+      },
+      "rancher(+20%)": {
+        "dinosaur_mayonnaise": {
+          "normal": 960
+        }
+      },
+      "artisan(+40%)": {
+        "null": {
+          "null": null
+        }
+      }
+    },
+    "equipment": "Mayonnaise Machine",
+    "processing_time": 180,
+    "ingredients": {
+      "dinosaur_egg": 1
+    },
+    "villager_reactions": {
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Dinosaur Mayonnaise is an option for The Missing Bundle in the abandoned JojaMart."
+    },
+    "quests": {
+      "text": "Dinosaur Mayonnaise is not used in any quests."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "dried_fruit": {
+    "source": [
+      "Artisan Goods"
+    ],
+    "sell_price": {
+      "multiplier": 7.5,
+      "base": "Fruit Base Price",
+      "bonus": 25,
+      "raw": "7.5 × Fruit Base Price + 25"
+    },
+    "equipment": "Dehydrator",
+    "processing_time": 1440,
+    "ingredients": {
+      "any_fruit_except_grapes": 5
+    },
+    "villager_reactions": {
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Dried Fruit is not used in any Bundles."
+    },
+    "quests": {
+      "items": [
+        "One Dried Fruit is requested by the Raccoon at the Giant Stump as part of his second request. It may also be requested as part of any request starting with the sixth."
+      ]
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "dried_mushrooms": {
+    "source": [
+      "Artisan Goods"
+    ],
+    "sell_price": null,
+    "equipment": "Dehydrator",
+    "processing_time": 1440,
+    "ingredients": {
+      "any_positive_energy_mushrooms": 5
+    },
+    "villager_reactions": {
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Dried Mushrooms are not used in any bundles."
+    },
+    "quests": {
+      "text": "One Dried Mushrooms is requested by the Raccoon at the Giant Stump as part of his third request. It may also be requested as part of any request starting with the sixth."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "duck_mayonnaise": {
+    "source": [
+      "Artisan Goods"
+    ],
+    "energy": {
+      "normal": 75
+    },
+    "health": {
+      "normal": 33
+    },
+    "sell_prices": {
+      "base": {
+        "duck_mayonnaise": {
+          "normal": 375
+        }
+      },
+      "rancher(+20%)": {
+        "duck_mayonnaise": {
+          "normal": 450
+        }
+      },
+      "artisan(+40%)": {
+        "duck_mayonnaise": {
+          "normal": 525
+        }
+      }
+    },
+    "equipment": "Mayonnaise Machine",
+    "processing_time": 180,
+    "ingredients": {
+      "duck_egg": 1
+    },
+    "villager_reactions": {
+      "like": [
+        "Abigail",
+        "Alex",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "dislike": [
+        "Caroline"
+      ],
+      "hate": [
+        "Jas",
+        "Sam",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Duck Mayonnaise is not used in any bundles."
+    },
+    "quests": {
+      "text": "Duck Mayonnaise is not used in any quests."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "goat_cheese": {
+    "source": [
+      "Artisan Goods"
+    ],
+    "energy": {
+      "normal": 125,
+      "silver": 175,
+      "gold": 225,
+      "iridium": 325
+    },
+    "health": {
+      "normal": 56,
+      "silver": 78,
+      "gold": 101,
+      "iridium": 146
+    },
+    "sell_prices": {
+      "base": {
+        "goat_cheese": {
+          "normal": 400,
+          "silver": 500,
+          "gold": 600,
+          "iridium": 800
+        }
+      },
+      "rancher(+20%)": {
+        "goat_cheese": {
+          "normal": 480,
+          "silver": 600,
+          "gold": 720,
+          "iridium": 960
+        }
+      },
+      "artisan(+40%)": {
+        "null": {
+          "null": null
+        },
+        "goat_cheese": {
+          "normal": 560,
+          "silver": 700,
+          "gold": 840
+        }
+      }
+    },
+    "equipment": "Cheese Press",
+    "processing_time": 180,
+    "ingredients": {
+      "goat_milk": 1,
+      "or_large_goat_milk": 1
+    },
+    "aged_price": {
+      "normal_quality": {
+        "price": null
+      },
+      "silver_quality(x_1_25)": {
+        "price": null,
+        "aged_days": 4320
+      },
+      "gold_quality(x_1_5)": {
+        "price": null,
+        "aged_days": 5760,
+        "total_aged_days": 10080
+      },
+      "iridium_quality(x_2)": {
+        "price": null,
+        "aged_days": 10080,
+        "total_aged_days": 20160
+      }
+    },
+    "villager_reactions": {
+      "love": [
+        "Leah",
+        "Robin"
+      ],
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "dislike": [
+        "Harvey"
+      ],
+      "hate": [
+        "Jas",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Goat Cheese is an option for the Artisan Bundle in the Pantry."
+    },
+    "quests": {
+      "text": "Goat Cheese is not used in any quests."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "green_tea": {
+    "source": [
+      "Artisan Goods"
+    ],
+    "buff(s)": [
+      {
+        "type": "max energy",
+        "value": 30
+      }
+    ],
+    "buff_duration": null,
+    "energy": {
+      "normal": 13
+    },
+    "health": {
+      "normal": 5
+    },
+    "sell_prices": {
+      "base": {
+        "green_tea": {
+          "normal": 100
+        }
+      },
+      "artisan(+40%)": {
+        "green_tea": {
+          "normal": 140
+        }
+      }
+    },
+    "equipment": "Keg",
+    "processing_time": 180,
+    "ingredients": {
+      "tea_leaves": 1
+    },
+    "villager_reactions": {
+      "love": [
+        "Caroline",
+        "Lewis"
+      ],
+      "like": [
+        "Abigail",
+        "Alex",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Green Tea is one of the options for the Brewer's Bundle in the Pantry (Remixed)."
+    },
+    "quests": {
+      "text": "One Green Tea may be requested by Blobfish or Octopus in Fish Pond quests."
+    }
+  },
+  "honey": {
+    "source": [
+      "Artisan Goods",
+      "Oasis"
+    ],
+    "season": "Spring • Summer • Fall All Seasons on Ginger Island",
+    "energy": "Inedible",
+    "sell_prices": {
+      "base": {
+        "honey": {
+          "normal": 100
+        }
+      },
+      "artisan(+40%)": {
+        "honey": {
+          "normal": 140
+        }
+      }
+    },
+    "artisan_sell_prices": {
+      "base": {
+        "mead": {
+          "normal": 300,
+          "silver": 375,
+          "gold": 450,
+          "iridium": 600
+        }
+      },
+      "artisan(+40%)": {
+        "mead": {
+          "normal": 420,
+          "silver": 525,
+          "gold": 630,
+          "iridium": 840
+        }
+      }
+    },
+    "equipment": "Bee House",
+    "processing_time": 5760,
+    "ingredients": {},
+    "villager_reactions": {
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Maru",
+        "Sebastian"
+      ]
+    },
+    "bundles": {
+      "text": "Honey is an option for the Artisan Bundle in the Pantry."
+    },
+    "quests": {
+      "text": "One Honey (of any type) may be requested by several fish in Fish Pond quests."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "jellies_and_pickles": {
+    "pickles": {
+      "product": {
+        "image": "",
+        "name": "Pickles",
+        "description": "A jar of your home-made pickles.",
+        "ingredients": "Anyvegetable(1)orany positive energyForage(1)",
+        "processing_time": "4000m (2-3 days)",
+        "sell_price": "2 × Base Ingredient Price + 50",
+        "energy_/_health": "1.75 × Base Ingredient Energy1.75 × Base Ingredient Health"
+      },
+      "villager_reactions": {
+        "love": [
+          "Harvey"
+        ],
+        "like": [
+          "Abigail",
+          "Alex",
+          "Caroline",
+          "Clint",
+          "Demetrius",
+          "Dwarf",
+          "Elliott",
+          "Emily",
+          "Evelyn",
+          "George",
+          "Gus",
+          "Haley",
+          "Jodi",
+          "Kent",
+          "Krobus",
+          "Leah",
+          "Lewis",
+          "Linus",
+          "Marnie",
+          "Pam",
+          "Penny",
+          "Pierre",
+          "Robin",
+          "Sandy",
+          "Willy",
+          "Wizard"
+        ],
+        "dislike": [
+          "Leo"
+        ],
+        "hate": [
+          "Jas",
+          "Maru",
+          "Sam",
+          "Sebastian",
+          "Shane",
+          "Vincent"
+        ]
+      }
+    },
+    "jelly": {
+      "product": {
+        "image": "",
+        "name": "Jelly",
+        "description": "Gooey.",
+        "ingredients": "Anyfruit(1)",
+        "processing_time": "4000m (2-3 days)",
+        "sell_price": "2 × BaseFruitPrice + 50",
+        "energy_/_health": "2 × BaseFruitEnergy2 × BaseFruitHealth"
+      },
+      "villager_reactions": {
+        "like": [
+          "Abigail",
+          "Alex",
+          "Caroline",
+          "Clint",
+          "Demetrius",
+          "Dwarf",
+          "Elliott",
+          "Emily",
+          "Evelyn",
+          "George",
+          "Gus",
+          "Haley",
+          "Harvey",
+          "Jas",
+          "Jodi",
+          "Kent",
+          "Krobus",
+          "Leah",
+          "Leo",
+          "Lewis",
+          "Linus",
+          "Marnie",
+          "Maru",
+          "Pam",
+          "Penny",
+          "Pierre",
+          "Robin",
+          "Sam",
+          "Sandy",
+          "Shane",
+          "Vincent",
+          "Willy",
+          "Wizard"
+        ],
+        "hate": [
+          "Sebastian"
+        ]
+      }
+    },
+    "bundles": {
+      "text": "Jelly is one of the options for the Artisan Bundle in the Pantry."
+    },
+    "quests": {
+      "items": [
+        "One Jelly (of any type) or one Pickles (of any type) may be requested by Catfish , Rainbow Trout , Spook Fish , Super Cucumber , or Sturgeon in Fish Pond quests.",
+        "One Jelly is requested by the Raccoon at the Giant Stump as part of his second request. It may also be requested as part of any request starting with the sixth.",
+        "One Pickles is requested by the Raccoon at the Giant Stump as part of his fourth request. It may also be requested as part of any request starting with the sixth."
+      ]
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "juice": {
+    "source": [
+      "Artisan Goods"
+    ],
+    "sell_prices": {
+      "base": {},
+      "artisan(+40%)": {}
+    },
+    "equipment": "Keg",
+    "processing_time": 5760,
+    "ingredients": {
+      "any_vegetable": 1,
+      "or_any_positive_energy_foraged_item": 1
+    },
+    "villager_reactions": {
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Juice is one of the options for the Brewer's Bundle in the Pantry (Remixed)."
+    },
+    "quests": {
+      "items": [
+        "Pam requests 12 Potato Juice in the \"The Strong Stuff\" Special Order.",
+        "One Juice is requested by the Raccoon at the Giant Stump as part of his fourth request. It may also be requested as part of any request starting with the sixth."
+      ]
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "maple_syrup": {
+    "source": [
+      "Crafting Wood Chipper (0.66%)"
+    ],
+    "season": "All",
+    "energy": {
+      "normal": 50
+    },
+    "health": {
+      "normal": 22
+    },
+    "sell_prices": {
+      "base": {
+        "maple_syrup": {
+          "normal": 200
+        }
+      },
+      "tapper(+25%)": {
+        "maple_syrup": {
+          "normal": 250
+        }
+      }
+    },
+    "equipment": "Tapper Heavy Tapper",
+    "processing_time": 5760,
+    "ingredients": {},
+    "villager_reactions": {
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ],
+      "dislike": [
+        "Maru"
+      ]
+    },
+    "bundles": {
+      "items": [
+        "Maple Syrup is used in the Chef's Bundle on the Bulletin Board.",
+        "Maple Syrup is one of the options for the Exotic Foraging Bundle in the Crafts Room."
+      ]
+    },
+    "quests": {
+      "items": [
+        "One Maple Syrup is required to complete the \"Strange Note\" quest that is triggered by reading Secret Note #23.",
+        "One or two Maple Syrup may be requested by several fish in Fish Pond quests."
+      ]
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "mayonnaise": {
+    "source": [
+      "Artisan Goods"
+    ],
+    "energy": {
+      "normal": 50,
+      "silver": 70,
+      "gold": 90,
+      "iridium": 130
+    },
+    "health": {
+      "normal": 22,
+      "silver": 31,
+      "gold": 40,
+      "iridium": 58
+    },
+    "sell_prices": {
+      "base": {
+        "mayonnaise": {
+          "normal": 190,
+          "silver": 237,
+          "gold": 285,
+          "iridium": 380
+        }
+      },
+      "rancher(+20%)": {
+        "mayonnaise": {
+          "normal": 228,
+          "silver": 284,
+          "gold": 342,
+          "iridium": 456
+        }
+      },
+      "artisan(+40%)": {
+        "mayonnaise": {
+          "normal": 266,
+          "silver": 331,
+          "gold": 399,
+          "iridium": 532
+        }
+      }
+    },
+    "equipment": "Mayonnaise Machine",
+    "processing_time": 180,
+    "ingredients": {
+      "egg": 1,
+      "or_large_egg": 1,
+      "or_golden_egg": 1,
+      "or_ostrich_egg": 1
+    },
+    "villager_reactions": {
+      "like": [
+        "Abigail",
+        "Alex",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "dislike": [
+        "Caroline"
+      ],
+      "hate": [
+        "Jas",
+        "Sam",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Mayonnaise is not used in any Bundles."
+    },
+    "quests": {
+      "text": "One Mayonnaise may be requested by Blobfish , Catfish , or Spook Fish in Fish Pond quests."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "mead": {
+    "source": [
+      "Artisan Goods Ginger Island Resort"
+    ],
+    "buff(s)": null,
+    "buff_duration": null,
+    "energy": {
+      "normal": 75,
+      "silver": 105,
+      "gold": 135,
+      "iridium": 195
+    },
+    "health": {
+      "normal": 33,
+      "silver": 47,
+      "gold": 60,
+      "iridium": 87
+    },
+    "sell_prices": {
+      "base": {
+        "mead": {
+          "normal": 300,
+          "silver": 375,
+          "gold": 450,
+          "iridium": 600
+        }
+      },
+      "artisan(+40%)": {
+        "mead": {
+          "normal": 420,
+          "silver": 525,
+          "gold": 630,
+          "iridium": 840
+        }
+      }
+    },
+    "equipment": "Keg",
+    "processing_time": 600,
+    "ingredients": {
+      "honey": 1
+    },
+    "aged_price": {
+      "normal_quality": {
+        "price": null
+      },
+      "silver_quality(x_1_25)": {
+        "price": null,
+        "aged_days": 10080
+      },
+      "gold_quality(x_1_5)": {
+        "price": null,
+        "aged_days": 10080,
+        "total_aged_days": 20160
+      },
+      "iridium_quality(x_2)": {
+        "price": null,
+        "aged_days": 20160,
+        "total_aged_days": 40320
+      }
+    },
+    "villager_reactions": {
+      "love": [
+        "Pam",
+        "Willy"
+      ],
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Leo",
+        "Penny",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Mead is one of the options for the Brewer's Bundle in the Pantry (Remixed)."
+    },
+    "quests": {
+      "text": "Mead is not used in any quests."
+    }
+  },
+  "mystic_syrup": {
+    "source": [
+      "Crafting"
+    ],
+    "season": "All",
+    "energy": {
+      "normal": 500
+    },
+    "health": {
+      "normal": 225
+    },
+    "sell_prices": {
+      "base": {
+        "null": {
+          "null": null
+        }
+      },
+      "tapper(+25%)": {
+        "null": {
+          "null": null
+        }
+      }
+    },
+    "equipment": "Tapper Heavy Tapper",
+    "processing_time": 4320,
+    "ingredients": {},
+    "villager_reactions": {
+      "neutral": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ],
+      "dislike": [
+        "Haley"
+      ]
+    },
+    "bundles": {
+      "text": "Mystic Syrup is not used in any bundles."
+    },
+    "quests": {
+      "text": "Mystic Syrup is not used in any quests."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "oak_resin": {
+    "source": [
+      "Crafting Haunted Skull (1.30%) Wood Chipper (0.66%)"
+    ],
+    "season": "All",
+    "energy": "Inedible",
+    "sell_prices": {
+      "base": {
+        "oak_resin": {
+          "normal": 150
+        }
+      },
+      "tapper(+25%)": {
+        "oak_resin": {
+          "normal": 187
+        }
+      }
+    },
+    "equipment": "Tapper Heavy Tapper",
+    "processing_time": 4320,
+    "ingredients": {},
+    "villager_reactions": {
+      "like": [
+        "Maru"
+      ],
+      "dislike": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ]
+    },
+    "bundles": {
+      "items": [
+        "Oak Resin is used in the Enchanter's Bundle on the Bulletin Board.",
+        "Oak Resin is one of the options for the Exotic Foraging Bundle in the Crafts Room."
+      ]
+    },
+    "quests": {
+      "text": "One Oak Resin may be requested by Woodskip in a Fish Pond quest to increase the capacity of the pond from 5 to 7."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "oil": {
+    "source": [
+      "Artisan Goods",
+      "Pierre's"
+    ],
+    "energy": {
+      "normal": 13
+    },
+    "health": {
+      "normal": 5
+    },
+    "sell_price": 100,
+    "equipment": "Oil Maker",
+    "processing_time": 0.0,
+    "ingredients": {
+      "corn": 1,
+      "or_sunflower": 1,
+      "or_sunflower_seeds": 1
+    },
+    "villager_reactions": {
+      "dislike": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Leo"
+      ]
+    },
+    "quests": {
+      "text": "Oil is not used in any quests."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "pale_ale": {
+    "source": [
+      "Artisan Goods Ginger Island Resort"
+    ],
+    "buff(s)": null,
+    "buff_duration": null,
+    "energy": {
+      "normal": 50,
+      "silver": 70,
+      "gold": 90,
+      "iridium": 130
+    },
+    "health": {
+      "normal": 22,
+      "silver": 31,
+      "gold": 40,
+      "iridium": 58
+    },
+    "sell_prices": {
+      "base": {
+        "pale_ale": {
+          "normal": 300,
+          "silver": 375,
+          "gold": 450,
+          "iridium": 600
+        }
+      },
+      "artisan(+40%)": {
+        "pale_ale": {
+          "normal": 420,
+          "silver": 525,
+          "gold": 630,
+          "iridium": 840
+        }
+      }
+    },
+    "equipment": "Keg",
+    "processing_time": 300,
+    "ingredients": {
+      "hops": 1
+    },
+    "aged_price": {
+      "normal_quality": {
+        "price": null
+      },
+      "silver_quality(x_1_25)": {
+        "price": null,
+        "aged_days": 12960
+      },
+      "gold_quality(x_1_5)": {
+        "price": null,
+        "aged_days": 11520,
+        "total_aged_days": 24480
+      },
+      "iridium_quality(x_2)": {
+        "price": null,
+        "aged_days": 24480,
+        "total_aged_days": 48960
+      }
+    },
+    "villager_reactions": {
+      "love": [
+        "Pam"
+      ],
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Leo",
+        "Penny",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Pale Ale is one of the options for the Brewer's Bundle in the Pantry (Remixed)."
+    },
+    "quests": {
+      "items": [
+        "Pam requests a Pale Ale by mail on the 14th of Summer in the \"Pam Is Thirsty\" quest.  The reward is 350g and 1 Friendship heart."
+      ]
+    }
+  },
+  "pine_tar": {
+    "source": [
+      "Crafting Wood Chipper (0.66%)"
+    ],
+    "season": "All",
+    "energy": "Inedible",
+    "sell_prices": {
+      "base": {
+        "pine_tar": {
+          "normal": 100
+        }
+      },
+      "tapper(+25%)": {
+        "pine_tar": {
+          "normal": 125
+        }
+      }
+    },
+    "equipment": "Tapper Heavy Tapper",
+    "processing_time": 2880,
+    "ingredients": {},
+    "villager_reactions": {
+      "like": [
+        "Maru"
+      ],
+      "dislike": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ]
+    },
+    "bundles": {
+      "text": "Pine Tar is one of the options for the Exotic Foraging Bundle in the Crafts Room."
+    },
+    "quests": {
+      "text": "One Pine Tar may be requested by Woodskip in a Fish Pond quest to increase the capacity of the pond from 5 to 7."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "raisins": {
+    "source": [
+      "Artisan Goods"
+    ],
+    "energy": {
+      "normal": 125
+    },
+    "health": {
+      "normal": 56
+    },
+    "sell_price": 600,
+    "equipment": "Dehydrator",
+    "processing_time": 1740,
+    "ingredients": {
+      "grape": 5
+    },
+    "villager_reactions": {
+      "love": [
+        "Evelyn"
+      ],
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Raisins are not used in any bundles."
+    },
+    "quests": {
+      "text": "Raisins are not used in any quests."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "smoked_fish": {
+    "source": [
+      "Artisan Goods"
+    ],
+    "sell_price": null,
+    "equipment": "Fish Smoker",
+    "processing_time": 50.0,
+    "ingredients": {
+      "any_fish": 1,
+      "coal": 1
+    },
+    "villager_reactions": {
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Smoked Fish is not used in any bundles."
+    },
+    "quests": {
+      "text": "One Smoked Fish is requested by the Raccoon as part of their first request and may be requested as part of any request starting with the sixth."
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "truffle_oil": {
+    "source": [
+      "Artisan Goods",
+      "Desert Festival",
+      "Truffle Crabs",
+      "Traveling Cart"
+    ],
+    "energy": {
+      "normal": 38
+    },
+    "health": {
+      "normal": 17
+    },
+    "sell_prices": {
+      "base": {
+        "null": {
+          "null": null
+        }
+      },
+      "artisan(+40%)": {
+        "null": {
+          "null": null
+        }
+      }
+    },
+    "equipment": "Oil Maker",
+    "processing_time": 360,
+    "ingredients": {
+      "truffle": 1
+    },
+    "villager_reactions": {
+      "love": [
+        "Harvey"
+      ],
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "text": "Truffle Oil is an option for the Artisan Bundle in the Pantry."
+    },
+    "quests": {
+      "items": [
+        "Mayor Lewis requests Truffle Oil by mail on the 21st of Summer (year 2) in the \"Mayor's Need\" Quest.  The reward is 750g and 1 Friendship heart. Note that Lewis will send the letter triggering the quest regardless of whether or not the player owns a pig."
+      ]
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "void_mayonnaise": {
+    "null": {
+      "null": null
+    },
+    "source": [
+      "Artisan Goods Fishing in Witch's Swamp (5% chance)"
+    ],
+    "energy": {},
+    "health": {
+      "normal": 0
+    },
+    "sell_prices": {
+      "base": {
+        "void_mayonnaise": {
+          "normal": 275
+        }
+      },
+      "rancher(+20%)": {
+        "void_mayonnaise": {
+          "normal": 330
+        }
+      },
+      "artisan(+40%)": {
+        "void_mayonnaise": {
+          "normal": 385
+        }
+      }
+    },
+    "equipment": "Mayonnaise Machine",
+    "processing_time": 180,
+    "ingredients": {
+      "void_egg": 1
+    },
+    "villager_reactions": {
+      "love": [
+        "Krobus"
+      ],
+      "hate": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ]
+    },
+    "bundles": {
+      "text": "Void Mayonnaise is not used in any bundles."
+    },
+    "quests": {
+      "items": [
+        "Void Mayonnaise is required to complete the \"Goblin Problem\" Quest. One must be gifted to the Henchman guarding the Witch's Hut."
+      ]
+    },
+    "buff(s)": null,
+    "buff_duration": null
+  },
+  "wine": {
+    "source": [
+      "Artisan Goods"
+    ],
+    "buff(s)": null,
+    "buff_duration": null,
+    "sell_prices": {
+      "base": {},
+      "artisan(+40%)": {}
+    },
+    "equipment": "Keg",
+    "processing_time": 10080,
+    "ingredients": {
+      "any_fruit": 1
+    },
+    "aged_price": {
+      "normal_quality": {
+        "price": {
+          "multiplier": 3.0,
+          "base": "FruitBase Sell Price",
+          "bonus": 0,
+          "raw": "3 ×FruitBase Sell Price"
+        }
+      },
+      "silver_quality(x_1_25)": {
+        "price": null,
+        "aged_days": 20160
+      },
+      "gold_quality(x_1_5)": {
+        "price": null,
+        "aged_days": 20160,
+        "total_aged_days": 40320
+      },
+      "iridium_quality(x_2)": {
+        "price": null,
+        "aged_days": 40320,
+        "total_aged_days": 80640
+      }
+    },
+    "villager_reactions": {
+      "love": [
+        "Harvey",
+        "Leah"
+      ],
+      "like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "hate": [
+        "Jas",
+        "Leo",
+        "Penny",
+        "Sebastian",
+        "Vincent"
+      ]
+    },
+    "bundles": {
+      "items": [
+        "Wine is used in the Enchanter's Bundle on the Bulletin Board.",
+        "One silver (or better) quality wine is an option for The Missing Bundle in the abandoned JojaMart.",
+        "Wine is one of the options for the Brewer's Bundle in the Pantry (Remixed)."
+      ]
+    },
+    "quests": {
+      "text": "One Wine (of any type) may be requested by Blobfish in a Fish Pond quest to increase the capacity of the pond from 5 to 7."
+    }
+  }
+}

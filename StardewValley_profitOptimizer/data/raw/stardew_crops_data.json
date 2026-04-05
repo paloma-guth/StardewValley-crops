@@ -1,0 +1,5745 @@
+{
+  "Amaranth": {
+    "Seed": "Amaranth Seeds",
+    "Growth Time": "7 days",
+    "Season": "Fall",
+    "XP": "21 Farming XP",
+    "Energy": {
+      "normal": 50,
+      "silver": 70,
+      "gold": 90,
+      "iridium": 130
+    },
+    "Health": {
+      "normal": 22,
+      "silver": 31,
+      "gold": 40,
+      "iridium": 58
+    },
+    "Sell Prices": {
+      "Base": {
+        "Amaranth": {
+          "normal": 150,
+          "silver": 187,
+          "gold": 225,
+          "iridium": 300
+        }
+      },
+      "Tiller(+10%)": {
+        "Amaranth": {
+          "normal": 165,
+          "silver": 205,
+          "gold": 247,
+          "iridium": 330
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Pink Juice": {
+          "normal": 337
+        },
+        "Pink Pickles": {
+          "normal": 350
+        }
+      },
+      "Artisan(+40%)": {
+        "Pink Juice": {
+          "normal": 471
+        },
+        "Pink Pickles": {
+          "normal": 490
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Caroline",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ],
+      "Hate": [
+        "Elliott"
+      ]
+    },
+    "Recipes": {
+      "Salmon Dinner": {
+        "Image": "",
+        "Description": "The lemon spritz makes it special.",
+        "Ingredients": [
+          "Salmon(1)",
+          "Amaranth(1)",
+          "Kale(1)"
+        ],
+        "Energy": 125,
+        "Health": 56,
+        "Recipe Source(s)": "Gus (Mail - 3+ )",
+        "Sell Price": 300
+      }
+    },
+    "Bundles": {
+      "text": "Amaranth is one of the options for the remixed Dye Bundle on the Bulletin Board."
+    },
+    "Quests": {
+      "items": [
+        "Amaranth is requested by Marnie in a letter on the 3rd of Fall for the \"Cow's Delight\" Quest.  The reward is 500g and 1 Friendship heart."
+      ]
+    }
+  },
+  "Ancient Fruit": {
+    "Seed": "Ancient Seeds",
+    "Growth Time": "28 days",
+    "Season": "Spring • Summer • Fall",
+    "XP": "38 Farming XP",
+    "Energy": "Inedible",
+    "Sell Prices": {
+      "Base": {
+        "Ancient Fruit": {
+          "normal": 550,
+          "silver": 687,
+          "gold": 825
+        },
+        "null": {
+          "null": null
+        }
+      },
+      "Tiller(+10%)": {
+        "Ancient Fruit": {
+          "normal": 605,
+          "silver": 755,
+          "gold": 907
+        },
+        "null": {
+          "null": null
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "null": {
+          "null": null
+        }
+      },
+      "Artisan(+40%)": {
+        "null": {
+          "null": null
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 7,
+      "growth notes": "If planted on Day 1 of a season, the first harvest will occur on Day 1 of the following season.  Growth fertilizers affect only the first harvest."
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Demetrius",
+        "Elliott",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Linus",
+        "Pam",
+        "Robin",
+        "Sandy",
+        "Shane"
+      ],
+      "Neutral": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Dwarf",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Krobus",
+        "Leo",
+        "Lewis",
+        "Marnie",
+        "Maru",
+        "Penny",
+        "Pierre",
+        "Sam",
+        "Sebastian",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Vincent"
+      ]
+    },
+    "Bundles": {
+      "items": [
+        "Five gold quality Ancient Fruit are an option for The Missing Bundle in the abandoned JojaMart.",
+        "Ancient Fruit is one of the options for the Rare Crops Bundle in the Pantry (Remixed)."
+      ]
+    },
+    "Quests": {
+      "text": "Ancient Fruit is not used in any quests."
+    }
+  },
+  "Artichoke": {
+    "Seed": "Artichoke Seeds",
+    "Growth Time": "8 days",
+    "Season": "Fall",
+    "XP": "22 Farming XP",
+    "Energy": {
+      "normal": 30,
+      "silver": 42,
+      "gold": 54,
+      "iridium": 78
+    },
+    "Health": {
+      "normal": 13,
+      "silver": 18,
+      "gold": 24,
+      "iridium": 35
+    },
+    "Sell Prices": {
+      "Base": {
+        "Artichoke": {
+          "normal": 160,
+          "silver": 200,
+          "gold": 240,
+          "iridium": 320
+        }
+      },
+      "Tiller(+10%)": {
+        "Artichoke": {
+          "normal": 176,
+          "silver": 220,
+          "gold": 264,
+          "iridium": 352
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Green Juice": {
+          "normal": 360
+        },
+        "Green Pickles": {
+          "normal": 370
+        }
+      },
+      "Artisan(+40%)": {
+        "Green Juice": {
+          "normal": 504
+        },
+        "Green Pickles": {
+          "normal": 518
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Artichoke Dip": {
+        "Image": "",
+        "Description": "It's cool and refreshing.",
+        "Ingredients": [
+          "Artichoke(1)",
+          "Milk(1)"
+        ],
+        "Energy": 100,
+        "Health": 45,
+        "Buff(s)": "N/A",
+        "Buff Duration": "N/A",
+        "Recipe Source(s)": "The Queen of Sauce 28 Fall, Year 1",
+        "Sell Price": 210
+      },
+      "Super Meal": {
+        "Image": "",
+        "Description": "It's a really energizing meal.",
+        "Ingredients": [
+          "Bok Choy(1)",
+          "Cranberries(1)",
+          "Artichoke(1)"
+        ],
+        "Energy": 160,
+        "Health": 72,
+        "Buff(s)": "Max Energy (+40) Speed (+1)",
+        "Buff Duration": "3m 30s",
+        "Recipe Source(s)": "Kent (Mail - 7+ )",
+        "Sell Price": 220
+      }
+    },
+    "Bundles": {
+      "text": "Artichoke is not used in any bundles."
+    },
+    "Quests": {
+      "items": [
+        "Artichoke may be randomly requested in Fall (year 2+) at the \"Help Wanted\" board outside Pierre's General Store for a reward of 480g and 150 Friendship points."
+      ]
+    }
+  },
+  "Beet": {
+    "Seed": "Beet Seeds",
+    "Growth Time": "6 days",
+    "Season": "Fall",
+    "XP": "16 Farming XP",
+    "Energy": {
+      "normal": 30,
+      "silver": 42,
+      "gold": 54,
+      "iridium": 78
+    },
+    "Health": {
+      "normal": 13,
+      "silver": 18,
+      "gold": 24,
+      "iridium": 35
+    },
+    "Sell Prices": {
+      "Base": {
+        "Beet": {
+          "normal": 100,
+          "silver": 125,
+          "gold": 150,
+          "iridium": 200
+        }
+      },
+      "Tiller(+10%)": {
+        "Beet": {
+          "normal": 110,
+          "silver": 137,
+          "gold": 165,
+          "iridium": 220
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Purple Juice": {
+          "normal": 225
+        },
+        "Purple Pickles": {
+          "normal": 250
+        }
+      },
+      "Artisan(+40%)": {
+        "Purple Juice": {
+          "normal": 315
+        },
+        "Purple Pickles": {
+          "normal": 350
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Evelyn"
+      ],
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Vegetable Medley": {
+        "Image": "",
+        "Description": "This is very nutritious.",
+        "Ingredients": [
+          "Tomato(1)",
+          "Beet(1)"
+        ],
+        "Energy": 165,
+        "Health": 74,
+        "Recipe Source(s)": "Caroline (Mail - 7+ )",
+        "Sell Price": 120
+      },
+      "Sugar": {
+        "Image": "",
+        "Description": "Adds sweetness to pastries and candies. Too much can be unhealthy.",
+        "Ingredient": "Beet (1) produces 3 Sugar",
+        "Equipment": "Mill",
+        "Time": "Ready the next morning",
+        "Sell price": "data-sort-value=\"50\"> 50g"
+      }
+    },
+    "Bundles": {
+      "text": "Beet is one of the options for the remixed Dye Bundle on the Bulletin Board."
+    },
+    "Quests": {
+      "items": [
+        "10 Beets are needed for the 2nd part of \"The Mysterious Qi\" Quest."
+      ]
+    }
+  },
+  "Blue Jazz": {
+    "Seed": "Jazz Seeds",
+    "Growth Time": "7 days",
+    "Season": "Spring",
+    "XP": "10 Farming XP",
+    "Energy": {
+      "normal": 45,
+      "silver": 63,
+      "gold": 81,
+      "iridium": 117
+    },
+    "Health": {
+      "normal": 20,
+      "silver": 28,
+      "gold": 36,
+      "iridium": 52
+    },
+    "Sell Prices": {
+      "Base": {
+        "Blue Jazz": {
+          "normal": 50,
+          "silver": 62,
+          "gold": 75,
+          "iridium": 100
+        }
+      },
+      "Tiller(+10%)": {
+        "Blue Jazz": {
+          "normal": 55,
+          "silver": 68,
+          "gold": 82,
+          "iridium": 110
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Honey": {
+          "normal": 200
+        }
+      },
+      "Artisan(+40%)": {
+        "Honey": {
+          "normal": 280
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Clint",
+        "George",
+        "Sebastian"
+      ]
+    },
+    "Recipes": {
+      "Lucky Lunch": {
+        "Image": "",
+        "Description": "A special little meal.",
+        "Ingredients": [
+          "Sea Cucumber(1)",
+          "Tortilla(1)",
+          "Blue Jazz(1)"
+        ],
+        "Energy": 100,
+        "Health": 45,
+        "Buff(s)": "Luck (+3)",
+        "Buff Duration": "11m 11s",
+        "Recipe Source(s)": "The Queen of Sauce 28 Spring, Year 2",
+        "Sell Price": 250
+      }
+    },
+    "Bundles": {
+      "text": "Blue Jazz is one of the options for the Garden Bundle in the Pantry (Remixed)."
+    },
+    "Quests": {
+      "text": "Blue Jazz is not used in any quests."
+    }
+  },
+  "Blueberry": {
+    "Seed": "Blueberry Seeds",
+    "Growth Time": "13 days",
+    "Season": "Summer",
+    "XP": "10 Farming XP per harvest",
+    "Energy": {
+      "normal": 25,
+      "silver": 35,
+      "gold": 45,
+      "iridium": 65
+    },
+    "Health": {
+      "normal": 11,
+      "silver": 15,
+      "gold": 20,
+      "iridium": 29
+    },
+    "Sell Prices": {
+      "Base": {
+        "Blueberry": {
+          "normal": 50,
+          "silver": 62,
+          "gold": 75,
+          "iridium": 100
+        }
+      },
+      "Tiller(+10%)": {
+        "Blueberry": {
+          "normal": 55,
+          "silver": 68,
+          "gold": 82,
+          "iridium": 110
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Blue Wine": {
+          "normal": 150,
+          "silver": 187,
+          "gold": 225,
+          "iridium": 300
+        },
+        "Blue Jelly": {
+          "normal": 150
+        },
+        "Blue Dried Fruit": {
+          "normal": 400
+        }
+      },
+      "Artisan(+40%)": {
+        "Blue Wine": {
+          "normal": 210,
+          "silver": 261,
+          "gold": 315,
+          "iridium": 420
+        },
+        "Blue Jelly": {
+          "normal": 210
+        },
+        "Blue Dried Fruit": {
+          "normal": 560
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 4,
+      "growth notes": "Each harvest yields 3 Blueberries, with a 2% chance of more blueberries. You can walk through blueberries."
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Demetrius",
+        "Elliott",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Lewis",
+        "Linus",
+        "Pam",
+        "Robin",
+        "Sandy",
+        "Shane"
+      ],
+      "Neutral": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Dwarf",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Krobus",
+        "Leo",
+        "Marnie",
+        "Maru",
+        "Penny",
+        "Pierre",
+        "Sam",
+        "Sebastian",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Blueberry Tart": {
+        "Image": "",
+        "Description": "It's subtle and refreshing.",
+        "Ingredients": [
+          "Blueberry(1)",
+          "Wheat Flour(1)",
+          "Sugar(1)",
+          "Egg(1)"
+        ],
+        "Energy": 125,
+        "Health": 56,
+        "Recipe Source(s)": "Pierre (Mail - 3+ )",
+        "Sell Price": 150
+      },
+      "Fruit Salad": {
+        "Image": "",
+        "Description": "A delicious combination of summer fruits.",
+        "Ingredients": [
+          "Blueberry(1)",
+          "Melon(1)",
+          "Apricot(1)"
+        ],
+        "Energy": 263,
+        "Health": 118,
+        "Recipe Source(s)": "The Queen of Sauce 7 Fall, Year 2",
+        "Sell Price": 450
+      }
+    },
+    "Bundles": {
+      "items": [
+        "Blueberry is required for the Summer Crops Bundle in the Pantry.",
+        "Five gold quality Blueberries may be an option for the remixed Quality Crops Bundle in the Pantry.",
+        "Blueberry may be an option for the remixed Dye Bundle on the Bulletin Board."
+      ]
+    },
+    "Quests": {
+      "text": "Blueberry is not used in any quests."
+    }
+  },
+  "Bok Choy": {
+    "Seed": "Bok Choy Seeds",
+    "Growth Time": "4 days",
+    "Season": "Fall",
+    "XP": "14 Farming XP",
+    "Energy": {
+      "normal": 25,
+      "silver": 35,
+      "gold": 45,
+      "iridium": 65
+    },
+    "Health": {
+      "normal": 11,
+      "silver": 15,
+      "gold": 20,
+      "iridium": 29
+    },
+    "Sell Prices": {
+      "Base": {
+        "Bok Choy": {
+          "normal": 80,
+          "silver": 100,
+          "gold": 120,
+          "iridium": 160
+        }
+      },
+      "Tiller(+10%)": {
+        "Bok Choy": {
+          "normal": 88,
+          "silver": 110,
+          "gold": 132,
+          "iridium": 176
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Green Juice": {
+          "normal": 180
+        },
+        "Green Pickles": {
+          "normal": 210
+        }
+      },
+      "Artisan(+40%)": {
+        "Green Juice": {
+          "normal": 252
+        },
+        "Green Pickles": {
+          "normal": 294
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Super Meal": {
+        "Image": "",
+        "Description": "It's a really energizing meal.",
+        "Ingredients": [
+          "Bok Choy(1)",
+          "Cranberries(1)",
+          "Artichoke(1)"
+        ],
+        "Energy": 160,
+        "Health": 72,
+        "Buff(s)": "Max Energy (+40) Speed (+1)",
+        "Buff Duration": "3m 30s",
+        "Recipe Source(s)": "Kent (Mail - 7+ )",
+        "Sell Price": 220
+      }
+    },
+    "Bundles": {
+      "text": "Bok Choy is not used in any bundles."
+    },
+    "Quests": {
+      "items": [
+        "Bok Choy may be randomly requested in Fall at the \"Help Wanted\" board outside Pierre's General Store for a reward of 240g and 150 Friendship points."
+      ]
+    }
+  },
+  "Broccoli": {
+    "Seed": "Broccoli Seeds",
+    "Growth Time": "8 days",
+    "Season": "Fall",
+    "XP": "13 Farming XP",
+    "Energy": {
+      "normal": 63,
+      "silver": 88,
+      "gold": 113,
+      "iridium": 163
+    },
+    "Health": {
+      "normal": 28,
+      "silver": 39,
+      "gold": 50,
+      "iridium": 73
+    },
+    "Sell Prices": {
+      "Base": {
+        "Broccoli": {
+          "normal": 70,
+          "silver": 87,
+          "gold": 105,
+          "iridium": 140
+        }
+      },
+      "Tiller(+10%)": {
+        "Broccoli": {
+          "normal": 77,
+          "silver": 95,
+          "gold": 115,
+          "iridium": 154
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Green Juice": {
+          "normal": 157
+        },
+        "Green Pickles": {
+          "normal": 190
+        }
+      },
+      "Artisan(+40%)": {
+        "Green Juice": {
+          "normal": 219
+        },
+        "Green Pickles": {
+          "normal": 266
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 4
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Bundles": {
+      "text": "Broccoli may be chosen as one of the options for the remixed Fall Crops Bundle in the Pantry."
+    },
+    "Quests": {
+      "text": "Broccoli is not used in any quests."
+    }
+  },
+  "Cactus Fruit": {
+    "Source": "Foraging in the Desert Oasis",
+    "Seed": "Cactus Seeds",
+    "Growth Time": "12 days",
+    "Season": "All",
+    "XP": "Foraging : 7 Foraging XP Cactus Seeds : 14 Farming XP Oasis : N/A",
+    "Energy": {
+      "normal": 75,
+      "silver": 105,
+      "gold": 135,
+      "iridium": 195
+    },
+    "Health": {
+      "normal": 33,
+      "silver": 47,
+      "gold": 60,
+      "iridium": 87
+    },
+    "Sell Prices": {
+      "Base": {
+        "Cactus Fruit": {
+          "normal": 75,
+          "silver": 93,
+          "gold": 112,
+          "iridium": 150
+        }
+      },
+      "Tiller(+10%)": {
+        "Cactus Fruit": {
+          "normal": 82,
+          "silver": 102,
+          "gold": 123,
+          "iridium": 165
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Green Wine": {
+          "normal": 225,
+          "silver": 281,
+          "gold": 337,
+          "iridium": 450
+        },
+        "Green Jelly": {
+          "normal": 200
+        },
+        "Green Dried Fruit": {
+          "normal": 587
+        }
+      },
+      "Artisan(+40%)": {
+        "Green Wine": {
+          "normal": 315,
+          "silver": 393,
+          "gold": 471,
+          "iridium": 630
+        },
+        "Green Jelly": {
+          "normal": 280
+        },
+        "Green Dried Fruit": {
+          "normal": 821
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 3
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Linus",
+        "Pam",
+        "Sam"
+      ],
+      "Like": [
+        "Demetrius",
+        "Elliott",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Lewis",
+        "Robin",
+        "Sandy",
+        "Shane"
+      ],
+      "Neutral": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Dwarf",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Krobus",
+        "Leo",
+        "Marnie",
+        "Maru",
+        "Penny",
+        "Pierre",
+        "Sebastian",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Vincent"
+      ]
+    },
+    "Bundles": {
+      "items": [
+        "Cactus Fruit is one of the options for the Exotic Foraging Bundle in the Crafts Room.",
+        "Cactus Fruit may be an option for the remixed Dye Bundle on the Bulletin Board."
+      ]
+    },
+    "Quests": {
+      "items": [
+        "Cactus Fruit may be randomly requested after the player has completed the Vault Bundles at the \"Help Wanted\" board outside Pierre's General Store for a reward of 225g and 150 Friendship points.",
+        "3 Cactus Fruit may be requested by Sandfish or Scorpion Carp in a Fish Pond quest to increase the capacity of the pond from 3 to 5."
+      ]
+    }
+  },
+  "Carrot": {
+    "Seed": "Carrot Seeds",
+    "Growth Time": "3 days",
+    "Season": "Spring",
+    "XP": "8 Farming XP",
+    "Energy": {
+      "normal": 75,
+      "silver": 105,
+      "gold": 135,
+      "iridium": 195
+    },
+    "Health": {
+      "normal": 33,
+      "silver": 47,
+      "gold": 60,
+      "iridium": 87
+    },
+    "Sell Prices": {
+      "Base": {
+        "Carrot": {
+          "normal": 35,
+          "silver": 43,
+          "gold": 52,
+          "iridium": 70
+        }
+      },
+      "Tiller(+10%)": {
+        "Carrot": {
+          "normal": 38,
+          "silver": 47,
+          "gold": 57,
+          "iridium": 77
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Orange Juice": {
+          "normal": 78
+        },
+        "Orange Pickles": {
+          "normal": 120
+        }
+      },
+      "Artisan(+40%)": {
+        "Orange Juice": {
+          "normal": 109
+        },
+        "Orange Pickles": {
+          "normal": 168
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Bundles": {
+      "text": "Carrot may be chosen as one of the options for the remixed Spring Crops Bundle in the Pantry."
+    },
+    "Quests": {
+      "text": "Carrot is not used in any quests."
+    }
+  },
+  "Cauliflower": {
+    "Seed": "Cauliflower Seeds",
+    "Growth Time": "12 days",
+    "Season": "Spring",
+    "XP": "23 Farming XP",
+    "Energy": {
+      "normal": 75,
+      "silver": 105,
+      "gold": 135,
+      "iridium": 195
+    },
+    "Health": {
+      "normal": 33,
+      "silver": 47,
+      "gold": 60,
+      "iridium": 87
+    },
+    "Sell Prices": {
+      "Base": {
+        "Cauliflower": {
+          "normal": 175,
+          "silver": 218,
+          "gold": 262,
+          "iridium": 350
+        }
+      },
+      "Tiller(+10%)": {
+        "Cauliflower": {
+          "normal": 192,
+          "silver": 239,
+          "gold": 288,
+          "iridium": 385
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "White Juice": {
+          "normal": 393
+        },
+        "White Pickles": {
+          "normal": 400
+        }
+      },
+      "Artisan(+40%)": {
+        "White Juice": {
+          "normal": 550
+        },
+        "White Pickles": {
+          "normal": 560
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null,
+      "growth notes": "Cauliflower can become aGiant Crop."
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Maru"
+      ],
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Cheese Cauliflower": {
+        "Image": "",
+        "Description": "It smells great!",
+        "Ingredients": [
+          "Cauliflower(1)",
+          "Cheese(1)"
+        ],
+        "Energy": 138,
+        "Health": 62,
+        "Recipe Source(s)": "Pam (Mail - 3+ )",
+        "Sell Price": 300
+      }
+    },
+    "Bundles": {
+      "items": [
+        "Cauliflower is used in the Spring Crops Bundle in the Pantry.",
+        "Five gold quality Cauliflower may be an option for the remixed Quality Crops Bundle in the Pantry."
+      ]
+    },
+    "Quests": {
+      "items": [
+        "Jodi will request a fresh cauliflower by mail on Spring 19th, for the \"Jodi's Request\" Quest.  The reward is 350g and 1 Friendship heart.",
+        "Cauliflower may be randomly requested in Spring at the \"Help Wanted\" board outside Pierre's General Store for a reward of 525g and 150 Friendship points."
+      ]
+    }
+  },
+  "Coffee Bean": {
+    "Source": "Dust Sprite • Traveling Cart",
+    "Seed": "Coffee Bean",
+    "Growth Time": "10 days",
+    "Season": "Spring • Summer",
+    "XP": "4 Farming XP per harvest",
+    "Energy": "Inedible",
+    "Coffee Bean": {
+      "normal": 15,
+      "silver": 18,
+      "gold": 22,
+      "iridium": 30
+    },
+    "Coffee": {
+      "normal": 150
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 2,
+      "growth notes": "Coffee Beans may be planted in both Spring and Summer. There is no difference in their behavior in either season."
+    },
+    "Villager Reactions": {
+      "Dislike": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ]
+    },
+    "Bundles": {
+      "text": "Coffee Bean is not used in any Bundles."
+    },
+    "Quests": {
+      "text": "Five Coffee Beans may be requested by Blobfish in a Fish Pond quest to increase the capacity of the pond from 3 to 5."
+    }
+  },
+  "Corn": {
+    "Seed": "Corn Seeds",
+    "Growth Time": "14 days",
+    "Season": "Summer • Fall",
+    "XP": "10 Farming XP",
+    "Energy": {
+      "normal": 25,
+      "silver": 35,
+      "gold": 45,
+      "iridium": 65
+    },
+    "Health": {
+      "normal": 11,
+      "silver": 15,
+      "gold": 20,
+      "iridium": 29
+    },
+    "Sell Prices": {
+      "Base": {
+        "Corn": {
+          "normal": 50,
+          "silver": 62,
+          "gold": 75,
+          "iridium": 100
+        }
+      },
+      "Tiller(+10%)": {
+        "Corn": {
+          "normal": 55,
+          "silver": 68,
+          "gold": 82,
+          "iridium": 110
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Yellow Juice": {
+          "normal": 112
+        },
+        "Yellow Pickles": {
+          "normal": 150
+        },
+        "Oil": {
+          "normal": 100
+        }
+      },
+      "Artisan(+40%)": {
+        "Yellow Juice": {
+          "normal": 156
+        },
+        "Yellow Pickles": {
+          "normal": 210
+        },
+        "Oil": {
+          "normal": 100
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 4,
+      "growth notes": "Corn may be planted in bothSummerandFall. There is no difference in its behavior in either season."
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ],
+      "Hate": [
+        "Pierre"
+      ]
+    },
+    "Recipes": {
+      "Tortilla": {
+        "Image": "",
+        "Description": "Can be used as a vessel for food or eaten by itself.",
+        "Ingredients": [
+          "Corn(1)"
+        ],
+        "Energy": 50,
+        "Health": 22,
+        "Recipe Source(s)": "The Queen of Sauce 7 Fall, Year 1 Stardrop Saloon for data-sort-value=\"100\"> 100g",
+        "Sell Price": 50
+      }
+    },
+    "Bundles": {
+      "items": [
+        "Corn is used in the Fall Crops Bundle in the Pantry.",
+        "Five gold quality Corn are one of the options for the Quality Crops Bundle in the Pantry.",
+        "Ten Corn are required for the Spirit's Eve Bundle on the Bulletin Board (Remixed)."
+      ]
+    },
+    "Quests": {
+      "items": [
+        "Corn may be randomly requested in Fall at the \"Help Wanted\" board outside Pierre's General Store for a reward of 150g and 150 Friendship points."
+      ]
+    }
+  },
+  "Cranberries": {
+    "Seed": "Cranberry Seeds",
+    "Growth Time": "7 days",
+    "Season": "Fall",
+    "XP": "14 Farming XP per harvest",
+    "Energy": {
+      "normal": 38,
+      "silver": 53,
+      "gold": 68,
+      "iridium": 98
+    },
+    "Health": {
+      "normal": 17,
+      "silver": 23,
+      "gold": 30,
+      "iridium": 44
+    },
+    "Sell Prices": {
+      "Base": {
+        "Cranberries": {
+          "normal": 75,
+          "silver": 93,
+          "gold": 112,
+          "iridium": 150
+        }
+      },
+      "Tiller(+10%)": {
+        "Cranberries": {
+          "normal": 82,
+          "silver": 102,
+          "gold": 123,
+          "iridium": 165
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Red Wine": {
+          "normal": 225,
+          "silver": 281,
+          "gold": 337,
+          "iridium": 450
+        },
+        "Red Jelly": {
+          "normal": 200
+        },
+        "Red Dried Fruit": {
+          "normal": 587
+        }
+      },
+      "Artisan(+40%)": {
+        "Red Wine": {
+          "normal": 315,
+          "silver": 393,
+          "gold": 471,
+          "iridium": 630
+        },
+        "Red Jelly": {
+          "normal": 280
+        },
+        "Red Dried Fruit": {
+          "normal": 821
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 5,
+      "growth notes": "When harvested, each Cranberry plant gives 2 Cranberries every 5 days, with a 10% chance of one or more extra cranberries (0.11 more cranberries on average).[1]"
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Demetrius",
+        "Elliott",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Linus",
+        "Pam",
+        "Robin",
+        "Sandy",
+        "Shane"
+      ],
+      "Neutral": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Dwarf",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Krobus",
+        "Leo",
+        "Lewis",
+        "Marnie",
+        "Maru",
+        "Penny",
+        "Pierre",
+        "Sam",
+        "Sebastian",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Cranberry Candy": {
+        "Image": "",
+        "Description": "It's sweet enough to mask the bitter fruit.",
+        "Ingredients": [
+          "Cranberries(1)",
+          "Apple(1)",
+          "Sugar(1)"
+        ],
+        "Energy": 125,
+        "Health": 56,
+        "Buff(s)": "N/A",
+        "Buff Duration": "N/A",
+        "Recipe Source(s)": "The Queen of Sauce 28 Winter, Year 1",
+        "Sell Price": 175
+      },
+      "Cranberry Sauce": {
+        "Image": "",
+        "Description": "A festive treat.",
+        "Ingredients": [
+          "Cranberries(1)",
+          "Sugar(1)"
+        ],
+        "Energy": 125,
+        "Health": 56,
+        "Buff(s)": "Mining (+2)",
+        "Buff Duration": "3m 30s",
+        "Recipe Source(s)": "Gus (Mail - 7+ )",
+        "Sell Price": 120
+      },
+      "Stuffing": {
+        "Image": "",
+        "Description": "Ahh... the smell of warm bread and sage.",
+        "Ingredients": [
+          "Bread(1)",
+          "Cranberries(1)",
+          "Hazelnut(1)"
+        ],
+        "Energy": 170,
+        "Health": 76,
+        "Buff(s)": "Defense (+2)",
+        "Buff Duration": "5m 35s",
+        "Recipe Source(s)": "Pam (Mail - 7+ )",
+        "Sell Price": 165
+      },
+      "Super Meal": {
+        "Image": "",
+        "Description": "It's a really energizing meal.",
+        "Ingredients": [
+          "Bok Choy(1)",
+          "Cranberries(1)",
+          "Artichoke(1)"
+        ],
+        "Energy": 160,
+        "Health": 72,
+        "Buff(s)": "Max Energy (+40) Speed (+1)",
+        "Buff Duration": "3m 30s",
+        "Recipe Source(s)": "Kent (Mail - 7+ )",
+        "Sell Price": 220
+      }
+    },
+    "Bundles": {
+      "text": "Cranberries are not used in any bundles."
+    },
+    "Quests": {
+      "text": "Cranberries are not used in any quests."
+    }
+  },
+  "Eggplant": {
+    "Seed": "Eggplant Seeds",
+    "Growth Time": "5 days",
+    "Season": "Fall",
+    "XP": "12 Farming XP",
+    "Energy": {
+      "normal": 20,
+      "silver": 28,
+      "gold": 36,
+      "iridium": 52
+    },
+    "Health": {
+      "normal": 9,
+      "silver": 12,
+      "gold": 16,
+      "iridium": 23
+    },
+    "Sell Prices": {
+      "Base": {
+        "Eggplant": {
+          "normal": 60,
+          "silver": 75,
+          "gold": 90,
+          "iridium": 120
+        }
+      },
+      "Tiller(+10%)": {
+        "Eggplant": {
+          "normal": 66,
+          "silver": 82,
+          "gold": 99,
+          "iridium": 132
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Dark Purple Juice": {
+          "normal": 135
+        },
+        "Dark Purple Pickles": {
+          "normal": 170
+        }
+      },
+      "Artisan(+40%)": {
+        "Dark Purple Juice": {
+          "normal": 189
+        },
+        "Dark Purple Pickles": {
+          "normal": 238
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 5,
+      "growth notes": "When harvested, each Eggplant bush gives 1 Eggplant every 5 days, with a 0.2% chance for more Eggplants."
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Eggplant Parmesan": {
+        "Image": "",
+        "Description": "Tangy, cheesy, and wonderful.",
+        "Ingredients": [
+          "Eggplant(1)",
+          "Tomato(1)"
+        ],
+        "Energy": 175,
+        "Health": 78,
+        "Buff(s)": "Mining (+1) Defense (+3)",
+        "Buff Duration": "4m 39s",
+        "Recipe Source(s)": "Lewis (Mail - 7+ )",
+        "Sell Price": 200
+      },
+      "Survival Burger": {
+        "Image": "",
+        "Description": "A convenient snack for the explorer.",
+        "Ingredients": [
+          "Bread(1)",
+          "Cave Carrot(1)",
+          "Eggplant(1)"
+        ],
+        "Energy": 125,
+        "Health": 56,
+        "Buff(s)": "Foraging (+3)",
+        "Buff Duration": "5m 35s",
+        "Recipe Source(s)": "Foraging Level 8",
+        "Sell Price": 180
+      }
+    },
+    "Bundles": {
+      "items": [
+        "Eggplant is used in the Fall Crops Bundle in the Pantry.",
+        "Five gold quality Eggplants may be an option for the remixed Quality Crops Bundle in the Pantry."
+      ]
+    },
+    "Quests": {
+      "items": [
+        "Eggplant may be randomly requested in Fall at the \"Help Wanted\" board outside Pierre's General Store for a reward of 180g and 150 Friendship points."
+      ]
+    }
+  },
+  "Fairy Rose": {
+    "Seed": "Fairy Seeds",
+    "Growth Time": "12 days",
+    "Season": "Fall",
+    "XP": "29 Farming XP",
+    "Energy": {
+      "normal": 45,
+      "silver": 63,
+      "gold": 81,
+      "iridium": 117
+    },
+    "Health": {
+      "normal": 20,
+      "silver": 28,
+      "gold": 36,
+      "iridium": 52
+    },
+    "Sell Prices": {
+      "Base": {
+        "Fairy Rose": {
+          "normal": 290,
+          "silver": 362,
+          "gold": 435,
+          "iridium": 580
+        }
+      },
+      "Tiller(+10%)": {
+        "Fairy Rose": {
+          "normal": 319,
+          "silver": 398,
+          "gold": 478,
+          "iridium": 638
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Honey": {
+          "normal": 680
+        }
+      },
+      "Artisan(+40%)": {
+        "Honey": {
+          "normal": 952
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Evelyn",
+        "Jas"
+      ],
+      "Like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Clint",
+        "George",
+        "Sebastian"
+      ]
+    },
+    "Recipes": {
+      "Fairy Dust": {
+        "Image": "",
+        "Description": "Sprinkle on kegs, furnaces, and other refining equipment to instantly receive their product.",
+        "Ingredients": [
+          "Diamond(1)",
+          "Fairy Rose(1)"
+        ],
+        "Recipe Source(s)": "\"The Pirate's Wife\" quest",
+        "Sell Price": 300
+      }
+    },
+    "Bundles": {
+      "text": "Fairy Rose is one of the options for the Garden Bundle in the Pantry (Remixed)."
+    },
+    "Quests": {
+      "text": "Fairy Rose is not used in any quests."
+    }
+  },
+  "Garlic": {
+    "Seed": "Garlic Seeds",
+    "Growth Time": "4 days",
+    "Season": "Spring",
+    "XP": "12 Farming XP",
+    "Energy": {
+      "normal": 20,
+      "silver": 28,
+      "gold": 36,
+      "iridium": 52
+    },
+    "Health": {
+      "normal": 9,
+      "silver": 12,
+      "gold": 16,
+      "iridium": 23
+    },
+    "Sell Prices": {
+      "Base": {
+        "Garlic": {
+          "normal": 60,
+          "silver": 75,
+          "gold": 90,
+          "iridium": 120
+        }
+      },
+      "Tiller(+10%)": {
+        "Garlic": {
+          "normal": 66,
+          "silver": 82,
+          "gold": 99,
+          "iridium": 132
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "White Juice": {
+          "normal": 135
+        },
+        "White Pickles": {
+          "normal": 170
+        }
+      },
+      "Artisan(+40%)": {
+        "White Juice": {
+          "normal": 189
+        },
+        "White Pickles": {
+          "normal": 238
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "George",
+        "Gus",
+        "Harvey",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Jodi",
+        "Sam",
+        "Vincent"
+      ],
+      "Hate": [
+        "Evelyn",
+        "Pierre"
+      ]
+    },
+    "Recipes": {
+      "Escargot": {
+        "Image": "",
+        "Description": "Butter-soaked snails cooked to perfection.",
+        "Ingredients": [
+          "Snail(1)",
+          "Garlic(1)"
+        ],
+        "Energy": 225,
+        "Health": 101,
+        "Buff(s)": "Fishing (+2)",
+        "Buff Duration": "16m 47s",
+        "Recipe Source(s)": "Willy (Mail - 5+ )",
+        "Sell Price": 125
+      },
+      "Fiddlehead Risotto": {
+        "Image": "",
+        "Description": "A creamy rice dish served with sauteed fern heads. It's a little bland.",
+        "Ingredients": [
+          "Oil(1)",
+          "Fiddlehead Fern(1)",
+          "Garlic(1)"
+        ],
+        "Energy": 225,
+        "Health": 101,
+        "Buff(s)": "N/A",
+        "Buff Duration": "N/A",
+        "Recipe Source(s)": "The Queen of Sauce 28 Fall, Year 2",
+        "Sell Price": 350
+      },
+      "Oil of Garlic": {
+        "Image": "",
+        "Description": "Drink this and weaker monsters will avoid you.",
+        "Ingredients": [
+          "Garlic(10)",
+          "Oil(1)"
+        ],
+        "Energy": 200,
+        "Health": 89,
+        "Buff(s)": "Oil of Garlic Buff",
+        "Buff Duration": "10m",
+        "Recipe Source(s)": "Combat Level 6",
+        "Sell Price": null
+      }
+    },
+    "Bundles": {
+      "text": "Garlic is not used in any bundles."
+    },
+    "Quests": {
+      "items": [
+        "A fully-grown and unharvested Garlic is required for Gourmand Frog's puzzle on Ginger Island."
+      ]
+    }
+  },
+  "Grape": {
+    "Source": "Foraging • Farming",
+    "Seed": "Summer Seeds (Summer) Grape Starter (Fall)",
+    "Growth Time": "7 days (Summer Seeds) 10 days (Grape Starter)",
+    "Season": "Summer (Summer Seeds and Foraging) Fall (Grape Starter)",
+    "XP": "Summer Seeds: 2 Foraging XP and 3 Farming XP Foraging: 7 Foraging XP Grape Starter: 14 Farming XP",
+    "Energy": {
+      "normal": 38,
+      "silver": 53,
+      "gold": 68,
+      "iridium": 98
+    },
+    "Health": {
+      "normal": 17,
+      "silver": 23,
+      "gold": 30,
+      "iridium": 44
+    },
+    "Sell Prices": {
+      "Base": {
+        "Grape": {
+          "normal": 80,
+          "silver": 100,
+          "gold": 120,
+          "iridium": 160
+        }
+      },
+      "Tiller(+10%)": {
+        "Grape": {
+          "normal": 88,
+          "silver": 110,
+          "gold": 132,
+          "iridium": 176
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Dark Purple Wine": {
+          "normal": 240,
+          "silver": 300,
+          "gold": 360,
+          "iridium": 480
+        },
+        "Dark Purple Jelly": {
+          "normal": 210
+        },
+        "Raisins": {
+          "normal": 600
+        }
+      },
+      "Artisan(+40%)": {
+        "Dark Purple Wine": {
+          "normal": 336,
+          "silver": 420,
+          "gold": 504,
+          "iridium": 672
+        },
+        "Dark Purple Jelly": {
+          "normal": 294
+        },
+        "Raisins": {
+          "normal": 840
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 3,
+      "growth notes": "You cannot walk through grape plants grown from a Grape Starter at any stage of growth. You can walk through dead Grape plants."
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Vincent"
+      ],
+      "Like": [
+        "Demetrius",
+        "Elliott",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Linus",
+        "Pam",
+        "Robin",
+        "Sandy",
+        "Shane"
+      ],
+      "Neutral": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Dwarf",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Krobus",
+        "Leo",
+        "Lewis",
+        "Marnie",
+        "Maru",
+        "Pierre",
+        "Sam",
+        "Sebastian",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas"
+      ],
+      "Hate": [
+        "Penny"
+      ]
+    },
+    "Recipes": {
+      "Wild Seeds (Su)": {
+        "Image": "",
+        "Description": "An assortment of wild summer seeds. (Produces 10 Summer Seeds per craft.)",
+        "Ingredients": [
+          "Spice Berry(1)",
+          "Grape(1)",
+          "Sweet Pea(1)"
+        ],
+        "Recipe Source": "Foraging Level 4",
+        "Sell Price": 55
+      }
+    },
+    "Bundles": {
+      "text": "A Grape is used in the Summer Foraging Bundle in the Crafts Room."
+    },
+    "Quests": {
+      "items": [
+        "The Grape may be randomly requested in Summer at the \"Help Wanted\" board outside Pierre's General Store for a reward of 240g and 150 Friendship points."
+      ]
+    }
+  },
+  "Green Bean": {
+    "Seed": "Bean Starter",
+    "Growth Time": "10 days",
+    "Season": "Spring",
+    "XP": "9 Farming XP",
+    "Energy": {
+      "normal": 25,
+      "silver": 35,
+      "gold": 45,
+      "iridium": 65
+    },
+    "Health": {
+      "normal": 11,
+      "silver": 15,
+      "gold": 20,
+      "iridium": 29
+    },
+    "Sell Prices": {
+      "Base": {
+        "Green Bean": {
+          "normal": 40,
+          "silver": 50,
+          "gold": 60,
+          "iridium": 80
+        }
+      },
+      "Tiller(+10%)": {
+        "Green Bean": {
+          "normal": 44,
+          "silver": 55,
+          "gold": 66,
+          "iridium": 88
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Green Juice": {
+          "normal": 90
+        },
+        "Green Pickles": {
+          "normal": 130
+        }
+      },
+      "Artisan(+40%)": {
+        "Green Juice": {
+          "normal": 126
+        },
+        "Green Pickles": {
+          "normal": 182
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 3,
+      "growth notes": "You cannot walk through green beans at any stage of growth.  You can walk through dead Green Bean plants."
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Bean Hotpot": {
+        "Image": "",
+        "Description": "It sure is healthy.",
+        "Ingredients": [
+          "Green Bean(2)"
+        ],
+        "Energy": 125,
+        "Health": 56,
+        "Buff(s)": "Max Energy (+30) Magnetism (+32)",
+        "Buff Duration": "7m",
+        "Recipe Source(s)": "Clint (Mail - 7+ )",
+        "Sell Price": 100
+      }
+    },
+    "Bundles": {
+      "items": [
+        "Green Bean is used in the Spring Crops Bundle in the Pantry.",
+        "Five gold quality Green Beans may be an option in the remixed Quality Crops Bundle in the Pantry."
+      ]
+    },
+    "Quests": {
+      "items": [
+        "The Green Bean may be randomly requested in Spring at the \"Help Wanted\" board outside Pierre's General Store for a reward of 120g and 150 Friendship points."
+      ]
+    }
+  },
+  "Hops": {
+    "Seed": "Hops Starter",
+    "Growth Time": "11 days",
+    "Season": "Summer",
+    "XP": "6 Farming XP",
+    "Energy": {
+      "normal": 45,
+      "silver": 63,
+      "gold": 81,
+      "iridium": 117
+    },
+    "Health": {
+      "normal": 20,
+      "silver": 28,
+      "gold": 36,
+      "iridium": 52
+    },
+    "Sell Prices": {
+      "Base": {
+        "Hops": {
+          "normal": 25,
+          "silver": 31,
+          "gold": 37,
+          "iridium": 50
+        }
+      },
+      "Tiller(+10%)": {
+        "Hops": {
+          "normal": 27,
+          "silver": 34,
+          "gold": 40,
+          "iridium": 55
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Pale Ale": {
+          "normal": 300,
+          "silver": 375,
+          "gold": 450,
+          "iridium": 600
+        },
+        "Green Pickles": {
+          "normal": 100
+        }
+      },
+      "Artisan(+40%)": {
+        "Pale Ale": {
+          "normal": 420,
+          "silver": 525,
+          "gold": 630,
+          "iridium": 840
+        },
+        "Green Pickles": {
+          "normal": 140
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 1,
+      "growth notes": "You cannot walk through Hops at any stage of growth.  You can walk through dead Hops plants."
+    },
+    "Villager Reactions": {
+      "Neutral": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ],
+      "Hate": [
+        "Leo",
+        "Penny"
+      ]
+    },
+    "Bundles": {
+      "text": "Five Hops are one of the options in the Wild Medicine Bundle in the Crafts Room (Remixed)."
+    }
+  },
+  "Hot Pepper": {
+    "Seed": "Pepper Seeds",
+    "Growth Time": "5 days",
+    "Season": "Summer",
+    "XP": "9 Farming XP",
+    "Energy": {
+      "normal": 13,
+      "silver": 18,
+      "gold": 23,
+      "iridium": 33
+    },
+    "Health": {
+      "normal": 5,
+      "silver": 8,
+      "gold": 10,
+      "iridium": 14
+    },
+    "Sell Prices": {
+      "Base": {
+        "Hot Pepper": {
+          "normal": 40,
+          "silver": 50,
+          "gold": 60,
+          "iridium": 80
+        }
+      },
+      "Tiller(+10%)": {
+        "Hot Pepper": {
+          "normal": 44,
+          "silver": 55,
+          "gold": 66,
+          "iridium": 88
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Red Wine": {
+          "normal": 120,
+          "silver": 150,
+          "gold": 180,
+          "iridium": 240
+        },
+        "Red Jelly": {
+          "normal": 130
+        },
+        "Red Dried Fruit": {
+          "normal": 325
+        }
+      },
+      "Artisan(+40%)": {
+        "Red Wine": {
+          "normal": 168,
+          "silver": 210,
+          "gold": 252,
+          "iridium": 336
+        },
+        "Red Jelly": {
+          "normal": 182
+        },
+        "Red Dried Fruit": {
+          "normal": 455
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 3,
+      "growth notes": "When harvested, each Hot Pepper plant gives 1 Hot Pepper every 3 days, with a 3% chance for more Hot Peppers."
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Lewis",
+        "Shane"
+      ],
+      "Like": [
+        "Demetrius",
+        "Elliott",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Linus",
+        "Pam",
+        "Robin",
+        "Sandy"
+      ],
+      "Neutral": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Dwarf",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Krobus",
+        "Leo",
+        "Marnie",
+        "Maru",
+        "Penny",
+        "Pierre",
+        "Sam",
+        "Sebastian",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Pepper Poppers": {
+        "Image": "",
+        "Description": "Spicy breaded peppers filled with cheese.",
+        "Ingredients": [
+          "Hot Pepper(1)",
+          "Cheese(1)"
+        ],
+        "Energy": 130,
+        "Health": 58,
+        "Buff(s)": "Farming (+2) Speed (+1)",
+        "Buff Duration": "7m",
+        "Recipe Source(s)": "Shane (Mail - 3+ )",
+        "Sell Price": 200
+      },
+      "Spicy Eel": {
+        "Image": "",
+        "Description": "It's really spicy! Be careful.",
+        "Ingredients": [
+          "Eel(1)",
+          "Hot Pepper(1)"
+        ],
+        "Energy": 115,
+        "Health": 51,
+        "Buff(s)": "Luck (+1) Speed (+1)",
+        "Buff Duration": "7m",
+        "Recipe Source(s)": "George (Mail - 7+ )",
+        "Sell Price": 175
+      },
+      "Tropical Curry": {
+        "Image": "",
+        "Description": "An exotic, fragrant curry served in a pineapple bowl.",
+        "Ingredients": [
+          "Coconut(1)",
+          "Pineapple(1)",
+          "Hot Pepper(1)"
+        ],
+        "Energy": 150,
+        "Health": 67,
+        "Buff(s)": "Foraging (+4)",
+        "Buff Duration": "5m 1s",
+        "Recipe Source(s)": "Ginger Island Resort for data-sort-value=\"2000\"> 2,000g",
+        "Sell Price": 500
+      }
+    },
+    "Bundles": {
+      "items": [
+        "Hot Pepper is used in the Summer Crops Bundle in the Pantry.",
+        "Five gold quality Hot Peppers may be an option for the remixed Quality Crops Bundle in the Pantry."
+      ]
+    },
+    "Quests": {
+      "items": [
+        "George requests a Hot Pepper by mail on the 25th of Summer in the \"Knee Therapy\" Quest.  The reward is 200g and 1 Friendship heart.",
+        "Hot Pepper may be randomly requested in Summer at the \"Help Wanted\" board outside Pierre's General Store for a reward of 120g and 150 Friendship points."
+      ]
+    }
+  },
+  "Kale": {
+    "Seed": "Kale Seeds",
+    "Growth Time": "6 days",
+    "Season": "Spring",
+    "XP": "17 Farming XP",
+    "Energy": {
+      "normal": 50,
+      "silver": 70,
+      "gold": 90,
+      "iridium": 130
+    },
+    "Health": {
+      "normal": 22,
+      "silver": 31,
+      "gold": 40,
+      "iridium": 58
+    },
+    "Sell Prices": {
+      "Base": {
+        "Kale": {
+          "normal": 110,
+          "silver": 137,
+          "gold": 165,
+          "iridium": 220
+        }
+      },
+      "Tiller(+10%)": {
+        "Kale": {
+          "normal": 121,
+          "silver": 150,
+          "gold": 181,
+          "iridium": 242
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Green Juice": {
+          "normal": 247
+        },
+        "Green Pickles": {
+          "normal": 270
+        }
+      },
+      "Artisan(+40%)": {
+        "Green Juice": {
+          "normal": 345
+        },
+        "Green Pickles": {
+          "normal": 378
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Salmon Dinner": {
+        "Image": "",
+        "Description": "The lemon spritz makes it special.",
+        "Ingredients": [
+          "Salmon(1)",
+          "Amaranth(1)",
+          "Kale(1)"
+        ],
+        "Energy": 125,
+        "Health": 56,
+        "Recipe Source(s)": "Gus (Mail - 3+ )",
+        "Sell Price": 300
+      },
+      "Stir Fry": {
+        "Image": "",
+        "Description": "Julienned vegetables on a bed of rice.",
+        "Ingredients": [
+          "Cave Carrot(1)",
+          "Common Mushroom(1)",
+          "Kale(1)",
+          "Oil(1)"
+        ],
+        "Energy": 200,
+        "Health": 90,
+        "Recipe Source(s)": "The Queen of Sauce 7 Spring, Year 1",
+        "Sell Price": 335
+      }
+    },
+    "Bundles": {
+      "text": "Kale may be chosen as one of the options for the remixed Spring Crops Bundle in the Pantry."
+    },
+    "Quests": {
+      "items": [
+        "Kale may be randomly requested in Spring (year 2+) at the \"Help Wanted\" board outside Pierre's General Store for a reward of 330g and 150 Friendship points."
+      ]
+    }
+  },
+  "Melon": {
+    "Seed": "Melon Seeds",
+    "Growth Time": "12 days",
+    "Season": "Summer",
+    "XP": "27 Farming XP",
+    "Energy": {
+      "normal": 113,
+      "silver": 158,
+      "gold": 203,
+      "iridium": 293
+    },
+    "Health": {
+      "normal": 50,
+      "silver": 71,
+      "gold": 91,
+      "iridium": 131
+    },
+    "Sell Prices": {
+      "Base": {
+        "Melon": {
+          "normal": 250,
+          "silver": 312,
+          "gold": 375,
+          "iridium": 500
+        }
+      },
+      "Tiller(+10%)": {
+        "Melon": {
+          "normal": 275,
+          "silver": 343,
+          "gold": 412,
+          "iridium": 550
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Pink Wine": {
+          "normal": 750,
+          "silver": 937
+        },
+        "null": {
+          "null": null
+        },
+        "Pink Jelly": {
+          "normal": 550
+        }
+      },
+      "Artisan(+40%)": {
+        "null": {
+          "null": null
+        },
+        "Pink Jelly": {
+          "normal": 770
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null,
+      "growth notes": "Melons can become aGiant Crop."
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Penny"
+      ],
+      "Like": [
+        "Demetrius",
+        "Elliott",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Linus",
+        "Pam",
+        "Robin",
+        "Sandy",
+        "Shane"
+      ],
+      "Neutral": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Dwarf",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Krobus",
+        "Leo",
+        "Lewis",
+        "Marnie",
+        "Maru",
+        "Pierre",
+        "Sam",
+        "Sebastian",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Fruit Salad": {
+        "Image": "",
+        "Description": "A delicious combination of summer fruits.",
+        "Ingredients": [
+          "Blueberry(1)",
+          "Melon(1)",
+          "Apricot(1)"
+        ],
+        "Energy": 263,
+        "Health": 118,
+        "Recipe Source(s)": "The Queen of Sauce 7 Fall, Year 2",
+        "Sell Price": 450
+      },
+      "Pink Cake": {
+        "Image": "",
+        "Description": "There's little heart candies on top.",
+        "Ingredients": [
+          "Melon(1)",
+          "Wheat Flour(1)",
+          "Sugar(1)",
+          "Egg(1)"
+        ],
+        "Energy": 250,
+        "Health": 112,
+        "Recipe Source(s)": "The Queen of Sauce 21 Summer, Year 2",
+        "Sell Price": 480
+      }
+    },
+    "Bundles": {
+      "items": [
+        "Melon is used in the Summer Crops Bundle in the Pantry.",
+        "Five gold quality Melons are one of the options for the Quality Crops Bundle in the Pantry."
+      ]
+    },
+    "Quests": {
+      "items": [
+        "Demetrius requests a melon by mail on the 20th of Summer in the \"Crop Research\" Quest.  The reward is 550g and 1 Friendship heart.",
+        "Melon may be randomly requested in Summer at the \"Help Wanted\" board outside Pierre's General Store for a reward of 750g and 150 Friendship points.",
+        "A fully-grown and unharvested Melon is required for Gourmand Frog's puzzle on Ginger Island."
+      ]
+    }
+  },
+  "Parsnip": {
+    "Seed": "Parsnip Seeds",
+    "Growth Time": "4 days",
+    "Season": "Spring",
+    "XP": "8 Farming XP",
+    "Energy": {
+      "normal": 25,
+      "silver": 35,
+      "gold": 45,
+      "iridium": 65
+    },
+    "Health": {
+      "normal": 11,
+      "silver": 15,
+      "gold": 20,
+      "iridium": 29
+    },
+    "Sell Prices": {
+      "Base": {
+        "Parsnip": {
+          "normal": 35,
+          "silver": 43,
+          "gold": 52,
+          "iridium": 70
+        }
+      },
+      "Tiller(+10%)": {
+        "Parsnip": {
+          "normal": 38,
+          "silver": 47,
+          "gold": 57,
+          "iridium": 77
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Yellow Juice": {
+          "normal": 78
+        },
+        "Yellow Pickles": {
+          "normal": 120
+        }
+      },
+      "Artisan(+40%)": {
+        "Yellow Juice": {
+          "normal": 109
+        },
+        "Yellow Pickles": {
+          "normal": 168
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Pam"
+      ],
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Farmer's Lunch": {
+        "Image": "",
+        "Description": "This'll keep you going.",
+        "Ingredients": [
+          "Omelet(1)",
+          "Parsnip(1)"
+        ],
+        "Energy": 200,
+        "Health": 90,
+        "Buff(s)": "Farming (+3)",
+        "Buff Duration": "5m 35s",
+        "Recipe Source(s)": "Farming Level 3",
+        "Sell Price": 150
+      },
+      "Parsnip Soup": {
+        "Image": "",
+        "Description": "It's fresh and hearty.",
+        "Ingredients": [
+          "Parsnip(1)",
+          "Milk(1)",
+          "Vinegar(1)"
+        ],
+        "Energy": 85,
+        "Health": 38,
+        "Buff(s)": "N/A",
+        "Buff Duration": "N/A",
+        "Recipe Source(s)": "Caroline (Mail - 3+ )",
+        "Sell Price": 120
+      }
+    },
+    "Bundles": {
+      "items": [
+        "Parsnip is used in the Spring Crops Bundle in the Pantry.",
+        "Five gold quality Parsnips are an option for the Quality Crops Bundle in the Pantry."
+      ]
+    },
+    "Quests": {
+      "items": [
+        "Cultivate and harvest a Parsnip for the \"Getting Started\" Quest.",
+        "Parsnip may be randomly requested in Spring at the \"Help Wanted\" board outside Pierre's General Store for a reward of 105g and 150 Friendship points."
+      ]
+    }
+  },
+  "Pineapple": {
+    "Seed": "Pineapple Seeds",
+    "Growth Time": "14 days",
+    "Season": "All on Ginger Island Summer in the valley",
+    "XP": "30 Farming XP",
+    "Energy": {
+      "normal": 138,
+      "silver": 193,
+      "gold": 248,
+      "iridium": 358
+    },
+    "Health": {
+      "normal": 62,
+      "silver": 86,
+      "gold": 111,
+      "iridium": 161
+    },
+    "Sell Prices": {
+      "Base": {
+        "Pineapple": {
+          "normal": 300,
+          "silver": 375,
+          "gold": 450,
+          "iridium": 600
+        }
+      },
+      "Tiller(+10%)": {
+        "Pineapple": {
+          "normal": 330,
+          "silver": 412,
+          "gold": 495,
+          "iridium": 660
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Yellow Wine": {
+          "normal": 900
+        },
+        "null": {
+          "null": null
+        },
+        "Yellow Jelly": {
+          "normal": 650
+        }
+      },
+      "Artisan(+40%)": {
+        "null": {
+          "null": null
+        },
+        "Yellow Jelly": {
+          "normal": 910
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 7
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Demetrius",
+        "Elliott",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Linus",
+        "Pam",
+        "Robin",
+        "Sandy",
+        "Shane"
+      ],
+      "Neutral": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Dwarf",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Krobus",
+        "Leo",
+        "Lewis",
+        "Marnie",
+        "Maru",
+        "Penny",
+        "Pierre",
+        "Sam",
+        "Sebastian",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Tropical Curry": {
+        "Image": "",
+        "Description": "An exotic, fragrant curry served in a pineapple bowl.",
+        "Ingredients": [
+          "Coconut(1)",
+          "Pineapple(1)",
+          "Hot Pepper(1)"
+        ],
+        "Energy": 150,
+        "Health": 67,
+        "Buff(s)": "Foraging (+4)",
+        "Buff Duration": "5m 1s",
+        "Recipe Source(s)": "Ginger Island Resort for data-sort-value=\"2000\"> 2,000g",
+        "Sell Price": 500
+      }
+    },
+    "Quests": {
+      "items": [
+        "One Pineapple may be requested by Lionfish in a Fish Pond quest to increase the capacity of the pond from 3 to 5.",
+        "Caroline may request 100 Pineapples in the \"Island Ingredients\" Special Order. The reward is gold equivalent to 50% of base crop price and the Solar Panel recipe."
+      ]
+    }
+  },
+  "Poppy": {
+    "Seed": "Poppy Seeds",
+    "Growth Time": "7 days",
+    "Season": "Summer",
+    "XP": "20 Farming XP",
+    "Energy": {
+      "normal": 45,
+      "silver": 63,
+      "gold": 81,
+      "iridium": 117
+    },
+    "Health": {
+      "normal": 20,
+      "silver": 28,
+      "gold": 36,
+      "iridium": 52
+    },
+    "Sell Prices": {
+      "Base": {
+        "Poppy": {
+          "normal": 140,
+          "silver": 175,
+          "gold": 210,
+          "iridium": 280
+        }
+      },
+      "Tiller(+10%)": {
+        "Poppy": {
+          "normal": 154,
+          "silver": 192,
+          "gold": 231,
+          "iridium": 308
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Honey": {
+          "normal": 380
+        }
+      },
+      "Artisan(+40%)": {
+        "Honey": {
+          "normal": 532
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Penny"
+      ],
+      "Hate": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ]
+    },
+    "Recipes": {
+      "Poppyseed Muffin": {
+        "Image": "",
+        "Description": "It has a soothing effect.",
+        "Ingredients": [
+          "Poppy(1)",
+          "Wheat Flour(1)",
+          "Sugar(1)"
+        ],
+        "Energy": 150,
+        "Health": 67,
+        "Recipe Source(s)": "The Queen of Sauce 7 Winter, Year 2",
+        "Sell Price": 250
+      }
+    },
+    "Bundles": {
+      "text": "A Poppy is used in the Chef's Bundle on the Bulletin Board."
+    }
+  },
+  "Potato": {
+    "Seed": "Potato Seeds",
+    "Growth Time": "6 days",
+    "Season": "Spring",
+    "XP": "14 Farming XP",
+    "Energy": {
+      "normal": 25,
+      "silver": 35,
+      "gold": 45,
+      "iridium": 65
+    },
+    "Health": {
+      "normal": 11,
+      "silver": 15,
+      "gold": 20,
+      "iridium": 29
+    },
+    "Sell Prices": {
+      "Base": {
+        "Potato": {
+          "normal": 80,
+          "silver": 100,
+          "gold": 120,
+          "iridium": 160
+        }
+      },
+      "Tiller(+10%)": {
+        "Potato": {
+          "normal": 88,
+          "silver": 110,
+          "gold": 132,
+          "iridium": 176
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Brown Juice": {
+          "normal": 180
+        },
+        "Brown Pickles": {
+          "normal": 210
+        }
+      },
+      "Artisan(+40%)": {
+        "Brown Juice": {
+          "normal": 252
+        },
+        "Brown Pickles": {
+          "normal": 294
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null,
+      "growth notes": "When harvested, each Potato plant gives 1 potato, with a random chance to produce extra potatoes, partially based on DailyLuck.[1]"
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Hashbrowns": {
+        "Image": "",
+        "Description": "Crispy and golden-brown!",
+        "Ingredients": [
+          "Potato(1)",
+          "Oil(1)"
+        ],
+        "Energy": 90,
+        "Health": 40,
+        "Buff(s)": "Farming (+1)",
+        "Buff Duration": "5m 35s",
+        "Recipe Source(s)": "The Queen of Sauce 14 Spring, Year 2 Stardrop Saloon for data-sort-value=\"50\"> 50g",
+        "Sell Price": 120
+      }
+    },
+    "Bundles": {
+      "items": [
+        "Potato is used in the Spring Crops Bundle in the Pantry.",
+        "Five gold quality Potatoes may be an option for the remixed Quality Crops Bundle in the Pantry."
+      ]
+    },
+    "Quests": {
+      "items": [
+        "Twelve Potatos must be kegged for the \"The Strong Stuff\" special order.",
+        "The Potato may be randomly requested in Spring at the \"Help Wanted\" board outside Pierre's General Store for a reward of 240g and 150 Friendship points."
+      ]
+    }
+  },
+  "Powdermelon": {
+    "Seed": "Powdermelon Seeds",
+    "Growth Time": "7 days",
+    "Season": "Winter",
+    "XP": "12 Farming XP",
+    "Energy": {
+      "normal": 63,
+      "silver": 88,
+      "gold": 113,
+      "iridium": 163
+    },
+    "Health": {
+      "normal": 28,
+      "silver": 39,
+      "gold": 50,
+      "iridium": 73
+    },
+    "Sell Prices": {
+      "Base": {
+        "Powdermelon": {
+          "normal": 60,
+          "silver": 75,
+          "gold": 90,
+          "iridium": 120
+        }
+      },
+      "Tiller(+10%)": {
+        "Powdermelon": {
+          "normal": 66,
+          "silver": 82,
+          "gold": 99,
+          "iridium": 132
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "White Wine": {
+          "normal": 180,
+          "silver": 225,
+          "gold": 270,
+          "iridium": 360
+        },
+        "White Jelly": {
+          "normal": 170
+        },
+        "White Dried Fruit": {
+          "normal": 475
+        }
+      },
+      "Artisan(+40%)": {
+        "White Wine": {
+          "normal": 252,
+          "silver": 315,
+          "gold": 378,
+          "iridium": 504
+        },
+        "White Jelly": {
+          "normal": 238
+        },
+        "White Dried Fruit": {
+          "normal": 665
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null,
+      "growth notes": "Powdermelon can become aGiant Crop."
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Demetrius",
+        "Elliott",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Linus",
+        "Pam",
+        "Robin",
+        "Sandy",
+        "Shane"
+      ],
+      "Neutral": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Dwarf",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Krobus",
+        "Leo",
+        "Lewis",
+        "Marnie",
+        "Maru",
+        "Penny",
+        "Pierre",
+        "Sam",
+        "Sebastian",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Vincent"
+      ]
+    },
+    "Bundles": {
+      "text": "Five Powdermelons may be used as one of the options for the Winter Star Bundle on the Bulletin Board (Remixed)."
+    },
+    "Quests": {
+      "text": "Powdermelon is not used in any quests."
+    }
+  },
+  "Pumpkin": {
+    "Seed": "Pumpkin Seeds",
+    "Growth Time": "13 days",
+    "Season": "Fall",
+    "XP": "31 Farming XP",
+    "Energy": "Inedible",
+    "Sell Prices": {
+      "Base": {
+        "Pumpkin": {
+          "normal": 320,
+          "silver": 400,
+          "gold": 480,
+          "iridium": 640
+        }
+      },
+      "Tiller(+10%)": {
+        "Pumpkin": {
+          "normal": 352,
+          "silver": 440,
+          "gold": 528,
+          "iridium": 704
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Orange Juice": {
+          "normal": 720
+        },
+        "Orange Pickles": {
+          "normal": 690
+        }
+      },
+      "Artisan(+40%)": {
+        "null": {
+          "null": null
+        },
+        "Orange Pickles": {
+          "normal": 966
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null,
+      "growth notes": "Pumpkin can become aGiant Crop."
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Abigail",
+        "Krobus",
+        "Willy"
+      ],
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Autumn's Bounty": {
+        "Image": "",
+        "Description": "A taste of the season.",
+        "Ingredients": [
+          "Yam(1)",
+          "Pumpkin(1)"
+        ],
+        "Energy": 220,
+        "Health": 99,
+        "Buff(s)": "Foraging (+2) Defense (+2)",
+        "Buff Duration": "7m 41s",
+        "Recipe Source(s)": "Demetrius (Mail - 7+ )",
+        "Sell Price": 350
+      },
+      "Pumpkin Pie": {
+        "Image": "",
+        "Description": "Silky pumpkin cream in a flaky crust.",
+        "Ingredients": [
+          "Pumpkin(1)",
+          "Wheat Flour(1)",
+          "Milk(1)",
+          "Sugar(1)"
+        ],
+        "Energy": 225,
+        "Health": 101,
+        "Buff(s)": "N/A",
+        "Buff Duration": "N/A",
+        "Recipe Source(s)": "The Queen of Sauce 21 Winter, Year 1",
+        "Sell Price": 385
+      },
+      "Pumpkin Soup": {
+        "Image": "",
+        "Description": "A seasonal favorite.",
+        "Ingredients": [
+          "Pumpkin(1)",
+          "Milk(1)"
+        ],
+        "Energy": 200,
+        "Health": 90,
+        "Buff(s)": "Defense (+2) Luck (+2)",
+        "Buff Duration": "7m 41s",
+        "Recipe Source(s)": "Robin (Mail - 7+ )",
+        "Sell Price": 300
+      },
+      "Jack-O-Lantern": {
+        "Image": "",
+        "Description": "A whimsical fall decoration.",
+        "Ingredients": [
+          "Pumpkin(1)",
+          "Torch(1)"
+        ],
+        "Recipe Source": "Spirit's Eve Festival"
+      }
+    },
+    "Bundles": {
+      "items": [
+        "Pumpkin is used in the Fall Crops Bundle in the Pantry.",
+        "Five gold quality Pumpkins are one of the options for the Quality Crops Bundle in the Pantry."
+      ]
+    },
+    "Quests": {
+      "items": [
+        "Caroline requests a pumpkin by mail on the 19th of Fall in the \"Carving Pumpkins\" Quest.  The reward is 500g and 1 Friendship heart.",
+        "Pumpkin may be randomly requested in Fall at the \"Help Wanted\" board outside Pierre's General Store for a reward of 960g and 150 Friendship points."
+      ]
+    }
+  },
+  "Qi Fruit": {
+    "Seed": "Qi Bean",
+    "Growth Time": "4 days",
+    "Season": "All",
+    "Energy": {
+      "normal": 3
+    },
+    "Health": {
+      "normal": 1
+    },
+    "Sell Prices": {
+      "Base": {
+        "Qi Fruit": {
+          "normal": 1
+        }
+      },
+      "Tiller(+10%)": {
+        "Qi Fruit": {
+          "normal": 1
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Blue Wine": {
+          "normal": 3,
+          "silver": 3,
+          "gold": 4,
+          "iridium": 6
+        },
+        "Blue Jelly": {
+          "normal": 52
+        },
+        "Blue Dried Fruit": {
+          "normal": 32
+        }
+      },
+      "Artisan(+40%)": {
+        "Blue Wine": {
+          "normal": 4,
+          "silver": 4,
+          "gold": 5,
+          "iridium": 8
+        },
+        "Blue Jelly": {
+          "normal": 72
+        },
+        "Blue Dried Fruit": {
+          "normal": 44
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null,
+      "growth notes": "Qi Fruit can become aGiant Crop."
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Demetrius",
+        "Elliott",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Linus",
+        "Pam",
+        "Robin",
+        "Sandy",
+        "Shane"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Dwarf",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Jas",
+        "Krobus",
+        "Leo",
+        "Lewis",
+        "Marnie",
+        "Maru",
+        "Penny",
+        "Pierre",
+        "Sam",
+        "Sebastian",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ]
+    },
+    "Bundles": {
+      "text": "Qi Fruit is not used in any bundles."
+    },
+    "Quests": {
+      "items": [
+        "Mr. Qi requests the player to ship 500 Qi Fruit in 28 days in the \"Qi's Crop\" quest. The reward is 100."
+      ]
+    }
+  },
+  "Radish": {
+    "Seed": "Radish Seeds",
+    "Growth Time": "6 days",
+    "Season": "Summer",
+    "XP": "15 Farming XP",
+    "Energy": {
+      "normal": 45,
+      "silver": 63,
+      "gold": 81,
+      "iridium": 117
+    },
+    "Health": {
+      "normal": 20,
+      "silver": 28,
+      "gold": 36,
+      "iridium": 52
+    },
+    "Sell Prices": {
+      "Base": {
+        "Radish": {
+          "normal": 90,
+          "silver": 112,
+          "gold": 135,
+          "iridium": 180
+        }
+      },
+      "Tiller(+10%)": {
+        "Radish": {
+          "normal": 99,
+          "silver": 123,
+          "gold": 148,
+          "iridium": 198
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Red Juice": {
+          "normal": 202
+        },
+        "Red Pickles": {
+          "normal": 230
+        }
+      },
+      "Artisan(+40%)": {
+        "Red Juice": {
+          "normal": 282
+        },
+        "Red Pickles": {
+          "normal": 322
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Radish Salad": {
+        "Image": "",
+        "Description": "The radishes are so crisp!",
+        "Ingredients": [
+          "Oil(1)",
+          "Vinegar(1)",
+          "Radish(1)"
+        ],
+        "Energy": 200,
+        "Health": 90,
+        "Buff(s)": "N/A",
+        "Buff Duration": "N/A",
+        "Recipe Source(s)": "The Queen of Sauce 21 Spring, Year 1",
+        "Sell Price": 300
+      },
+      "Red Plate": {
+        "Image": "",
+        "Description": "Full of antioxidants.",
+        "Ingredients": [
+          "Red Cabbage(1)",
+          "Radish(1)"
+        ],
+        "Energy": 240,
+        "Health": 108,
+        "Buff(s)": "Max Energy (+50)",
+        "Buff Duration": "3m 30s",
+        "Recipe Source(s)": "Emily (Mail - 7+ )",
+        "Sell Price": 400
+      }
+    },
+    "Bundles": {
+      "text": "Radish is not used in any bundles."
+    },
+    "Quests": {
+      "items": [
+        "The Radish may be randomly requested in Summer at the \"Help Wanted\" board outside Pierre's General Store for a reward of 270g and 150 Friendship points."
+      ]
+    }
+  },
+  "Red Cabbage": {
+    "Seed": "Red Cabbage Seeds",
+    "Growth Time": "9 days",
+    "Season": "Summer",
+    "XP": "28 Farming XP",
+    "Energy": {
+      "normal": 75,
+      "silver": 105,
+      "gold": 135,
+      "iridium": 195
+    },
+    "Health": {
+      "normal": 33,
+      "silver": 47,
+      "gold": 60,
+      "iridium": 87
+    },
+    "Sell Prices": {
+      "Base": {
+        "Red Cabbage": {
+          "normal": 260,
+          "silver": 325,
+          "gold": 390,
+          "iridium": 520
+        }
+      },
+      "Tiller(+10%)": {
+        "Red Cabbage": {
+          "normal": 286,
+          "silver": 357,
+          "gold": 429,
+          "iridium": 572
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Dark Purple Juice": {
+          "normal": 585
+        },
+        "Dark Purple Pickles": {
+          "normal": 570
+        }
+      },
+      "Artisan(+40%)": {
+        "Dark Purple Juice": {
+          "normal": 819
+        },
+        "Dark Purple Pickles": {
+          "normal": 798
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Coleslaw": {
+        "Image": "",
+        "Description": "It's light, fresh and very healthy.",
+        "Ingredients": [
+          "Red Cabbage(1)",
+          "Vinegar(1)",
+          "Mayonnaise(1)"
+        ],
+        "Energy": 213,
+        "Health": 95,
+        "Buff(s)": "N/A",
+        "Buff Duration": "N/A",
+        "Recipe Source(s)": "The Queen of Sauce 14 Spring, Year 1",
+        "Sell Price": 345
+      },
+      "Fish Taco": {
+        "Image": "",
+        "Description": "It smells delicious.",
+        "Ingredients": [
+          "Tuna(1)",
+          "Tortilla(1)",
+          "Red Cabbage(1)",
+          "Mayonnaise(1)"
+        ],
+        "Energy": 165,
+        "Health": 74,
+        "Buff(s)": "Fishing (+2)",
+        "Buff Duration": "7m",
+        "Recipe Source(s)": "Linus (Mail - 7+ )",
+        "Sell Price": 500
+      },
+      "Red Plate": {
+        "Image": "",
+        "Description": "Full of antioxidants.",
+        "Ingredients": [
+          "Red Cabbage(1)",
+          "Radish(1)"
+        ],
+        "Energy": 240,
+        "Health": 108,
+        "Buff(s)": "Max Energy (+50)",
+        "Buff Duration": "3m 30s",
+        "Recipe Source(s)": "Emily (Mail - 7+ )",
+        "Sell Price": 400
+      }
+    },
+    "Bundles": {
+      "text": "Red Cabbage is used in the Dye Bundle on the Bulletin Board."
+    },
+    "Quests": {
+      "items": [
+        "Red Cabbage may be randomly requested in Summer (year 2+) at the \"Help Wanted\" board outside Pierre's General Store for a reward of 780g and 150 Friendship points."
+      ]
+    }
+  },
+  "Rhubarb": {
+    "Seed": "Rhubarb Seeds",
+    "Growth Time": "13 days",
+    "Season": "Spring",
+    "XP": "26 Farming XP",
+    "Energy": "Inedible",
+    "Sell Prices": {
+      "Base": {
+        "Rhubarb": {
+          "normal": 220,
+          "silver": 275,
+          "gold": 330,
+          "iridium": 440
+        }
+      },
+      "Tiller(+10%)": {
+        "Rhubarb": {
+          "normal": 242,
+          "silver": 302,
+          "gold": 363,
+          "iridium": 484
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Red Wine": {
+          "normal": 660,
+          "silver": 825,
+          "gold": 990
+        },
+        "null": {
+          "null": null
+        },
+        "Red Jelly": {
+          "normal": 490
+        }
+      },
+      "Artisan(+40%)": {
+        "Red Wine": {
+          "normal": 924
+        },
+        "null": {
+          "null": null
+        },
+        "Red Jelly": {
+          "normal": 686
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Demetrius",
+        "Elliott",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Linus",
+        "Pam",
+        "Robin",
+        "Sandy",
+        "Shane"
+      ],
+      "Neutral": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Dwarf",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Krobus",
+        "Leo",
+        "Lewis",
+        "Marnie",
+        "Maru",
+        "Penny",
+        "Pierre",
+        "Sam",
+        "Sebastian",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Rhubarb Pie": {
+        "Image": "",
+        "Description": "Mmm, tangy and sweet!",
+        "Ingredients": [
+          "Rhubarb(1)",
+          "Wheat Flour(1)",
+          "Sugar(1)"
+        ],
+        "Energy": 215,
+        "Health": 96,
+        "Recipe Source(s)": "Marnie (Mail - 7+ )",
+        "Sell Price": 400
+      }
+    },
+    "Bundles": {
+      "text": "Rhubarb is not used in any bundles."
+    },
+    "Quests": {
+      "text": "Rhubarb is not used in any quests."
+    }
+  },
+  "Starfruit": {
+    "Seed": "Starfruit Seeds",
+    "Growth Time": "13 days",
+    "Season": "Summer",
+    "XP": "43 Farming XP",
+    "Energy": {
+      "normal": 125,
+      "silver": 175,
+      "gold": 225,
+      "iridium": 325
+    },
+    "Health": {
+      "normal": 56,
+      "silver": 78,
+      "gold": 101,
+      "iridium": 146
+    },
+    "Sell Prices": {
+      "Base": {
+        "Starfruit": {
+          "normal": 750,
+          "silver": 937
+        },
+        "null": {
+          "null": null
+        }
+      },
+      "Tiller(+10%)": {
+        "Starfruit": {
+          "normal": 825
+        },
+        "null": {
+          "null": null
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "null": {
+          "null": null
+        }
+      },
+      "Artisan(+40%)": {
+        "null": {
+          "null": null
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Demetrius",
+        "Elliott",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Linus",
+        "Pam",
+        "Robin",
+        "Sandy",
+        "Shane"
+      ],
+      "Neutral": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Dwarf",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Krobus",
+        "Leo",
+        "Lewis",
+        "Marnie",
+        "Maru",
+        "Penny",
+        "Pierre",
+        "Sam",
+        "Sebastian",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Vincent"
+      ]
+    },
+    "Bundles": {
+      "text": "Starfruit is one of the options in the remixed Dye Bundle on the Bulletin Board."
+    },
+    "Quests": {
+      "items": [
+        "Kent requests a Starfruit by mail on the 15th of Summer (year 2) in the \"A Soldier's Star\" Quest.  The reward is 500g and 1 Friendship heart."
+      ]
+    }
+  },
+  "Strawberry": {
+    "Seed": "Strawberry Seeds",
+    "Growth Time": "8 days",
+    "Season": "Spring",
+    "XP": "18 Farming XP",
+    "Energy": {
+      "normal": 50,
+      "silver": 70,
+      "gold": 90,
+      "iridium": 130
+    },
+    "Health": {
+      "normal": 22,
+      "silver": 31,
+      "gold": 40,
+      "iridium": 58
+    },
+    "Sell Prices": {
+      "Base": {
+        "Strawberry": {
+          "normal": 120,
+          "silver": 150,
+          "gold": 180,
+          "iridium": 240
+        }
+      },
+      "Tiller(+10%)": {
+        "Strawberry": {
+          "normal": 132,
+          "silver": 165,
+          "gold": 198,
+          "iridium": 264
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Red Wine": {
+          "normal": 360,
+          "silver": 450,
+          "gold": 540,
+          "iridium": 720
+        },
+        "Red Jelly": {
+          "normal": 290
+        },
+        "Red Dried Fruit": {
+          "normal": 925
+        }
+      },
+      "Artisan(+40%)": {
+        "Red Wine": {
+          "normal": 504,
+          "silver": 630,
+          "gold": 756
+        },
+        "null": {
+          "null": null
+        },
+        "Red Jelly": {
+          "normal": 406
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 4,
+      "growth notes": "When harvested, each Strawberry plant gives 1 Strawberry every 4 days, with a 2% chance for more Strawberries."
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Demetrius",
+        "Maru"
+      ],
+      "Like": [
+        "Elliott",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Leah",
+        "Linus",
+        "Pam",
+        "Robin",
+        "Sandy",
+        "Shane"
+      ],
+      "Neutral": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Dwarf",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Krobus",
+        "Leo",
+        "Lewis",
+        "Marnie",
+        "Penny",
+        "Pierre",
+        "Sam",
+        "Sebastian",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Vincent"
+      ]
+    },
+    "Bundles": {
+      "text": "Strawberry is not used in any bundles."
+    },
+    "Quests": {
+      "text": "Strawberry is not used in any quests."
+    }
+  },
+  "Summer Spangle": {
+    "Seed": "Spangle Seeds",
+    "Growth Time": "8 days",
+    "Season": "Summer",
+    "XP": "15 Farming XP",
+    "Energy": {
+      "normal": 45,
+      "silver": 63,
+      "gold": 81,
+      "iridium": 117
+    },
+    "Health": {
+      "normal": 20,
+      "silver": 28,
+      "gold": 36,
+      "iridium": 52
+    },
+    "Sell Prices": {
+      "Base": {
+        "Summer Spangle": {
+          "normal": 90,
+          "silver": 112,
+          "gold": 135,
+          "iridium": 180
+        }
+      },
+      "Tiller(+10%)": {
+        "Summer Spangle": {
+          "normal": 99,
+          "silver": 123,
+          "gold": 148,
+          "iridium": 198
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Honey": {
+          "normal": 280
+        }
+      },
+      "Artisan(+40%)": {
+        "Honey": {
+          "normal": 392
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Caroline"
+      ],
+      "Like": [
+        "Abigail",
+        "Alex",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Clint",
+        "George",
+        "Sebastian"
+      ]
+    },
+    "Bundles": {
+      "text": "Summer Spangle is one of the options for the Garden Bundle in the Pantry (Remixed)."
+    },
+    "Quests": {
+      "text": "Summer Spangle is not used in any quests."
+    }
+  },
+  "Summer Squash": {
+    "Seed": "Summer Squash Seeds",
+    "Growth Time": "6 days",
+    "Season": "Summer",
+    "XP": "9 Farming XP",
+    "Energy": {
+      "normal": 63,
+      "silver": 88,
+      "gold": 113,
+      "iridium": 163
+    },
+    "Health": {
+      "normal": 28,
+      "silver": 39,
+      "gold": 50,
+      "iridium": 73
+    },
+    "Sell Prices": {
+      "Base": {
+        "Summer Squash": {
+          "normal": 45,
+          "silver": 56,
+          "gold": 67,
+          "iridium": 90
+        }
+      },
+      "Tiller(+10%)": {
+        "Summer Squash": {
+          "normal": 49,
+          "silver": 61,
+          "gold": 73,
+          "iridium": 99
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Yellow Juice": {
+          "normal": 101
+        },
+        "Yellow Pickles": {
+          "normal": 140
+        }
+      },
+      "Artisan(+40%)": {
+        "Yellow Juice": {
+          "normal": 141
+        },
+        "Yellow Pickles": {
+          "normal": 196
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 3
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Bundles": {
+      "text": "Summer Squash may be chosen as one of the options for the remixed Summer Crops Bundle in the Pantry."
+    },
+    "Quests": {
+      "text": "Summer Squash is not used in any quests."
+    }
+  },
+  "Sunflower": {
+    "Seed": "Sunflower Seeds",
+    "Growth Time": "8 days",
+    "Season": "Summer • Fall",
+    "XP": "5 Farming XP",
+    "Energy": {
+      "normal": 45,
+      "silver": 63,
+      "gold": 81,
+      "iridium": 117
+    },
+    "Health": {
+      "normal": 20,
+      "silver": 28,
+      "gold": 36,
+      "iridium": 52
+    },
+    "Sell Prices": {
+      "Base": {
+        "Sunflower": {
+          "normal": 80,
+          "silver": 100,
+          "gold": 120,
+          "iridium": 160
+        }
+      },
+      "Tiller(+10%)": {
+        "Sunflower": {
+          "normal": 88,
+          "silver": 110,
+          "gold": 132,
+          "iridium": 176
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Honey": {
+          "normal": 260
+        },
+        "Oil": {
+          "normal": 100
+        }
+      },
+      "Artisan(+40%)": {
+        "Honey": {
+          "normal": 364
+        },
+        "Oil": {
+          "normal": 100
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null,
+      "growth notes": "Sunflowers may be planted in both Summer and Fall. There is no difference in their behavior in either season."
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Haley"
+      ],
+      "Like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "Gus",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Clint",
+        "George",
+        "Sebastian"
+      ]
+    },
+    "Bundles": {
+      "items": [
+        "Sunflower is used in the Dye Bundle on the Bulletin Board.",
+        "Sunflower is one of the options for the Garden Bundle in the Pantry (Remixed)."
+      ]
+    },
+    "Quests": {
+      "text": "Sunflower is not used in any quests."
+    }
+  },
+  "Sweet Gem Berry": {
+    "Seed": "Rare Seed",
+    "Growth Time": "24 days",
+    "Season": "Fall",
+    "XP": "64 Farming XP",
+    "Energy": "Inedible",
+    "null": {
+      "null": null
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Neutral": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ]
+    },
+    "Bundles": {
+      "text": "Sweet Gem Berry is one of the options for the Rare Crops Bundle in the Pantry (Remixed)."
+    },
+    "Quests": {
+      "text": "Sweet Gem Berry is not used in any quests."
+    }
+  },
+  "Taro Root": {
+    "Seed": "Taro Tuber",
+    "Growth Time": "10 days (7 when irrigated)",
+    "Season": "All on Ginger Island Summer in the Valley",
+    "XP": "16 Farming XP",
+    "Energy": {
+      "normal": 38,
+      "silver": 53,
+      "gold": 68,
+      "iridium": 98
+    },
+    "Health": {
+      "normal": 17,
+      "silver": 23,
+      "gold": 30,
+      "iridium": 44
+    },
+    "Sell Prices": {
+      "Base": {
+        "Taro Root": {
+          "normal": 100,
+          "silver": 125,
+          "gold": 150,
+          "iridium": 200
+        }
+      },
+      "Tiller(+10%)": {
+        "Taro Root": {
+          "normal": 110,
+          "silver": 137,
+          "gold": 165,
+          "iridium": 220
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Brown Juice": {
+          "normal": 225
+        },
+        "Brown Pickles": {
+          "normal": 250
+        }
+      },
+      "Artisan(+40%)": {
+        "Brown Juice": {
+          "normal": 315
+        },
+        "Brown Pickles": {
+          "normal": 350
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Poi": {
+        "Image": "",
+        "Description": "A traditional food with a delicate, sweet flavor when eaten fresh.",
+        "Ingredients": [
+          "Taro Root(4)"
+        ],
+        "Energy": 75,
+        "Health": 33,
+        "Buff(s)": "N/A",
+        "Buff Duration": "N/A",
+        "Recipe Source(s)": "Leo (Mail - 3+ )",
+        "Sell Price": 400
+      }
+    },
+    "Quests": {
+      "items": [
+        "Three Taro Roots may be requested by Blue Discus in a Fish Pond quest to increase the capacity of the pond from 3 to 5.",
+        "Ten Taro Roots may be requested by Blue Discus in a Fish Pond quest to increase the capacity of the pond from 5 to 10.",
+        "Caroline may request 100 Taro Roots in the \"Island Ingredients\" Special Order. The reward is gold equivalent to 50% of base crop price and the Solar Panel recipe."
+      ]
+    }
+  },
+  "Tea Leaves": {
+    "Seed": "Tea Sapling",
+    "Growth Time": "20 days",
+    "Season": "Spring • Summer • Fall",
+    "XP": "0",
+    "Energy": "Inedible",
+    "Sell Prices": {
+      "Base": {
+        "Tea Leaves": {
+          "normal": 50
+        }
+      },
+      "Tiller(+10%)": {
+        "Tea Leaves": {
+          "normal": 55
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Green Tea": {
+          "normal": 100
+        },
+        "Green Pickles": {
+          "normal": 150
+        }
+      },
+      "Artisan(+40%)": {
+        "Green Tea": {
+          "normal": 140
+        },
+        "Green Pickles": {
+          "normal": 210
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 1
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Caroline"
+      ],
+      "Neutral": [
+        "Abigail",
+        "Alex",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ]
+    },
+    "Bundles": {
+      "text": "It is not used in any Bundles."
+    },
+    "Quests": {
+      "text": "One Tea Leaves may be requested by Woodskip in a Fish Pond quest to increase the capacity of the pond from 7 to 10."
+    }
+  },
+  "Tomato": {
+    "Seed": "Tomato Seeds",
+    "Growth Time": "11 days",
+    "Season": "Summer",
+    "XP": "12 Farming XP",
+    "Energy": {
+      "normal": 20,
+      "silver": 28,
+      "gold": 36,
+      "iridium": 52
+    },
+    "Health": {
+      "normal": 9,
+      "silver": 12,
+      "gold": 16,
+      "iridium": 23
+    },
+    "Sell Prices": {
+      "Base": {
+        "Tomato": {
+          "normal": 60,
+          "silver": 75,
+          "gold": 90,
+          "iridium": 120
+        }
+      },
+      "Tiller(+10%)": {
+        "Tomato": {
+          "normal": 66,
+          "silver": 82,
+          "gold": 99,
+          "iridium": 132
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Red Juice": {
+          "normal": 135
+        },
+        "Red Pickles": {
+          "normal": 170
+        }
+      },
+      "Artisan(+40%)": {
+        "Red Juice": {
+          "normal": 189
+        },
+        "Red Pickles": {
+          "normal": 238
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": true,
+      "days": 4,
+      "growth notes": "When harvested, each Tomato plant gives 1 Tomato every 4 days, with a 5% chance for more Tomatoes."
+    },
+    "Villager Reactions": {
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Bruschetta": {
+        "Image": "",
+        "Description": "Roasted tomatoes on a crisp white bread.",
+        "Ingredients": [
+          "Bread(1)",
+          "Oil(1)",
+          "Tomato(1)"
+        ],
+        "Energy": 113,
+        "Health": 50,
+        "Buff(s)": "N/A",
+        "Buff Duration": "N/A",
+        "Recipe Source(s)": "The Queen of Sauce 21 Winter, Year 2",
+        "Sell Price": 210
+      },
+      "Eggplant Parmesan": {
+        "Image": "",
+        "Description": "Tangy, cheesy, and wonderful.",
+        "Ingredients": [
+          "Eggplant(1)",
+          "Tomato(1)"
+        ],
+        "Energy": 175,
+        "Health": 78,
+        "Buff(s)": "Mining (+1) Defense (+3)",
+        "Buff Duration": "4m 39s",
+        "Recipe Source(s)": "Lewis (Mail - 7+ )",
+        "Sell Price": 200
+      },
+      "Fish Stew": {
+        "Image": "",
+        "Description": "It smells a lot like the sea. Tastes better, though.",
+        "Ingredients": [
+          "Crayfish(1)",
+          "Mussel(1)",
+          "Periwinkle(1)",
+          "Tomato(1)"
+        ],
+        "Energy": 225,
+        "Health": 101,
+        "Buff(s)": "Fishing (+3)",
+        "Buff Duration": "16m 47s",
+        "Recipe Source(s)": "Willy (Mail - 7+ )",
+        "Sell Price": 175
+      },
+      "Pizza": {
+        "Image": "",
+        "Description": "It's popular for all the right reasons.",
+        "Ingredients": [
+          "Wheat Flour(1)",
+          "Tomato(1)",
+          "Cheese(1)"
+        ],
+        "Energy": 150,
+        "Health": 67,
+        "Buff(s)": "N/A",
+        "Buff Duration": "N/A",
+        "Recipe Source(s)": "The Queen of Sauce 7 Spring, Year 2 Stardrop Saloon for data-sort-value=\"150\"> 150g",
+        "Sell Price": 300
+      },
+      "Shrimp Cocktail": {
+        "Image": "",
+        "Description": "A sumptuous appetizer made with freshly-caught shrimp.",
+        "Ingredients": [
+          "Tomato(1)",
+          "Shrimp(1)",
+          "Wild Horseradish(1)"
+        ],
+        "Energy": 225,
+        "Health": 101,
+        "Buff(s)": "Fishing (+1) Luck (+1)",
+        "Buff Duration": "10m 2s",
+        "Recipe Source(s)": "The Queen of Sauce 28 Winter, Year 2",
+        "Sell Price": 160
+      },
+      "Spaghetti": {
+        "Image": "",
+        "Description": "An old favorite.",
+        "Ingredients": [
+          "Wheat Flour(1)",
+          "Tomato(1)"
+        ],
+        "Energy": 75,
+        "Health": 33,
+        "Buff(s)": "N/A",
+        "Buff Duration": "N/A",
+        "Recipe Source(s)": "Lewis (Mail - 3+ )",
+        "Sell Price": 120
+      },
+      "Squid Ink Ravioli": {
+        "Image": "",
+        "Description": "Temporarily protects from debuffs.",
+        "Ingredients": [
+          "Squid Ink(1)",
+          "Wheat Flour(1)",
+          "Tomato(1)"
+        ],
+        "Energy": 125,
+        "Health": 56,
+        "Buff(s)": "Mining (+1) Squid Ink Ravioli Buff",
+        "Buff Duration": "4m 39s (Mining) 2m 59s (Squid Ink Ravioli Buff)",
+        "Recipe Source(s)": "Combat Level 9",
+        "Sell Price": 150
+      },
+      "Vegetable Medley": {
+        "Image": "",
+        "Description": "This is very nutritious.",
+        "Ingredients": [
+          "Tomato(1)",
+          "Beet(1)"
+        ],
+        "Energy": 165,
+        "Health": 74,
+        "Buff(s)": "N/A",
+        "Buff Duration": "N/A",
+        "Recipe Source(s)": "Caroline (Mail - 7+ )",
+        "Sell Price": 120
+      }
+    },
+    "Bundles": {
+      "text": "Tomato is used in the Summer Crops Bundle in the Pantry."
+    },
+    "Quests": {
+      "text": "The Tomato may be randomly requested in Summer at the \"Help Wanted\" board outside Pierre's General Store for a reward of 180g and 150 Friendship points."
+    }
+  },
+  "Tulip": {
+    "Seed": "Tulip Bulb",
+    "Growth Time": "6 days",
+    "Season": "Spring",
+    "XP": "7 Farming XP",
+    "Energy": {
+      "normal": 45,
+      "silver": 63,
+      "gold": 81,
+      "iridium": 117
+    },
+    "Health": {
+      "normal": 20,
+      "silver": 28,
+      "gold": 36,
+      "iridium": 52
+    },
+    "Sell Prices": {
+      "Base": {
+        "Tulip": {
+          "normal": 30,
+          "silver": 37,
+          "gold": 45,
+          "iridium": 60
+        }
+      },
+      "Tiller(+10%)": {
+        "Tulip": {
+          "normal": 33,
+          "silver": 40,
+          "gold": 49,
+          "iridium": 66
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Honey": {
+          "normal": 160
+        }
+      },
+      "Artisan(+40%)": {
+        "Honey": {
+          "normal": 224
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Evelyn"
+      ],
+      "Like": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Clint",
+        "George",
+        "Sebastian"
+      ]
+    },
+    "Bundles": {
+      "text": "Tulip is one of the options for the Garden Bundle in the Pantry (Remixed)."
+    },
+    "Quests": {
+      "text": "Tulip is not used in any quests."
+    }
+  },
+  "Unmilled Rice": {
+    "Seed": "Rice Shoot",
+    "Growth Time": "8 days (6 when irrigated)",
+    "Season": "Spring",
+    "XP": "7 Farming XP",
+    "Energy": {
+      "normal": 3,
+      "silver": 4,
+      "gold": 5,
+      "iridium": 7
+    },
+    "Health": {
+      "normal": 1,
+      "silver": 1,
+      "gold": 2,
+      "iridium": 3
+    },
+    "Sell Prices": {
+      "Base": {
+        "Unmilled Rice": {
+          "normal": 30,
+          "silver": 37,
+          "gold": 45,
+          "iridium": 60
+        }
+      },
+      "Tiller(+10%)": {
+        "Unmilled Rice": {
+          "normal": 33,
+          "silver": 40,
+          "gold": 49,
+          "iridium": 66
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Brown Juice": {
+          "normal": 67
+        },
+        "Brown Pickles": {
+          "normal": 110
+        }
+      },
+      "Artisan(+40%)": {
+        "Brown Juice": {
+          "normal": 93
+        },
+        "Brown Pickles": {
+          "normal": 154
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null,
+      "growth notes": "When harvested, each Rice Shoot has a 50/50 chance of giving either one or two Unmilled Rice at farming level 0, or one or three Unmilled Rice at farming level 10 or higher, plus an additional 10% chance of one or more extra rice (1.61 rice on average, or 2.11 at farming level 10+).[1]"
+    },
+    "Villager Reactions": {
+      "Dislike": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ],
+      "Hate": [
+        "Leo"
+      ]
+    },
+    "Recipes": {
+      "Rice": {
+        "Image": "",
+        "Description": "A basic grain often served under vegetables.",
+        "Ingredient": "Unmilled Rice (1)",
+        "Equipment": "Mill",
+        "Time": "Ready the next morning",
+        "Sell Price": 100
+      }
+    },
+    "Bundles": {
+      "text": "It is not used in any Bundles."
+    },
+    "Quests": {
+      "items": [
+        "Unmilled Rice may be randomly requested in Spring at the \"Help Wanted\" board outside Pierre's General Store for a reward of 90g and 150 Friendship points."
+      ]
+    }
+  },
+  "Wheat": {
+    "Seed": "Wheat Seeds",
+    "Growth Time": "4 days",
+    "Season": "Summer • Fall",
+    "XP": "6 Farming XP",
+    "Energy": "Inedible",
+    "Sell Prices": {
+      "Base": {
+        "Wheat": {
+          "normal": 25,
+          "silver": 31,
+          "gold": 37,
+          "iridium": 50
+        }
+      },
+      "Tiller(+10%)": {
+        "Wheat": {
+          "normal": 27,
+          "silver": 34,
+          "gold": 40,
+          "iridium": 55
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Beer": {
+          "normal": 200,
+          "silver": 250,
+          "gold": 300,
+          "iridium": 400
+        },
+        "Yellow Pickles": {
+          "normal": 100
+        }
+      },
+      "Artisan(+40%)": {
+        "Beer": {
+          "normal": 280,
+          "silver": 350,
+          "gold": 420,
+          "iridium": 560
+        },
+        "Yellow Pickles": {
+          "normal": 140
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null,
+      "growth notes": "Wheat may be planted in both Summer and Fall. There is no difference in its behavior in either season."
+    },
+    "Villager Reactions": {
+      "Neutral": [
+        "Abigail",
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Haley",
+        "Harvey",
+        "Jas",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Linus",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sam",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Vincent",
+        "Willy",
+        "Wizard"
+      ]
+    },
+    "Recipes": {
+      "Wheat Flour": {
+        "Image": "",
+        "Description": "A common cooking ingredient made from crushed wheat seeds.",
+        "Ingredient": "Wheat (1)",
+        "Equipment": "Mill",
+        "Time": "Ready the next morning",
+        "Sell Price": 50
+      }
+    },
+    "Bundles": {
+      "text": "Ten Wheat are used in the Fodder Bundle on the Bulletin Board."
+    },
+    "Quests": {
+      "items": [
+        "Wheat may be randomly requested in Summer at the \"Help Wanted\" board outside Pierre's General Store for a reward of 75g and 150 Friendship points.",
+        "A fully-grown and unharvested Wheat is required for Gourmand Frog's puzzle on Ginger Island."
+      ]
+    }
+  },
+  "Yam": {
+    "Seed": "Yam Seeds",
+    "Growth Time": "10 days",
+    "Season": "Fall",
+    "XP": "22 Farming XP",
+    "Energy": {
+      "normal": 45,
+      "silver": 63,
+      "gold": 81,
+      "iridium": 117
+    },
+    "Health": {
+      "normal": 20,
+      "silver": 28,
+      "gold": 36,
+      "iridium": 52
+    },
+    "Sell Prices": {
+      "Base": {
+        "Yam": {
+          "normal": 160,
+          "silver": 200,
+          "gold": 240,
+          "iridium": 320
+        }
+      },
+      "Tiller(+10%)": {
+        "Yam": {
+          "normal": 176,
+          "silver": 220,
+          "gold": 264,
+          "iridium": 352
+        }
+      }
+    },
+    "Artisan Sell Prices": {
+      "Base": {
+        "Brown Juice": {
+          "normal": 360
+        },
+        "Brown Pickles": {
+          "normal": 370
+        }
+      },
+      "Artisan(+40%)": {
+        "Brown Juice": {
+          "normal": 504
+        },
+        "Brown Pickles": {
+          "normal": 518
+        }
+      }
+    },
+    "Regrowth": {
+      "regrows": false,
+      "days": null
+    },
+    "Villager Reactions": {
+      "Love": [
+        "Linus"
+      ],
+      "Like": [
+        "Alex",
+        "Caroline",
+        "Clint",
+        "Demetrius",
+        "Dwarf",
+        "Elliott",
+        "Emily",
+        "Evelyn",
+        "George",
+        "Gus",
+        "Harvey",
+        "Jodi",
+        "Kent",
+        "Krobus",
+        "Leah",
+        "Leo",
+        "Lewis",
+        "Marnie",
+        "Maru",
+        "Pam",
+        "Penny",
+        "Pierre",
+        "Robin",
+        "Sandy",
+        "Sebastian",
+        "Shane",
+        "Willy",
+        "Wizard"
+      ],
+      "Dislike": [
+        "Abigail",
+        "Haley",
+        "Jas",
+        "Sam",
+        "Vincent"
+      ]
+    },
+    "Recipes": {
+      "Autumn's Bounty": {
+        "Image": "",
+        "Description": "A taste of the season.",
+        "Ingredients": [
+          "Yam(1)",
+          "Pumpkin(1)"
+        ],
+        "Energy": 220,
+        "Health": 99,
+        "Buff(s)": "Foraging (+2) Defense (+2)",
+        "Buff Duration": "7m 41s",
+        "Recipe Source(s)": "Demetrius (Mail - 7+ )",
+        "Sell Price": 350
+      },
+      "Glazed Yams": {
+        "Image": "",
+        "Description": "Sweet and satisfying... The sugar gives it a hint of caramel.",
+        "Ingredients": [
+          "Yam(1)",
+          "Sugar(1)"
+        ],
+        "Energy": 200,
+        "Health": 90,
+        "Buff(s)": "N/A",
+        "Buff Duration": "N/A",
+        "Recipe Source(s)": "The Queen of Sauce 21 Fall, Year 1",
+        "Sell Price": 200
+      }
+    },
+    "Bundles": {
+      "items": [
+        "Yam is used in the Fall Crops Bundle in the Pantry.",
+        "Five gold quality Yams may be one of the options for the remixed Quality Crops Bundle in the Pantry."
+      ]
+    },
+    "Quests": {
+      "items": [
+        "Yam may be randomly requested in Fall at the \"Help Wanted\" board outside Pierre's General Store for a reward of 480g and 150 Friendship points."
+      ]
+    }
+  }
+}

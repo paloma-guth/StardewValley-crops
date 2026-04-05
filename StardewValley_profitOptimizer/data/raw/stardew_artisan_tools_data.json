@@ -1,0 +1,63 @@
+{
+  "Bee House": {
+    "Source": "Crafting",
+    "Season": "Spring • Summer • Fall",
+    "Sell Price": "Cannot be sold",
+    "Recipe Source": "Farming (Level 3)",
+    "Ingredients": "Wood (40) Coal (8) Iron Bar (1) Maple Syrup (1)"
+  },
+  "Cask": {
+    "Source": "Crafting",
+    "Sell Price": "Cannot be sold",
+    "Recipe Source": "Final Farmhouse upgrade",
+    "Ingredients": "Wood (20) Hardwood (1)"
+  },
+  "Cheese Press": {
+    "Source": "Crafting",
+    "Sell Price": "Cannot be sold",
+    "Recipe Source": "Farming (Level 6)",
+    "Ingredients": "Wood (45) Stone (45) Hardwood (10) Copper Bar (1)"
+  },
+  "Dehydrator": {
+    "Source": "Crafting",
+    "Sell Price": "Cannot be sold",
+    "Recipe Source": "Pierre's for data-sort-value=\"10000\"> 10,000g",
+    "Ingredients": "Wood (30) Clay (2) Fire Quartz (1)"
+  },
+  "Fish Smoker": {
+    "Source": "Crafting",
+    "Sell Price": "Cannot be sold",
+    "Recipe Source": "Fish Shop for data-sort-value=\"10000\"> 10,000g",
+    "Ingredients": "Hardwood (10) Sea Jelly (1) River Jelly (1) Cave Jelly (1)"
+  },
+  "Keg": {
+    "Source": "Crafting",
+    "Sell Price": "Cannot be sold",
+    "Recipe Source": "Farming (Level 8)",
+    "Ingredients": "Wood (30) Copper Bar (1) Iron Bar (1) Oak Resin (1)"
+  },
+  "Loom": {
+    "Source": "Crafting",
+    "Sell Price": "Cannot be sold",
+    "Recipe Source": "Farming (Level 7)",
+    "Ingredients": "Wood (60) Fiber (30) Pine Tar (1)"
+  },
+  "Mayonnaise Machine": {
+    "Source": "Crafting",
+    "Sell Price": "Cannot be sold",
+    "Recipe Source": "Farming (Level 2)",
+    "Ingredients": "Wood (15) Stone (15) Earth Crystal (1) Copper Bar (1)"
+  },
+  "Oil Maker": {
+    "Source": "Crafting",
+    "Sell Price": "Cannot be sold",
+    "Recipe Source": "Farming (Level 8)",
+    "Ingredients": "Slime (50) Hardwood (20) Gold Bar (1)"
+  },
+  "Preserves Jar": {
+    "Source": "Crafting",
+    "Sell Price": "Cannot be sold",
+    "Recipe Source": "Farming (Level 4)",
+    "Ingredients": "Wood (50) Stone (40) Coal (8)"
+  }
+}

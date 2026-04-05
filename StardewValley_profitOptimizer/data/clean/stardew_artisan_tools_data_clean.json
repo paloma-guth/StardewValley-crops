@@ -1,0 +1,149 @@
+{
+  "bee_house": {
+    "source": "Crafting",
+    "season": "Spring • Summer • Fall",
+    "sell_price": null,
+    "recipe_source": [
+      {
+        "type": "level",
+        "skill": "Farming",
+        "level": 3
+      }
+    ],
+    "ingredients": {
+      "wood": 40,
+      "coal": 8,
+      "iron_bar": 1,
+      "maple_syrup": 1
+    }
+  },
+  "cask": {
+    "source": "Crafting",
+    "sell_price": null,
+    "recipe_source": [],
+    "ingredients": {
+      "wood": 20,
+      "hardwood": 1
+    }
+  },
+  "cheese_press": {
+    "source": "Crafting",
+    "sell_price": null,
+    "recipe_source": [
+      {
+        "type": "level",
+        "skill": "Farming",
+        "level": 6
+      }
+    ],
+    "ingredients": {
+      "wood": 45,
+      "stone": 45,
+      "hardwood": 10,
+      "copper_bar": 1
+    }
+  },
+  "dehydrator": {
+    "source": "Crafting",
+    "sell_price": null,
+    "recipe_source": [],
+    "ingredients": {
+      "wood": 30,
+      "clay": 2,
+      "fire_quartz": 1
+    }
+  },
+  "fish_smoker": {
+    "source": "Crafting",
+    "sell_price": null,
+    "recipe_source": [],
+    "ingredients": {
+      "hardwood": 10,
+      "sea_jelly": 1,
+      "river_jelly": 1,
+      "cave_jelly": 1
+    }
+  },
+  "keg": {
+    "source": "Crafting",
+    "sell_price": null,
+    "recipe_source": [
+      {
+        "type": "level",
+        "skill": "Farming",
+        "level": 8
+      }
+    ],
+    "ingredients": {
+      "wood": 30,
+      "copper_bar": 1,
+      "iron_bar": 1,
+      "oak_resin": 1
+    }
+  },
+  "loom": {
+    "source": "Crafting",
+    "sell_price": null,
+    "recipe_source": [
+      {
+        "type": "level",
+        "skill": "Farming",
+        "level": 7
+      }
+    ],
+    "ingredients": {
+      "wood": 60,
+      "fiber": 30,
+      "pine_tar": 1
+    }
+  },
+  "mayonnaise_machine": {
+    "source": "Crafting",
+    "sell_price": null,
+    "recipe_source": [
+      {
+        "type": "level",
+        "skill": "Farming",
+        "level": 2
+      }
+    ],
+    "ingredients": {
+      "wood": 15,
+      "stone": 15,
+      "earth_crystal": 1,
+      "copper_bar": 1
+    }
+  },
+  "oil_maker": {
+    "source": "Crafting",
+    "sell_price": null,
+    "recipe_source": [
+      {
+        "type": "level",
+        "skill": "Farming",
+        "level": 8
+      }
+    ],
+    "ingredients": {
+      "slime": 50,
+      "hardwood": 20,
+      "gold_bar": 1
+    }
+  },
+  "preserves_jar": {
+    "source": "Crafting",
+    "sell_price": null,
+    "recipe_source": [
+      {
+        "type": "level",
+        "skill": "Farming",
+        "level": 4
+      }
+    ],
+    "ingredients": {
+      "wood": 50,
+      "stone": 40,
+      "coal": 8
+    }
+  }
+}
