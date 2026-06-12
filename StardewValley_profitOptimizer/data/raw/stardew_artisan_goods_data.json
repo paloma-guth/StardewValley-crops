@@ -1956,13 +1956,13 @@
     },
     "Sell Prices": {
       "Base": {
-        "null": {
-          "null": null
+        "Truffle Oil": {
+          "normal": "1065" 
         }
       },
       "Artisan(+40%)": {
-        "null": {
-          "null": null
+        "Truffle Oil": {
+          "normal": "1491"
         }
       }
     },

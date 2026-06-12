@@ -62,13 +62,37 @@ class DataCleaner:
         if match:
             return int(match.group(1))
         
-        formula_pattern = r'^\s*(\d+(?:\.\d+)?)\s*[×x*]\s*([A-Za-z ]+)(?:\s*\+\s*(\d+))?\s*$'
-        match_formula = re.match(formula_pattern, val, flags=re.IGNORECASE)
+        # More flexible formula detection: captures multiplier, base, optional bonus
+        # capture multiplier and the rest of the base expression (greedy), then
+        # strip any trailing parenthetical notes like "(includes ...)".
+        match_formula = re.search(r'(\d+(?:\.\d+)?)\s*[×x*]\s*(.+?)(?:\s*\+\s*(\d+))?$', val, flags=re.IGNORECASE)
         if match_formula:
+            multiplier = float(match_formula.group(1))
+            base_raw = match_formula.group(2).strip()
+            bonus = int(match_formula.group(3)) if match_formula.group(3) else 0
+
+            # If the base contains trailing multipliers like ') × 1.25', multiply them in
+            trailing_nums = re.findall(r'[×x*]\s*(\d+(?:\.\d+)?)', base_raw)
+            for tn in trailing_nums:
+                multiplier *= float(tn)
+
+            # Remove trailing '× number' occurrences to isolate base text
+            base_text = re.sub(r'\s*[×x*]\s*\d+(?:\.\d+)?\s*$', '', base_raw).strip()
+
+            # If the base_text still has a leading inner multiplier like '3 × Base', absorb it
+            inner_lead = re.match(r'^(\d+(?:\.\d+)?)\s*[×x*]\s*(.+)$', base_text)
+            if inner_lead:
+                multiplier *= float(inner_lead.group(1))
+                base_text = inner_lead.group(2).strip()
+
+            # Strip wrapping parentheses and normalize spaces
+            base_text = re.sub(r'^\(+|\)+$', '', base_text).strip()
+            base_text = re.sub(r'\s+', ' ', base_text)
+
             return {
-                "multiplier": float(match_formula.group(1)),
-                "base": match_formula.group(2).strip(),
-                "bonus": int(match_formula.group(3)) if match_formula.group(3) else 0,
+                "multiplier": multiplier,
+                "base": base_text,
+                "bonus": bonus,
                 "raw": val
             }
         
@@ -225,9 +249,11 @@ class DataCleaner:
                 if "Processing Time" in info:
                     info["Processing Time"] = self.parse_duration(info["Processing Time"])
 
-                # Sell Price
+                # Sell Price(s)
                 if "Sell Price" in info:
-                    info["Sell Price"] = self.to_int(info["Sell Price"])
+                    info["Sell Price"] = self._parse_price_structure(info["Sell Price"])
+                if "Sell Prices" in info:
+                    info["Sell Prices"] = self._parse_price_structure(info["Sell Prices"])
 
                 # Source
                 if "Source" in info:
@@ -374,6 +400,21 @@ class DataCleaner:
         
         return sources
 
+    def _parse_price_structure(self, price_val: Any) -> Any:
+        """Recursively parse price structures, converting formula strings to dicts.
+
+        Leaves non-string leaves untouched. Strings are passed to `to_int` which
+        will return either an int or a formula dict.
+        """
+        if isinstance(price_val, str):
+            return self.to_int(price_val)
+        if isinstance(price_val, list):
+            return [self._parse_price_structure(p) for p in price_val]
+        if isinstance(price_val, dict):
+            for k, v in list(price_val.items()):
+                price_val[k] = self._parse_price_structure(v)
+            return price_val
+        return price_val
     def _parse_ingredients(self, ingredients) -> Dict[str, int]: 
         result = {}
     
