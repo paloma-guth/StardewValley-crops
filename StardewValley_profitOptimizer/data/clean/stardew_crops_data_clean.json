@@ -5768,11 +5768,11 @@
         "buff_duration": [
           {
             "buff": null,
-            "duration": 4.65
+            "duration": 4
           },
           {
             "buff": null,
-            "duration": 2.9833333333333334
+            "duration": 2
           }
         ],
         "recipe_source(s)": [

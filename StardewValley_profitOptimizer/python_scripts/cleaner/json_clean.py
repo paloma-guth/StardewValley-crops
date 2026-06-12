@@ -8,7 +8,6 @@ class DataCleaner:
     def __init__(self, data: Dict[str, Any]):
         self.data = data
 
-    # ---------- Helpers ---------- #
     @staticmethod
     def parse_duration(duration_str: str) -> int:
         '''For buff duration, processing time'''
@@ -30,20 +29,19 @@ class DataCleaner:
         second_match = re.findall(r'(\d+)\s*s', duration_str)
         seconds = int(second_match[0]) if second_match else 0
 
-        return minutes + (seconds / 60)
+        return int(minutes + (seconds / 60))
     
     @staticmethod
     def _to_snake_case(key):
         if not isinstance(key, str):
             return key
         
-        # Replace spaces, hyphens, and special chars with underscores
         key = re.sub(r'[\s\-\.]+', '_', key)
-        # Add underscore before uppercase letters (for camelCase)
+
         key = re.sub(r'([a-z0-9])([A-Z])', r'\1_\2', key)
-        # Convert to lowercase and remove leading/trailing underscores
+
         key = key.lower().strip('_')
-        # Remove consecutive underscores
+
         key = re.sub(r'_+', '_', key)
         return key
 
@@ -56,7 +54,7 @@ class DataCleaner:
         val = val.strip()
         low = val.lower()
 
-        # Handle non-sellable / invalid price strings -> return 0
+        # invalid price strings -> return 0
         if re.search(r'cannot be sold|not sold|not sellable|n/a', low):
             return 0
         
@@ -102,7 +100,7 @@ class DataCleaner:
             })
         return buffs or None
 
-    # ---------- Cleaning Methods ---------- #
+    # Cleaning
     
     def delete_keys(self, keys: List[str]) -> None:
         for name, info in self.data.items():
@@ -110,7 +108,6 @@ class DataCleaner:
                 info.pop(key, None)
 
     def convert_int(self, keys: List[str]) -> None:
-        """Convert top-level fields to int/list/range."""
         for name, info in self.data.items():
             for key in keys:
                 if key in info:
@@ -118,9 +115,6 @@ class DataCleaner:
 
     
     def keys_to_snake_case_inplace(self):
-        """
-        Convert all dictionary keys to lowercase snake_case using BFS.
-        """
         from collections import deque
         queue = deque([self.data])
         
@@ -137,7 +131,6 @@ class DataCleaner:
                         current[snake_key] = value
                         del current[key]
                     
-                    # Add nested structures to queue
                     if isinstance(value, (dict, list)):
                         queue.append(value)
             
@@ -146,10 +139,73 @@ class DataCleaner:
                     if isinstance(item, (dict, list)):
                         queue.append(item)
 
+    # these are formatted as a bundle of some sorts
+    def flatten_jellies_and_pickles(self):
+        key = "Jellies and Pickles" if "Jellies and Pickles" in self.data else "jellies_and_pickles"
+        if key in self.data:
+            jp_data = self.data.pop(key)
+            for subname in ["Pickles", "Jelly", "pickles", "jelly"]:
+                if subname in jp_data:
+                    product = jp_data[subname].get("Product", {}) if "Product" in jp_data[subname] else jp_data[subname].get("product", {})
+                    reactions = jp_data[subname].get("Villager Reactions", {}) if "Villager Reactions" in jp_data[subname] else jp_data[subname].get("villager_reactions", {})
+                    item_key = subname.lower()
+                    self.data[item_key] = {**product, "villager_reactions": reactions}
+                    self._cleanup_artisan_good_item(self.data[item_key])
+
+    def _cleanup_artisan_good_item(self, item: Dict[str, Any]) -> None:
+        for key in ["image", "name", "description"]:
+            item.pop(key, None)
+
+        if "ingredients" in item and isinstance(item["ingredients"], str):
+            item["ingredients"] = self._parse_ingredients(item["ingredients"])
+
+        if "sell_price" in item:
+            item["sell_price"] = self.to_int(item["sell_price"])
+
+        if "processing_time" in item and isinstance(item["processing_time"], str):
+            item["processing_time"] = self.parse_duration(item["processing_time"])
+
+        energy_key = "energy_/_health"
+        if energy_key in item and isinstance(item[energy_key], str):
+            energy_health = self._parse_energy_health(item[energy_key])
+            item.pop(energy_key, None)
+            item.update(energy_health)
+
+    def _parse_energy_health(self, value: str) -> Dict[str, Any]: #for pickles and jelly
+        formulas = {}
+        pattern = r'(\d+(?:\.\d+)?)\s*[×x*]\s*([A-Za-z ]*?)\s*(Energy|Health)\b'
+        for match in re.finditer(pattern, value, flags=re.IGNORECASE):
+            multiplier = float(match.group(1))
+            prefix = match.group(2).strip()
+            target = match.group(3).lower()
+            base_name = (f"{prefix} {match.group(3)}".strip())
+            formulas[target] = {
+                "multiplier": multiplier,
+                "base": base_name,
+                "raw": match.group(0).strip()
+            }
+        return formulas
+
+    def normalize_processing_min(self):
+        from collections import deque
+        queue = deque([self.data])
+        while queue:
+            current = queue.popleft()
+            if isinstance(current, dict):
+                if "processing_min" in current and isinstance(current["processing_min"], float):
+                    current["processing_min"] = int(current["processing_min"])
+                for val in current.values():
+                    if isinstance(val, (dict, list)):
+                        queue.append(val)
+            elif isinstance(current, list):
+                for item in current:
+                    if isinstance(item, (dict, list)):
+                        queue.append(item)
+
     def convert_nested(self, file_name: str) -> None:
         for name, info in self.data.items():
 
-            # ---------- Seeds ----------
+            # Seeds
             if file_name == "seeds":
                 info.pop("null", None)
 
@@ -157,13 +213,13 @@ class DataCleaner:
                 for shop, price in shops.items():
                     shops[shop] = self.to_int(price)
 
-            # ---------- Crops ----------
+            # Crops
             if file_name == "crops":
                 for key in ["Energy", "Health"]:
                     if key in info and isinstance(info[key], str) and info[key].lower() == "inedible":
                         info[key] = None
 
-            # ---------- Goods ----------
+            # Goods
             if file_name == "goods":
                 # Processing Time
                 if "Processing Time" in info:
@@ -205,7 +261,7 @@ class DataCleaner:
                         details["total_aged_days"] = self.parse_duration(total_str)
                         details.pop("total", None)
 
-            # ---------- Tools ----------
+            # Tools 
             if file_name == "tools":
                 if "Sell Price" in info:
                         match = re.search(r'\d+', str(info["Sell Price"]))
@@ -220,7 +276,6 @@ class DataCleaner:
 
 
     def season_list(self) -> None:
-        """Normalize seasons into lists and expand 'All'."""
         season_order = {"Spring": 0, "Summer": 1, "Fall": 2, "Winter": 3}
         for _, crop_info in self.data.items():
             season_val = crop_info.get("Season")
@@ -320,7 +375,6 @@ class DataCleaner:
         return sources
 
     def _parse_ingredients(self, ingredients) -> Dict[str, int]: 
-        """Convert ingredient list to dict {item: qty}.""" 
         result = {}
     
         if isinstance(ingredients, str):
@@ -353,7 +407,6 @@ class DataCleaner:
         return durations or None
     
     #to lower standard and snake
-    
 
     def rename_fields(self):
         """Rename specific snake_case fields to desired output names."""
@@ -407,7 +460,9 @@ class DataCleaner:
             self.convert_nested(name)
             self.season_list()
             self.keys_to_snake_case_inplace()
+            self.flatten_jellies_and_pickles()
             self.rename_fields()
+            self.normalize_processing_min()
             return self.data
     
         
