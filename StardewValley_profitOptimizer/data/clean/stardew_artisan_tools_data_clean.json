@@ -1,8 +1,12 @@
 {
   "bee_house": {
     "source": "Crafting",
-    "season": "Spring • Summer • Fall",
-    "sell_price": null,
+    "season": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "sell_price": 0,
     "recipe_source": [
       {
         "type": "level",
@@ -19,7 +23,7 @@
   },
   "cask": {
     "source": "Crafting",
-    "sell_price": null,
+    "sell_price": 0,
     "recipe_source": [],
     "ingredients": {
       "wood": 20,
@@ -28,7 +32,7 @@
   },
   "cheese_press": {
     "source": "Crafting",
-    "sell_price": null,
+    "sell_price": 0,
     "recipe_source": [
       {
         "type": "level",
@@ -45,7 +49,7 @@
   },
   "dehydrator": {
     "source": "Crafting",
-    "sell_price": null,
+    "sell_price": 0,
     "recipe_source": [],
     "ingredients": {
       "wood": 30,
@@ -55,7 +59,7 @@
   },
   "fish_smoker": {
     "source": "Crafting",
-    "sell_price": null,
+    "sell_price": 0,
     "recipe_source": [],
     "ingredients": {
       "hardwood": 10,
@@ -66,7 +70,7 @@
   },
   "keg": {
     "source": "Crafting",
-    "sell_price": null,
+    "sell_price": 0,
     "recipe_source": [
       {
         "type": "level",
@@ -83,7 +87,7 @@
   },
   "loom": {
     "source": "Crafting",
-    "sell_price": null,
+    "sell_price": 0,
     "recipe_source": [
       {
         "type": "level",
@@ -99,7 +103,7 @@
   },
   "mayonnaise_machine": {
     "source": "Crafting",
-    "sell_price": null,
+    "sell_price": 0,
     "recipe_source": [
       {
         "type": "level",
@@ -116,7 +120,7 @@
   },
   "oil_maker": {
     "source": "Crafting",
-    "sell_price": null,
+    "sell_price": 0,
     "recipe_source": [
       {
         "type": "level",
@@ -132,7 +136,7 @@
   },
   "preserves_jar": {
     "source": "Crafting",
-    "sell_price": null,
+    "sell_price": 0,
     "recipe_source": [
       {
         "type": "level",

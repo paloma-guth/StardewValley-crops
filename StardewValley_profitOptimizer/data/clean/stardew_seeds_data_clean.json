@@ -1,19 +1,18 @@
 {
   "amaranth_seeds": {
     "crop": "Amaranth",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 35,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 70,
+      "joja_mart": 87,
       "traveling_cart": [
         105,
         1000
       ],
-      "night_market(winter_17)": null
+      "night_market(winter_17)": 70
     },
     "description": "Amaranth Seeds are a type of seed. Mature plants yield Amaranth . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 17, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker .",
     "villager_reactions": {
@@ -53,21 +52,21 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 7
   },
   "ancient_seeds": {
     "crop": "Ancient Fruit",
-    "growth_time": null,
     "season": [
       "Spring",
       "Summer",
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 30,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "traveling_cart": null
+      "general_store": 0,
+      "joja_mart": 0,
+      "traveling_cart": 0
     },
     "ingredients": "1",
     "produces": "1",
@@ -109,21 +108,21 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 28
   },
   "artichoke_seeds": {
     "crop": "Artichoke",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 15,
     "purchase_prices": {
       "general_store": [
         30,
         2
       ],
-      "joja_mart": null,
+      "joja_mart": 0,
       "traveling_cart": [
         100,
         1000
@@ -171,23 +170,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 8
   },
   "bean_starter": {
     "crop": "Green Bean",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "sell_price": null,
+    "sell_price": 30,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 60,
+      "joja_mart": 75,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_15)": null
+      "night_market(winter_15)": 60
     },
     "description": "Bean starter is a type of seed. Mature plants yield Green Beans . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 15, and occasionally from the Traveling Cart . They can also be made from the Seed Maker . Five to twenty Bean Starter may occasionally be found in treasure rooms in the Skull Cavern. Eight to twenty Bean starter may be received from opening a Mystery Box or Golden Mystery Box .",
     "villager_reactions": {
@@ -227,19 +226,19 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 10
   },
   "beet_seeds": {
     "crop": "Beet",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 10,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "oasis": null,
+      "general_store": 0,
+      "joja_mart": 0,
+      "oasis": 20,
       "traveling_cart": [
         100,
         1000
@@ -283,21 +282,21 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 6
   },
   "blue_grass_starter": {
     "crop": "Blue Grass",
-    "growth_time": null,
     "season": [
       "Spring",
       "Summer",
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 50,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "traveling_cart": null
+      "general_store": 0,
+      "joja_mart": 0,
+      "traveling_cart": 0
     },
     "ingredients": "25-10",
     "produces": "1",
@@ -339,23 +338,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 0
   },
   "blueberry_seeds": {
     "crop": "Blueberry",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "sell_price": null,
+    "sell_price": 40,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 80,
+      "joja_mart": 0,
       "traveling_cart": [
         120,
         1000
       ],
-      "night_market(winter_16)": null
+      "night_market(winter_16)": 80
     },
     "description": "Blueberry Seeds are a type of seed. Mature plants yield Blueberries . They can be purchased at Pierre's General Store , from the Magic Shop Boat at the Night Market on Winter 16, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker . Five to twenty Blueberry Seeds may occasionally be found in treasure rooms in the Skull Cavern. Blueberries may also grow from Mixed Seeds planted on Ginger Island . Blueberry Seeds are not sold at JojaMart .",
     "villager_reactions": {
@@ -395,23 +394,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 13
   },
   "bok_choy_seeds": {
     "crop": "Bok Choy",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 25,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 50,
+      "joja_mart": 62,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_17)": null
+      "night_market(winter_17)": 50
     },
     "description": "Bok Choy Seeds are a type of seed. Mature plants yield Bok Choy . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 17, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker . Five to twenty Bok Choy Seeds may occasionally be found in treasure rooms in the Skull Cavern.",
     "villager_reactions": {
@@ -451,19 +450,19 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 4
   },
   "broccoli_seeds": {
     "crop": "Broccoli",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 40,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "traveling_cart": null
+      "general_store": 0,
+      "joja_mart": 0,
+      "traveling_cart": 0
     },
     "description": "Broccoli Seeds are a type of seed. Mature plants yield Broccoli . They cannot be purchased using Gold from any traditional store, and are instead found in various other ways: [1] Digging up Seed Spots . Completing Raccoon requests. Trading at the Raccoon Wife's Shop for 5 Moss . Catching Golden Fishing Treasure Chests (7% chance). [2] Using the Seed Maker . As the first prize from the Prize Machine in the Mayor's Manor . Opening Mystery Boxes or Golden Mystery Boxes . Breaking open crates and barrels in the Mines , Skull Cavern , or Volcano Dungeon (2% chance). [3] Slaying Iridium Golems (50% chance). [4] All methods, other than trading at the Raccoon Wife's Shop and using the Seed Maker, only yield Broccoli Seeds between Summer 21 and Fall 20.",
     "villager_reactions": {
@@ -503,23 +502,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 8
   },
   "cactus_seeds": {
     "crop": "Cactus Fruit",
-    "growth_time": null,
     "season": [
       "Spring",
       "Summer",
       "Fall",
       "Winter"
     ],
-    "sell_price": null,
+    "sell_price": 0,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "oasis": null,
-      "traveling_cart": null
+      "general_store": 0,
+      "joja_mart": 0,
+      "oasis": 150,
+      "traveling_cart": 0
     },
     "description": "Cactus Seeds are a type of seed. Mature plants yield Cactus Fruit . They can be purchased only from Sandy at the Oasis for data-sort-value=\"150\"> 150g . Two to five Cactus Seeds can also be obtained from a Sandfish or Scorpion Carp Fish Pond when the population of the pond reaches 10. Fifteen Cactus Seeds may occasionally be found in treasure rooms in the Skull Cavern. Cactus seeds may only be planted in the Greenhouse , inside another building using a Garden Pot , or on Ginger Island . Harvesting Cactus plants gives Farming experience points.",
     "villager_reactions": {
@@ -559,19 +558,19 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 12
   },
   "carrot_seeds": {
     "crop": "Carrot",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "sell_price": null,
+    "sell_price": 15,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "traveling_cart": null
+      "general_store": 0,
+      "joja_mart": 0,
+      "traveling_cart": 0
     },
     "description": "Carrot Seeds are a type of seed. Mature plants yield Carrots . They cannot be purchased using Gold from any traditional store, and are instead found in various other ways: [1] Digging up Seed Spots . Completing Raccoon requests. Trading at the Raccoon Wife's Shop for 1 Maple Seed . Catching Golden Fishing Treasure Chests (7% chance). [2] Using the Seed Maker . As the first prize from the Prize Machine in the Mayor's Manor . Opening Mystery Boxes or Golden Mystery Boxes . Breaking open crates and barrels in the Mines , Skull Cavern , or Volcano Dungeon (2% chance). [3] Slaying Iridium Golems (50% chance). [4] All methods, other than trading at the Raccoon Wife's Shop and using the Seed Maker, only yield Carrot Seeds between Winter 21 and Spring 23.",
     "villager_reactions": {
@@ -610,23 +609,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 3
   },
   "cauliflower_seeds": {
     "crop": "Cauliflower",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "sell_price": null,
+    "sell_price": 40,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 80,
+      "joja_mart": 100,
       "traveling_cart": [
         120,
         1000
       ],
-      "night_market(winter_15)": null
+      "night_market(winter_15)": 80
     },
     "description": "Cauliflower Seeds are a type of seed. Mature plants yield Cauliflower . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 15, and occasionally from the Traveling Cart . Nine seeds can be obtained from Gunther at the Museum after donating 5 items. Seeds can also be obtained by using the Seed Maker , as well as having a chance of being planted when using Mixed Seeds . Five to twenty Cauliflower Seeds may occasionally be found in treasure rooms in the Skull Cavern. Eight to twenty Cauliflower Seeds may be received from opening a Mystery Box or Golden Mystery Box .",
     "villager_reactions": {
@@ -666,24 +665,24 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 12
   },
   "corn_seeds": {
     "crop": "Corn",
-    "growth_time": null,
     "season": [
       "Summer",
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 75,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 150,
+      "joja_mart": 187,
       "traveling_cart": [
         225,
         1000
       ],
-      "night_market(winter_16_&_17)": null
+      "night_market(winter_16_&_17)": 150
     },
     "description": "Corn Seeds are a type of seed. Mature plants yield Corn . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 16 & 17, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker , as well as having a chance of being planted when using Mixed Seeds . Five to twenty Corn Seeds may occasionally be found in treasure rooms in the Skull Cavern. Eight to twenty Corn Seeds may be received from opening a Mystery Box or Golden Mystery Box .",
     "villager_reactions": {
@@ -723,23 +722,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 14
   },
   "cranberry_seeds": {
     "crop": "Cranberries",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 60,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 240,
+      "joja_mart": 300,
       "traveling_cart": [
         360,
         1000
       ],
-      "night_market(winter_17)": null
+      "night_market(winter_17)": 240
     },
     "description": "Cranberry Seeds are a type of seed. Mature plants yield Cranberries . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 17, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker . Five to twenty Cranberry Seeds may occasionally be found in treasure rooms in the Skull Cavern.",
     "villager_reactions": {
@@ -779,23 +778,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 7
   },
   "eggplant_seeds": {
     "crop": "Eggplant",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 10,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 20,
+      "joja_mart": 25,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_17)": null
+      "night_market(winter_17)": 20
     },
     "description": "Eggplant Seeds are a type of seed. Mature plants yield Eggplants . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 17, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker , as well as having a chance of being planted when using Mixed Seeds . Five to twenty Eggplant Seeds may occasionally be found in treasure rooms in the Skull Cavern. Eight to twenty Eggplant Seeds may be received from opening a Mystery Box or Golden Mystery Box .",
     "villager_reactions": {
@@ -835,23 +834,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 5
   },
   "fairy_seeds": {
     "crop": "Fairy Rose",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 100,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 200,
+      "joja_mart": 250,
       "traveling_cart": [
         300,
         1000
       ],
-      "night_market(winter_17)": null
+      "night_market(winter_17)": 200
     },
     "description": "Fairy Seeds are a type of seed. Mature plants yield Fairy Rose flowers. They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 17, and occasionally from the Traveling Cart . Jas sells twenty-five Fairy Seeds in her shop at the Desert Festival for data-sort-value=\"5\"> 5 Calico Eggs each. They can also be obtained by using the Seed Maker .",
     "villager_reactions": {
@@ -891,18 +890,18 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 12
   },
   "fall_seeds": {
     "crop": "Blackberry , Common Mushroom , Hazelnut , or Wild Plum",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 45,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 0,
+      "joja_mart": 0,
       "traveling_cart": [
         135,
         1000
@@ -948,40 +947,40 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 7
   },
   "fiber_seeds": {
     "crop": "Fiber",
-    "growth_time": null,
     "season": [
       "Spring",
       "Summer",
       "Fall",
       "Winter"
     ],
-    "sell_price": null,
+    "sell_price": 5,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "traveling_cart": null
+      "general_store": 0,
+      "joja_mart": 0,
+      "traveling_cart": 0
     },
     "ingredients": "1-5",
     "produces": "4",
-    "description": "Fiber Seeds are a type of crafted seed. They do not require daily watering and can even grow in Winter , but they must still be planted on tilled soil. They can also be eaten by Crows if not protected by a Scarecrow . The recipe is obtained from Linus in the mail the day after completing the Special Order \"Community Cleanup\" . Each fully-grown plant drops between 4 and 7 Fiber when harvested with a Scythe . There is also a 10% chance to drop 1 Mixed Seeds . [1]"
+    "description": "Fiber Seeds are a type of crafted seed. They do not require daily watering and can even grow in Winter , but they must still be planted on tilled soil. They can also be eaten by Crows if not protected by a Scarecrow . The recipe is obtained from Linus in the mail the day after completing the Special Order \"Community Cleanup\" . Each fully-grown plant drops between 4 and 7 Fiber when harvested with a Scythe . There is also a 10% chance to drop 1 Mixed Seeds . [1]",
+    "growth_day": 7
   },
   "garlic_seeds": {
     "crop": "Garlic",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "sell_price": null,
+    "sell_price": 20,
     "purchase_prices": {
       "general_store": [
         40,
         2
       ],
-      "joja_mart": null,
+      "joja_mart": 0,
       "traveling_cart": [
         100,
         1000
@@ -1029,23 +1028,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 4
   },
   "grape_starter": {
     "crop": "Grape",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 30,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 60,
+      "joja_mart": 75,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_17)": null
+      "night_market(winter_17)": 60
     },
     "description": "Grape Starter is a type of seed. Mature plants yield Grapes . It can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 17, and occasionally from the Traveling Cart . It can also be obtained by using the Seed Maker .",
     "villager_reactions": {
@@ -1085,21 +1084,21 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 10
   },
   "grass_starter": {
     "crop": "Grass",
-    "growth_time": null,
     "season": [
       "Spring",
       "Summer",
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 50,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "traveling_cart": null
+      "general_store": 100,
+      "joja_mart": 125,
+      "traveling_cart": 0
     },
     "ingredients": "10",
     "produces": "1",
@@ -1141,23 +1140,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 0
   },
   "hops_starter": {
     "crop": "Hops",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "sell_price": null,
+    "sell_price": 30,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 60,
+      "joja_mart": 75,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_16)": null
+      "night_market(winter_16)": 60
     },
     "description": "Hops Starter is a type of seed. Mature plants yield Hops . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 16, and occasionally from the Traveling Cart . They can also be obtained by inserting Hops into a Seed Maker .",
     "villager_reactions": {
@@ -1197,23 +1196,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 11
   },
   "jazz_seeds": {
     "crop": "Blue Jazz",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "sell_price": null,
+    "sell_price": 15,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 30,
+      "joja_mart": 37,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_15)": null
+      "night_market(winter_15)": 30
     },
     "description": "Jazz Seeds are a type of seed. Mature plants yield Blue Jazz flowers. They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 15, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker or by planting Mixed Flower Seeds .",
     "villager_reactions": {
@@ -1253,23 +1252,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 7
   },
   "kale_seeds": {
     "crop": "Kale",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "sell_price": null,
+    "sell_price": 35,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 70,
+      "joja_mart": 87,
       "traveling_cart": [
         105,
         1000
       ],
-      "night_market(winter_15)": null
+      "night_market(winter_15)": 70
     },
     "description": "Kale Seeds are a type of seed. Mature plants yield Kale . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 15, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker . Five to twenty Kale Seeds may occasionally be found in treasure rooms in the Skull Cavern.",
     "villager_reactions": {
@@ -1309,23 +1308,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 6
   },
   "melon_seeds": {
     "crop": "Melon",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "sell_price": null,
+    "sell_price": 40,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 80,
+      "joja_mart": 100,
       "traveling_cart": [
         120,
         1000
       ],
-      "night_market(winter_16)": null
+      "night_market(winter_16)": 80
     },
     "description": "Melon Seeds are a type of seed. Mature plants yield Melons . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 16, and occasionally from the Traveling Cart . Nine seeds can be obtained from Gunther at the Museum after donating 10 items. They can also be obtained by using the Seed Maker . Five to twenty Melon Seeds may occasionally be found in treasure rooms in the Skull Cavern. Melon may also grow from Mixed Seeds planted on Ginger Island .",
     "villager_reactions": {
@@ -1365,19 +1364,19 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 12
   },
   "mixed_flower_seeds": {
     "crop": "Varies",
-    "growth_time": null,
     "season": [
       "Spring summer fall"
     ],
-    "sell_price": null,
+    "sell_price": 0,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "traveling_cart": null
+      "general_store": 0,
+      "joja_mart": 0,
+      "traveling_cart": 0
     },
     "description": "Mixed Flower Seeds are seeds capable of producing a specific set of crops (listed below). The specific crop that grows from one Mixed Flower Seed is randomly chosen when it is planted. The choice is normally limited to crops of the current season, even indoors in the Greenhouse and in the Garden Pot . Mixed Flower Seeds cannot be planted outside in winter. If they are planted indoors in winter, then the type of crop is randomly chosen from crops of all seasons. Mixed Flower Seeds planted on Ginger Island will always produce summer crops.",
     "villager_reactions": {
@@ -1417,19 +1416,19 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": null
   },
   "mixed_seeds": {
     "crop": "Varies",
-    "growth_time": null,
     "season": [
       "Spring summer fall"
     ],
-    "sell_price": null,
+    "sell_price": 0,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "traveling_cart": null
+      "general_store": 0,
+      "joja_mart": 0,
+      "traveling_cart": 0
     },
     "description": "Mixed Seeds are a random type of seed capable of producing a specific set of crops (listed below). The crop that will grow from a Mixed Seed is decided when it is planted. Mixed Seeds collected in any season always grow to become crops of the season in which they are planted, including those planted in the Greenhouse and indoors via the Garden Pot . Mixed Seeds cannot be planted in winter except in the Greenhouse and indoors in garden pots, where they become one of the random crops from any season. Mixed Seeds planted on Ginger Island are always the same no matter the season.",
     "villager_reactions": {
@@ -1469,23 +1468,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": null
   },
   "parsnip_seeds": {
     "crop": "Parsnip",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "sell_price": null,
+    "sell_price": 10,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 20,
+      "joja_mart": 25,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_15)": null
+      "night_market(winter_15)": 20
     },
     "description": "Parsnip Seeds are a type of seed. Mature plants yield Parsnips . Fifteen Seeds are provided by Mayor Lewis at the start of the game. Thereafter, they can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 15, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker , as well as having a chance of being planted when using Mixed Seeds . Five to twenty Parsnip Seeds may occasionally be found in treasure rooms in the Skull Cavern. Eight to twenty Parsnip Seeds may be received from opening a Mystery Box or Golden Mystery Box .",
     "villager_reactions": {
@@ -1525,23 +1524,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 4
   },
   "pepper_seeds": {
     "crop": "Hot Pepper",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "sell_price": null,
+    "sell_price": 20,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 40,
+      "joja_mart": 50,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_16)": null
+      "night_market(winter_16)": 40
     },
     "description": "Pepper Seeds are a type of seed. Mature plants yield Hot Peppers . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 16, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker , as well as having a chance of being planted when using Mixed Seeds . Five to twenty Pepper Seeds may occasionally be found in treasure rooms in the Skull Cavern. Eight to twenty Pepper Seeds may be received from opening a Mystery Box or Golden Mystery Box .",
     "villager_reactions": {
@@ -1581,20 +1580,20 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 5
   },
   "pineapple_seeds": {
     "crop": "Pineapple",
-    "growth_time": null,
     "season": [
       "All on ginger island summer in stardew valley"
     ],
-    "sell_price": null,
+    "sell_price": 240,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "traveling_cart": null,
-      "island_trader": null
+      "general_store": 0,
+      "joja_mart": 0,
+      "traveling_cart": 0,
+      "island_trader": 1
     },
     "description": "Pineapple Seeds are a type of seed. Mature plants yield Pineapples . They can be purchased at the Island Trader for one Magma Cap each. They can also be obtained by using the Seed Maker , as well as having a chance of being dropped from Hot Heads and Tiger Slimes . They can also be obtained from Golden Coconuts . Pineapples may also grow from Mixed Seeds planted in Ginger Island .",
     "villager_reactions": {
@@ -1634,23 +1633,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 14
   },
   "poppy_seeds": {
     "crop": "Poppy",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "sell_price": null,
+    "sell_price": 50,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 100,
+      "joja_mart": 125,
       "traveling_cart": [
         150,
         1000
       ],
-      "night_market(winter_16)": null
+      "night_market(winter_16)": 100
     },
     "description": "Poppy Seeds are a type of seed. Mature plants yield Poppy flowers. They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 16, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker or by planting Mixed Flower Seeds .",
     "villager_reactions": {
@@ -1690,23 +1689,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 7
   },
   "potato_seeds": {
     "crop": "Potato",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "sell_price": null,
+    "sell_price": 25,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 50,
+      "joja_mart": 62,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_15)": null
+      "night_market(winter_15)": 50
     },
     "description": "Potato Seeds are a type of seed. Mature plants yield Potatoes . Potato Seeds can be purchased at Pierre's General Store , JojaMart , from the Magic Shop Boat at the Night Market on Winter 15, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker , as well as having a chance of being planted when using Mixed Seeds . Five to twenty Potato Seeds may occasionally be found in treasure rooms in the Skull Cavern. Eight to twenty Potato Seeds may be received from opening a Mystery Box or Golden Mystery Box .",
     "villager_reactions": {
@@ -1746,19 +1745,19 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 6
   },
   "powdermelon_seeds": {
     "crop": "Powdermelon",
-    "growth_time": null,
     "season": [
       "Winter"
     ],
-    "sell_price": null,
+    "sell_price": 20,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "traveling_cart": null
+      "general_store": 0,
+      "joja_mart": 0,
+      "traveling_cart": 0
     },
     "description": "Powdermelon Seeds are a type of seed. Mature plants yield Powdermelons . They cannot be purchased using Gold from any traditional store, and are instead found in various other ways: [1] Digging up Seed Spots . Completing Raccoon requests. Trading at the Raccoon Wife's Shop for 2 Pine Cone . Catching Golden Fishing Treasure Chests (7% chance). [2] Using the Seed Maker . As the first prize from the Prize Machine in the Mayor's Manor . Opening Mystery Boxes or Golden Mystery Boxes . Breaking open crates and barrels in the Mines , Skull Cavern , or Volcano Dungeon (2% chance). [3] Slaying Iridium Golems (50% chance). [4] All methods, other than trading at the Raccoon Wife's Shop and using the Seed Maker, only yield Powdermelon Seeds between Fall 21 and Winter 20.",
     "villager_reactions": {
@@ -1798,23 +1797,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 7
   },
   "pumpkin_seeds": {
     "crop": "Pumpkin",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 50,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 100,
+      "joja_mart": 125,
       "traveling_cart": [
         150,
         1000
       ],
-      "night_market(winter_17)": null
+      "night_market(winter_17)": 100
     },
     "description": "Pumpkin Seeds are a type of seed. Mature plants yield Pumpkins . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 17, and occasionally from the Traveling Cart . Nine seeds can be obtained from Gunther at the Museum after donating 35 items. They can also be obtained by using the Seed Maker , as well as having a chance of being planted when using Mixed Seeds . Five to twenty Pumpkin Seeds may occasionally be found in treasure rooms in the Skull Cavern. Eight to twenty Pumpkin Seeds may be received from opening a Mystery Box or Golden Mystery Box .",
     "villager_reactions": {
@@ -1854,23 +1853,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 13
   },
   "radish_seeds": {
     "crop": "Radish",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "sell_price": null,
+    "sell_price": 20,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 40,
+      "joja_mart": 50,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_16)": null
+      "night_market(winter_16)": 40
     },
     "description": "Radish Seeds are a type of seed. Mature plants yield Radishes . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 16, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker , as well as having a chance of being planted when using Mixed Seeds . Five to twenty Radish Seeds may occasionally be found in treasure rooms in the Skull Cavern. Eight to twenty Radish Seeds may be received from opening a Mystery Box or Golden Mystery Box .",
     "villager_reactions": {
@@ -1910,21 +1909,21 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 6
   },
   "red_cabbage_seeds": {
     "crop": "Red Cabbage",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "sell_price": null,
+    "sell_price": 50,
     "purchase_prices": {
       "general_store": [
         100,
         2
       ],
-      "joja_mart": null,
+      "joja_mart": 0,
       "traveling_cart": [
         150,
         1000
@@ -1972,19 +1971,19 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 9
   },
   "rhubarb_seeds": {
     "crop": "Rhubarb",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "sell_price": null,
+    "sell_price": 50,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "oasis": null,
+      "general_store": 0,
+      "joja_mart": 0,
+      "oasis": 100,
       "traveling_cart": [
         150,
         1000
@@ -2028,23 +2027,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 13
   },
   "spangle_seeds": {
     "crop": "Summer Spangle",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "sell_price": null,
+    "sell_price": 25,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 50,
+      "joja_mart": 62,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_16)": null
+      "night_market(winter_16)": 50
     },
     "description": "Spangle Seeds are a type of seed. Mature plants yield Summer Spangle flowers. They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 16, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker or by planting Mixed Flower Seeds .",
     "villager_reactions": {
@@ -2084,18 +2083,18 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 8
   },
   "spring_seeds": {
     "crop": "Wild Horseradish , Daffodil , Leek , or Dandelion",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "sell_price": null,
+    "sell_price": 35,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 0,
+      "joja_mart": 0,
       "traveling_cart": [
         105,
         1000
@@ -2141,19 +2140,19 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 7
   },
   "starfruit_seeds": {
     "crop": "Starfruit",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "sell_price": null,
+    "sell_price": 200,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "oasis": null,
+      "general_store": 0,
+      "joja_mart": 0,
+      "oasis": 400,
       "traveling_cart": [
         600,
         1000
@@ -2197,20 +2196,20 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 13
   },
   "strawberry_seeds": {
     "crop": "Strawberry",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "sell_price": null,
+    "sell_price": 0,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "traveling_cart": null,
-      "other": null
+      "general_store": 0,
+      "joja_mart": 0,
+      "traveling_cart": 0,
+      "other": 100
     },
     "description": "Strawberry Seeds are a type of seed. Mature plants yield Strawberries . They can be purchased for data-sort-value=\"100\"> 100g at the Egg Festival , on the first and third days of the Desert Festival from the Calico Egg Merchant for data-sort-value=\"5\"> 5 and data-sort-value=\"6\"> 6 Calico Eggs respectively, or from Maru 's shop at the Desert Festival. They can also be obtained by using the Seed Maker . When harvested, each Strawberry plant gives 1 Strawberry every 4 days, with a small random chance for more Strawberries. [1]",
     "villager_reactions": {
@@ -2250,18 +2249,18 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 8
   },
   "summer_seeds": {
     "crop": "Grape , Spice Berry , or Sweet Pea",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "sell_price": null,
+    "sell_price": 55,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 0,
+      "joja_mart": 0,
       "traveling_cart": [
         165,
         1000
@@ -2307,19 +2306,19 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 7
   },
   "summer_squash_seeds": {
     "crop": "Summer Squash",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "sell_price": null,
+    "sell_price": 20,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
-      "traveling_cart": null
+      "general_store": 0,
+      "joja_mart": 0,
+      "traveling_cart": 0
     },
     "description": "Summer Squash Seeds are a type of seed. Mature plants yield Summer Squashes . They cannot be purchased using Gold from any traditional store, and are instead found in various other ways: [1] Digging up Seed Spots . Completing Raccoon requests. Trading at the Raccoon Wife's Shop for 15 Sap . Catching Golden Fishing Treasure Chests (7% chance). [2] Using the Seed Maker . As the first prize from the Prize Machine in the Mayor's Manor . Opening Mystery Boxes or Golden Mystery Boxes . Breaking open crates and barrels in the Mines , Skull Cavern , or Volcano Dungeon (2% chance). [3] Slaying Iridium Golems (50% chance). [4] All methods, other than trading at the Raccoon Wife's Shop and using the Seed Maker, only yield Summer Squash Seeds between Spring 24 and Summer 20.",
     "villager_reactions": {
@@ -2359,24 +2358,24 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 6
   },
   "sunflower_seeds": {
     "crop": "Sunflower",
-    "growth_time": null,
     "season": [
       "Summer",
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 100,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 200,
+      "joja_mart": 125,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_16_&_17)": null
+      "night_market(winter_16_&_17)": 200
     },
     "description": "Sunflower Seeds are a type of seed. Mature plants yield Sunflowers and 0-2 Sunflower Seeds. They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 16 & 17, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker or by planting Mixed Flower Seeds . Sunflower Seeds are the only seeds you can buy cheaper at JojaMart than at Pierre's General Store .",
     "villager_reactions": {
@@ -2416,23 +2415,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 8
   },
   "tomato_seeds": {
     "crop": "Tomato",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "sell_price": null,
+    "sell_price": 25,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 50,
+      "joja_mart": 62,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_16)": null
+      "night_market(winter_16)": 50
     },
     "description": "Tomato Seeds are a type of seed. Mature plants yield Tomatoes . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 16, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker . Five to twenty Tomato Seeds may occasionally be found in treasure rooms in the Skull Cavern.",
     "villager_reactions": {
@@ -2472,24 +2471,24 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 11
   },
   "wheat_seeds": {
     "crop": "Wheat",
-    "growth_time": null,
     "season": [
       "Summer",
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 5,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 10,
+      "joja_mart": 12,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_16_&_17)": null
+      "night_market(winter_16_&_17)": 10
     },
     "description": "Wheat Seeds are a type of seed. Mature plants yield Wheat . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 16 & 17, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker , as well as having a chance of being planted when using Mixed Seeds . Five to twenty Wheat Seeds may occasionally be found in treasure rooms in the Skull Cavern. Eight to twenty Wheat Seeds may be received from opening a Mystery Box or Golden Mystery Box .",
     "villager_reactions": {
@@ -2529,18 +2528,18 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 4
   },
   "winter_seeds": {
     "crop": "Crocus , Crystal Fruit , Snow Yam , or Winter Root",
-    "growth_time": null,
     "season": [
       "Winter"
     ],
-    "sell_price": null,
+    "sell_price": 30,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 0,
+      "joja_mart": 0,
       "traveling_cart": [
         100,
         1000
@@ -2586,23 +2585,23 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 7
   },
   "yam_seeds": {
     "crop": "Yam",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "sell_price": null,
+    "sell_price": 30,
     "purchase_prices": {
-      "general_store": null,
-      "joja_mart": null,
+      "general_store": 60,
+      "joja_mart": 75,
       "traveling_cart": [
         100,
         1000
       ],
-      "night_market(winter_17)": null
+      "night_market(winter_17)": 60
     },
     "description": "Yam Seeds are a type of seed. Mature plants yield Yams . They can be purchased at Pierre's General Store , at JojaMart , from the Magic Shop Boat at the Night Market on Winter 17, and occasionally from the Traveling Cart . They can also be obtained by using the Seed Maker . Five to twenty Yam Seeds may occasionally be found in treasure rooms in the Skull Cavern.",
     "villager_reactions": {
@@ -2642,6 +2641,7 @@
         "Willy",
         "Wizard"
       ]
-    }
+    },
+    "growth_day": 10
   }
 }

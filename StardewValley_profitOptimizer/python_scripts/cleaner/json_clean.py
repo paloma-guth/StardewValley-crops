@@ -56,9 +56,9 @@ class DataCleaner:
         val = val.strip()
         low = val.lower()
 
-        # Handle invalids
-        if "not sold" in low or "n/a" in low:
-            return None
+        # Handle non-sellable / invalid price strings -> return 0
+        if re.search(r'cannot be sold|not sold|not sellable|n/a', low):
+            return 0
         
         match = re.search(r'data-sort-value="?(\d+)"?', val)
         if match:
@@ -78,11 +78,16 @@ class DataCleaner:
             nums = re.findall(r'\d+', val.replace(",", ""))
             if len(nums) == 2:
                 return int(nums[0]), int(nums[1])
-            
+        
         if "," in val:
             nums = re.findall(r'\d+', val.replace(",", " "))
             return [int(n) for n in nums]
-        
+
+        # Fallback: return the first integer found (e.g. "7 days", "21 Farming XP")
+        num_match = re.search(r'\d+', val.replace(",", ""))
+        if num_match:
+            return int(num_match.group())
+
         return None
 
     @staticmethod
@@ -203,8 +208,8 @@ class DataCleaner:
             # ---------- Tools ----------
             if file_name == "tools":
                 if "Sell Price" in info:
-                    match = re.search(r'\d+', str(info["Sell Price"]))
-                    info["Sell Price"] = int(match.group()) if match else None
+                        match = re.search(r'\d+', str(info["Sell Price"]))
+                        info["Sell Price"] = int(match.group()) if match else 0
 
                 if "Ingredients" in info:
                     print("Raw:", info["Ingredients"])
@@ -244,13 +249,20 @@ class DataCleaner:
                 if ingredients is not None:
                     print("Raw Ingredients:", ingredients)
                     recipe_info["Ingredients"] = self._parse_ingredients(ingredients)
-                    # Remove "Ingredient" key if it exists and is different from "Ingredients"
                     if "Ingredient" in recipe_info and "Ingredient" != "Ingredients":
                         recipe_info.pop("Ingredient")
 
                 # Sell price
+                if "Sell Price" in recipe_info:
+                    if recipe_info["Sell Price"] is None:
+                        recipe_info["Sell Price"] = 0
+                    else:
+                        recipe_info["Sell Price"] = self.to_int(recipe_info["Sell Price"])
                 if "Sell price" in recipe_info:
-                    recipe_info["Sell price"] = self.to_int(recipe_info["Sell price"])
+                    if recipe_info["Sell price"] is None:
+                        recipe_info["Sell price"] = 0
+                    else:
+                        recipe_info["Sell price"] = self.to_int(recipe_info["Sell price"])
 
                 # Buffs
                 recipe_info["Buff(s)"] = self.clean_buffs(recipe_info.get("Buff(s)"))
@@ -318,7 +330,7 @@ class DataCleaner:
                 result[item_name.strip()] = result.get(item_name.strip(), 0) + int(quantity)
         
         elif isinstance(ingredients, list):
-            # Handle list format (if you ever have it)
+            # Handle list format
             for ingredient_string in ingredients:
                 matches = re.findall(r'([^()]+?)\((\d+)\)', ingredient_string)
                 for item_name, quantity in matches:
@@ -343,6 +355,31 @@ class DataCleaner:
     #to lower standard and snake
     
 
+    def rename_fields(self):
+        """Rename specific snake_case fields to desired output names."""
+        mapping = {
+            'processing_time': 'processing_min',
+            'growth_time': 'growth_day'
+        }
+        from collections import deque
+        queue = deque([self.data])
+        while queue:
+            current = queue.popleft()
+            if isinstance(current, dict):
+                for key in list(current.keys()):
+                    val = current[key]
+                    if key in mapping:
+                        new_key = mapping[key]
+                        current[new_key] = val
+                        del current[key]
+                        key = new_key
+                    if isinstance(val, (dict, list)):
+                        queue.append(val)
+            elif isinstance(current, list):
+                for item in current:
+                    if isinstance(item, (dict, list)):
+                        queue.append(item)
+
     def run_all(self, name: str) -> Dict[str, Any]:
         if name == "crops":
             self.convert_int(["XP", "Growth Time"]) 
@@ -350,6 +387,7 @@ class DataCleaner:
             self.season_list()
             self.recipe_standard()
             self.keys_to_snake_case_inplace()
+            self.rename_fields()
             return self.data
         if name == "seeds":
             self.delete_keys(["null"])
@@ -357,14 +395,19 @@ class DataCleaner:
             self.convert_nested(name)
             self.season_list()
             self.keys_to_snake_case_inplace()
+            self.rename_fields()
             return self.data
         if name == "tools":
             self.convert_nested(name)
+            self.season_list()
             self.keys_to_snake_case_inplace()
+            self.rename_fields()
             return self.data
         if name == "goods":
             self.convert_nested(name)
+            self.season_list()
             self.keys_to_snake_case_inplace()
+            self.rename_fields()
             return self.data
     
         

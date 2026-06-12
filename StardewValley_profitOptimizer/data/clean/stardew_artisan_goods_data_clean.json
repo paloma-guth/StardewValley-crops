@@ -14,7 +14,6 @@
       "artisan(+40%)": {}
     },
     "equipment": "Preserves Jar",
-    "processing_time": 5760,
     "ingredients": {
       "roe": 1
     },
@@ -65,7 +64,8 @@
       "text": "Aged Roe is not used in any quests."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 5760
   },
   "beer": {
     "source": [
@@ -104,25 +104,24 @@
       }
     },
     "equipment": "Keg",
-    "processing_time": 1740,
     "ingredients": {
       "wheat": 1
     },
     "aged_price": {
       "normal_quality": {
-        "price": null
+        "price": 200
       },
       "silver_quality(x_1_25)": {
-        "price": null,
+        "price": 250,
         "aged_days": 10080
       },
       "gold_quality(x_1_5)": {
-        "price": null,
+        "price": 300,
         "aged_days": 10080,
         "total_aged_days": 20160
       },
       "iridium_quality(x_2)": {
-        "price": null,
+        "price": 400,
         "aged_days": 20160,
         "total_aged_days": 40320
       }
@@ -174,7 +173,8 @@
     },
     "quests": {
       "text": "Beer is not used in any quests."
-    }
+    },
+    "processing_min": 1740
   },
   "caviar": {
     "source": [
@@ -199,7 +199,6 @@
       }
     },
     "equipment": "Preserves Jar",
-    "processing_time": 5760,
     "ingredients": {
       "sturgeon_roe": 1
     },
@@ -250,7 +249,8 @@
       "text": "Caviar is not used in any quests."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 5760
   },
   "cheese": {
     "source": [
@@ -297,26 +297,25 @@
       }
     },
     "equipment": "Cheese Press",
-    "processing_time": 180,
     "ingredients": {
       "milk": 1,
       "or_large_milk": 1
     },
     "aged_price": {
       "normal_quality": {
-        "price": null
+        "price": 230
       },
       "silver_quality(x_1_25)": {
-        "price": null,
+        "price": 287,
         "aged_days": 4320
       },
       "gold_quality(x_1_5)": {
-        "price": null,
+        "price": 345,
         "aged_days": 5760,
         "total_aged_days": 10080
       },
       "iridium_quality(x_2)": {
-        "price": null,
+        "price": 460,
         "aged_days": 10080,
         "total_aged_days": 20160
       }
@@ -370,7 +369,8 @@
       "text": "Cheese is not used in any quests."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 180
   },
   "cloth": {
     "source": [
@@ -394,7 +394,6 @@
       }
     },
     "equipment": "Loom",
-    "processing_time": 240,
     "ingredients": {
       "wool": 1
     },
@@ -447,7 +446,8 @@
       "text": "Cloth is not used in any quests."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 240
   },
   "coffee": {
     "source": [
@@ -473,7 +473,6 @@
     },
     "sell_price": 150,
     "equipment": "Keg",
-    "processing_time": 120,
     "ingredients": {
       "coffee_bean": 5
     },
@@ -526,7 +525,8 @@
     },
     "quests": {
       "text": "Coffee is not used in any quests."
-    }
+    },
+    "processing_min": 120
   },
   "dinosaur_mayonnaise": {
     "source": [
@@ -556,7 +556,6 @@
       }
     },
     "equipment": "Mayonnaise Machine",
-    "processing_time": 180,
     "ingredients": {
       "dinosaur_egg": 1
     },
@@ -607,7 +606,8 @@
       "text": "Dinosaur Mayonnaise is not used in any quests."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 180
   },
   "dried_fruit": {
     "source": [
@@ -620,7 +620,6 @@
       "raw": "7.5 × Fruit Base Price + 25"
     },
     "equipment": "Dehydrator",
-    "processing_time": 1440,
     "ingredients": {
       "any_fruit_except_grapes": 5
     },
@@ -672,15 +671,15 @@
       ]
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 1440
   },
   "dried_mushrooms": {
     "source": [
       "Artisan Goods"
     ],
-    "sell_price": null,
+    "sell_price": 7,
     "equipment": "Dehydrator",
-    "processing_time": 1440,
     "ingredients": {
       "any_positive_energy_mushrooms": 5
     },
@@ -730,7 +729,8 @@
       "text": "One Dried Mushrooms is requested by the Raccoon at the Giant Stump as part of his third request. It may also be requested as part of any request starting with the sixth."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 1440
   },
   "duck_mayonnaise": {
     "source": [
@@ -760,7 +760,6 @@
       }
     },
     "equipment": "Mayonnaise Machine",
-    "processing_time": 180,
     "ingredients": {
       "duck_egg": 1
     },
@@ -813,7 +812,8 @@
       "text": "Duck Mayonnaise is not used in any quests."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 180
   },
   "goat_cheese": {
     "source": [
@@ -860,26 +860,25 @@
       }
     },
     "equipment": "Cheese Press",
-    "processing_time": 180,
     "ingredients": {
       "goat_milk": 1,
       "or_large_goat_milk": 1
     },
     "aged_price": {
       "normal_quality": {
-        "price": null
+        "price": 400
       },
       "silver_quality(x_1_25)": {
-        "price": null,
+        "price": 500,
         "aged_days": 4320
       },
       "gold_quality(x_1_5)": {
-        "price": null,
+        "price": 600,
         "aged_days": 5760,
         "total_aged_days": 10080
       },
       "iridium_quality(x_2)": {
-        "price": null,
+        "price": 800,
         "aged_days": 10080,
         "total_aged_days": 20160
       }
@@ -935,7 +934,8 @@
       "text": "Goat Cheese is not used in any quests."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 180
   },
   "green_tea": {
     "source": [
@@ -967,7 +967,6 @@
       }
     },
     "equipment": "Keg",
-    "processing_time": 180,
     "ingredients": {
       "tea_leaves": 1
     },
@@ -1018,14 +1017,19 @@
     },
     "quests": {
       "text": "One Green Tea may be requested by Blobfish or Octopus in Fish Pond quests."
-    }
+    },
+    "processing_min": 180
   },
   "honey": {
     "source": [
       "Artisan Goods",
       "Oasis"
     ],
-    "season": "Spring • Summer • Fall All Seasons on Ginger Island",
+    "season": [
+      "Spring",
+      "Summer",
+      "Fall all seasons on ginger island"
+    ],
     "energy": "Inedible",
     "sell_prices": {
       "base": {
@@ -1058,7 +1062,6 @@
       }
     },
     "equipment": "Bee House",
-    "processing_time": 5760,
     "ingredients": {},
     "villager_reactions": {
       "like": [
@@ -1107,7 +1110,8 @@
       "text": "One Honey (of any type) may be requested by several fish in Fish Pond quests."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 5760
   },
   "jellies_and_pickles": {
     "pickles": {
@@ -1116,9 +1120,9 @@
         "name": "Pickles",
         "description": "A jar of your home-made pickles.",
         "ingredients": "Anyvegetable(1)orany positive energyForage(1)",
-        "processing_time": "4000m (2-3 days)",
         "sell_price": "2 × Base Ingredient Price + 50",
-        "energy_/_health": "1.75 × Base Ingredient Energy1.75 × Base Ingredient Health"
+        "energy_/_health": "1.75 × Base Ingredient Energy1.75 × Base Ingredient Health",
+        "processing_min": "4000m (2-3 days)"
       },
       "villager_reactions": {
         "love": [
@@ -1171,9 +1175,9 @@
         "name": "Jelly",
         "description": "Gooey.",
         "ingredients": "Anyfruit(1)",
-        "processing_time": "4000m (2-3 days)",
         "sell_price": "2 × BaseFruitPrice + 50",
-        "energy_/_health": "2 × BaseFruitEnergy2 × BaseFruitHealth"
+        "energy_/_health": "2 × BaseFruitEnergy2 × BaseFruitHealth",
+        "processing_min": "4000m (2-3 days)"
       },
       "villager_reactions": {
         "like": [
@@ -1238,7 +1242,6 @@
       "artisan(+40%)": {}
     },
     "equipment": "Keg",
-    "processing_time": 5760,
     "ingredients": {
       "any_vegetable": 1,
       "or_any_positive_energy_foraged_item": 1
@@ -1293,13 +1296,19 @@
       ]
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 5760
   },
   "maple_syrup": {
     "source": [
       "Crafting Wood Chipper (0.66%)"
     ],
-    "season": "All",
+    "season": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
     "energy": {
       "normal": 50
     },
@@ -1319,7 +1328,6 @@
       }
     },
     "equipment": "Tapper Heavy Tapper",
-    "processing_time": 5760,
     "ingredients": {},
     "villager_reactions": {
       "like": [
@@ -1374,7 +1382,8 @@
       ]
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 5760
   },
   "mayonnaise": {
     "source": [
@@ -1419,7 +1428,6 @@
       }
     },
     "equipment": "Mayonnaise Machine",
-    "processing_time": 180,
     "ingredients": {
       "egg": 1,
       "or_large_egg": 1,
@@ -1475,7 +1483,8 @@
       "text": "One Mayonnaise may be requested by Blobfish , Catfish , or Spook Fish in Fish Pond quests."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 180
   },
   "mead": {
     "source": [
@@ -1514,25 +1523,24 @@
       }
     },
     "equipment": "Keg",
-    "processing_time": 600,
     "ingredients": {
       "honey": 1
     },
     "aged_price": {
       "normal_quality": {
-        "price": null
+        "price": 300
       },
       "silver_quality(x_1_25)": {
-        "price": null,
+        "price": 375,
         "aged_days": 10080
       },
       "gold_quality(x_1_5)": {
-        "price": null,
+        "price": 450,
         "aged_days": 10080,
         "total_aged_days": 20160
       },
       "iridium_quality(x_2)": {
-        "price": null,
+        "price": 600,
         "aged_days": 20160,
         "total_aged_days": 40320
       }
@@ -1584,13 +1592,19 @@
     },
     "quests": {
       "text": "Mead is not used in any quests."
-    }
+    },
+    "processing_min": 600
   },
   "mystic_syrup": {
     "source": [
       "Crafting"
     ],
-    "season": "All",
+    "season": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
     "energy": {
       "normal": 500
     },
@@ -1610,7 +1624,6 @@
       }
     },
     "equipment": "Tapper Heavy Tapper",
-    "processing_time": 4320,
     "ingredients": {},
     "villager_reactions": {
       "neutral": [
@@ -1659,13 +1672,19 @@
       "text": "Mystic Syrup is not used in any quests."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 4320
   },
   "oak_resin": {
     "source": [
       "Crafting Haunted Skull (1.30%) Wood Chipper (0.66%)"
     ],
-    "season": "All",
+    "season": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
     "energy": "Inedible",
     "sell_prices": {
       "base": {
@@ -1680,7 +1699,6 @@
       }
     },
     "equipment": "Tapper Heavy Tapper",
-    "processing_time": 4320,
     "ingredients": {},
     "villager_reactions": {
       "like": [
@@ -1732,7 +1750,8 @@
       "text": "One Oak Resin may be requested by Woodskip in a Fish Pond quest to increase the capacity of the pond from 5 to 7."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 4320
   },
   "oil": {
     "source": [
@@ -1747,7 +1766,6 @@
     },
     "sell_price": 100,
     "equipment": "Oil Maker",
-    "processing_time": 0.0,
     "ingredients": {
       "corn": 1,
       "or_sunflower": 1,
@@ -1797,7 +1815,8 @@
       "text": "Oil is not used in any quests."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 0.0
   },
   "pale_ale": {
     "source": [
@@ -1836,25 +1855,24 @@
       }
     },
     "equipment": "Keg",
-    "processing_time": 300,
     "ingredients": {
       "hops": 1
     },
     "aged_price": {
       "normal_quality": {
-        "price": null
+        "price": 300
       },
       "silver_quality(x_1_25)": {
-        "price": null,
+        "price": 375,
         "aged_days": 12960
       },
       "gold_quality(x_1_5)": {
-        "price": null,
+        "price": 450,
         "aged_days": 11520,
         "total_aged_days": 24480
       },
       "iridium_quality(x_2)": {
-        "price": null,
+        "price": 600,
         "aged_days": 24480,
         "total_aged_days": 48960
       }
@@ -1908,13 +1926,19 @@
       "items": [
         "Pam requests a Pale Ale by mail on the 14th of Summer in the \"Pam Is Thirsty\" quest.  The reward is 350g and 1 Friendship heart."
       ]
-    }
+    },
+    "processing_min": 300
   },
   "pine_tar": {
     "source": [
       "Crafting Wood Chipper (0.66%)"
     ],
-    "season": "All",
+    "season": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
     "energy": "Inedible",
     "sell_prices": {
       "base": {
@@ -1929,7 +1953,6 @@
       }
     },
     "equipment": "Tapper Heavy Tapper",
-    "processing_time": 2880,
     "ingredients": {},
     "villager_reactions": {
       "like": [
@@ -1978,7 +2001,8 @@
       "text": "One Pine Tar may be requested by Woodskip in a Fish Pond quest to increase the capacity of the pond from 5 to 7."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 2880
   },
   "raisins": {
     "source": [
@@ -1992,7 +2016,6 @@
     },
     "sell_price": 600,
     "equipment": "Dehydrator",
-    "processing_time": 1740,
     "ingredients": {
       "grape": 5
     },
@@ -2044,15 +2067,15 @@
       "text": "Raisins are not used in any quests."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 1740
   },
   "smoked_fish": {
     "source": [
       "Artisan Goods"
     ],
-    "sell_price": null,
+    "sell_price": 2,
     "equipment": "Fish Smoker",
-    "processing_time": 50.0,
     "ingredients": {
       "any_fish": 1,
       "coal": 1
@@ -2103,7 +2126,8 @@
       "text": "One Smoked Fish is requested by the Raccoon as part of their first request and may be requested as part of any request starting with the sixth."
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 50.0
   },
   "truffle_oil": {
     "source": [
@@ -2131,7 +2155,6 @@
       }
     },
     "equipment": "Oil Maker",
-    "processing_time": 360,
     "ingredients": {
       "truffle": 1
     },
@@ -2186,7 +2209,8 @@
       ]
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 360
   },
   "void_mayonnaise": {
     "null": {
@@ -2217,7 +2241,6 @@
       }
     },
     "equipment": "Mayonnaise Machine",
-    "processing_time": 180,
     "ingredients": {
       "void_egg": 1
     },
@@ -2270,7 +2293,8 @@
       ]
     },
     "buff(s)": null,
-    "buff_duration": null
+    "buff_duration": null,
+    "processing_min": 180
   },
   "wine": {
     "source": [
@@ -2283,7 +2307,6 @@
       "artisan(+40%)": {}
     },
     "equipment": "Keg",
-    "processing_time": 10080,
     "ingredients": {
       "any_fruit": 1
     },
@@ -2297,16 +2320,16 @@
         }
       },
       "silver_quality(x_1_25)": {
-        "price": null,
+        "price": 3,
         "aged_days": 20160
       },
       "gold_quality(x_1_5)": {
-        "price": null,
+        "price": 3,
         "aged_days": 20160,
         "total_aged_days": 40320
       },
       "iridium_quality(x_2)": {
-        "price": null,
+        "price": 3,
         "aged_days": 40320,
         "total_aged_days": 80640
       }
@@ -2362,6 +2385,7 @@
     },
     "quests": {
       "text": "One Wine (of any type) may be requested by Blobfish in a Fish Pond quest to increase the capacity of the pond from 5 to 7."
-    }
+    },
+    "processing_min": 10080
   }
 }

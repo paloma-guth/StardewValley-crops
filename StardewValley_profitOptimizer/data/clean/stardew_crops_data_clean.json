@@ -1,11 +1,10 @@
 {
   "amaranth": {
     "seed": "Amaranth Seeds",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "xp": null,
+    "xp": 21,
     "energy": {
       "normal": 50,
       "silver": 70,
@@ -128,17 +127,17 @@
       "items": [
         "Amaranth is requested by Marnie in a letter on the 3rd of Fall for the \"Cow's Delight\" Quest.  The reward is 500g and 1 Friendship heart."
       ]
-    }
+    },
+    "growth_day": 7
   },
   "ancient_fruit": {
     "seed": "Ancient Seeds",
-    "growth_time": null,
     "season": [
       "Spring",
       "Summer",
       "Fall"
     ],
-    "xp": null,
+    "xp": 38,
     "energy": null,
     "sell_prices": {
       "base": {
@@ -229,15 +228,15 @@
     },
     "quests": {
       "text": "Ancient Fruit is not used in any quests."
-    }
+    },
+    "growth_day": 28
   },
   "artichoke": {
     "seed": "Artichoke Seeds",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "xp": null,
+    "xp": 22,
     "energy": {
       "normal": 30,
       "silver": 42,
@@ -387,15 +386,15 @@
       "items": [
         "Artichoke may be randomly requested in Fall (year 2+) at the \"Help Wanted\" board outside Pierre's General Store for a reward of 480g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 8
   },
   "beet": {
     "seed": "Beet Seeds",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "xp": null,
+    "xp": 16,
     "energy": {
       "normal": 30,
       "silver": 42,
@@ -527,15 +526,15 @@
       "items": [
         "10 Beets are needed for the 2nd part of \"The Mysterious Qi\" Quest."
       ]
-    }
+    },
+    "growth_day": 6
   },
   "blue_jazz": {
     "seed": "Jazz Seeds",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "xp": null,
+    "xp": 10,
     "energy": {
       "normal": 45,
       "silver": 63,
@@ -655,15 +654,15 @@
     },
     "quests": {
       "text": "Blue Jazz is not used in any quests."
-    }
+    },
+    "growth_day": 7
   },
   "blueberry": {
     "seed": "Blueberry Seeds",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "xp": null,
+    "xp": 10,
     "energy": {
       "normal": 25,
       "silver": 35,
@@ -823,15 +822,15 @@
     },
     "quests": {
       "text": "Blueberry is not used in any quests."
-    }
+    },
+    "growth_day": 13
   },
   "bok_choy": {
     "seed": "Bok Choy Seeds",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "xp": null,
+    "xp": 14,
     "energy": {
       "normal": 25,
       "silver": 35,
@@ -961,15 +960,15 @@
       "items": [
         "Bok Choy may be randomly requested in Fall at the \"Help Wanted\" board outside Pierre's General Store for a reward of 240g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 4
   },
   "broccoli": {
     "seed": "Broccoli Seeds",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "xp": null,
+    "xp": 13,
     "energy": {
       "normal": 63,
       "silver": 88,
@@ -1067,19 +1066,19 @@
     },
     "quests": {
       "text": "Broccoli is not used in any quests."
-    }
+    },
+    "growth_day": 8
   },
   "cactus_fruit": {
     "source": "Foraging in the Desert Oasis",
     "seed": "Cactus Seeds",
-    "growth_time": null,
     "season": [
       "Spring",
       "Summer",
       "Fall",
       "Winter"
     ],
-    "xp": null,
+    "xp": 0,
     "energy": {
       "normal": 75,
       "silver": 105,
@@ -1199,15 +1198,15 @@
         "Cactus Fruit may be randomly requested after the player has completed the Vault Bundles at the \"Help Wanted\" board outside Pierre's General Store for a reward of 225g and 150 Friendship points.",
         "3 Cactus Fruit may be requested by Sandfish or Scorpion Carp in a Fish Pond quest to increase the capacity of the pond from 3 to 5."
       ]
-    }
+    },
+    "growth_day": 12
   },
   "carrot": {
     "seed": "Carrot Seeds",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "xp": null,
+    "xp": 8,
     "energy": {
       "normal": 75,
       "silver": 105,
@@ -1305,15 +1304,15 @@
     },
     "quests": {
       "text": "Carrot is not used in any quests."
-    }
+    },
+    "growth_day": 3
   },
   "cauliflower": {
     "seed": "Cauliflower Seeds",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "xp": null,
+    "xp": 23,
     "energy": {
       "normal": 75,
       "silver": 105,
@@ -1440,17 +1439,17 @@
         "Jodi will request a fresh cauliflower by mail on Spring 19th, for the \"Jodi's Request\" Quest.  The reward is 350g and 1 Friendship heart.",
         "Cauliflower may be randomly requested in Spring at the \"Help Wanted\" board outside Pierre's General Store for a reward of 525g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 12
   },
   "coffee_bean": {
     "source": "Dust Sprite • Traveling Cart",
     "seed": "Coffee Bean",
-    "growth_time": null,
     "season": [
       "Spring",
       "Summer"
     ],
-    "xp": null,
+    "xp": 4,
     "energy": null,
     "coffee_bean": {
       "normal": 15,
@@ -1509,16 +1508,16 @@
     },
     "quests": {
       "text": "Five Coffee Beans may be requested by Blobfish in a Fish Pond quest to increase the capacity of the pond from 3 to 5."
-    }
+    },
+    "growth_day": 10
   },
   "corn": {
     "seed": "Corn Seeds",
-    "growth_time": null,
     "season": [
       "Summer",
       "Fall"
     ],
-    "xp": null,
+    "xp": 10,
     "energy": {
       "normal": 25,
       "silver": 35,
@@ -1657,15 +1656,15 @@
       "items": [
         "Corn may be randomly requested in Fall at the \"Help Wanted\" board outside Pierre's General Store for a reward of 150g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 14
   },
   "cranberries": {
     "seed": "Cranberry Seeds",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "xp": null,
+    "xp": 14,
     "energy": {
       "normal": 38,
       "silver": 53,
@@ -1876,15 +1875,15 @@
     },
     "quests": {
       "text": "Cranberries are not used in any quests."
-    }
+    },
+    "growth_day": 7
   },
   "eggplant": {
     "seed": "Eggplant Seeds",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "xp": null,
+    "xp": 12,
     "energy": {
       "normal": 20,
       "silver": 28,
@@ -2041,15 +2040,15 @@
       "items": [
         "Eggplant may be randomly requested in Fall at the \"Help Wanted\" board outside Pierre's General Store for a reward of 180g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 5
   },
   "fairy_rose": {
     "seed": "Fairy Seeds",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "xp": null,
+    "xp": 29,
     "energy": {
       "normal": 45,
       "silver": 63,
@@ -2155,15 +2154,15 @@
     },
     "quests": {
       "text": "Fairy Rose is not used in any quests."
-    }
+    },
+    "growth_day": 12
   },
   "garlic": {
     "seed": "Garlic Seeds",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "xp": null,
+    "xp": 12,
     "energy": {
       "normal": 20,
       "silver": 28,
@@ -2319,7 +2318,7 @@
             "level": 6
           }
         ],
-        "sell_price": null
+        "sell_price": 0
       }
     },
     "bundles": {
@@ -2329,16 +2328,16 @@
       "items": [
         "A fully-grown and unharvested Garlic is required for Gourmand Frog's puzzle on Ginger Island."
       ]
-    }
+    },
+    "growth_day": 4
   },
   "grape": {
     "source": "Foraging • Farming",
     "seed": "Summer Seeds (Summer) Grape Starter (Fall)",
-    "growth_time": null,
     "season": [
       "Summer (summer seeds and foraging) fall (grape starter)"
     ],
-    "xp": null,
+    "xp": 2,
     "energy": {
       "normal": 38,
       "silver": 53,
@@ -2470,15 +2469,15 @@
       "items": [
         "The Grape may be randomly requested in Summer at the \"Help Wanted\" board outside Pierre's General Store for a reward of 240g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 7
   },
   "green_bean": {
     "seed": "Bean Starter",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "xp": null,
+    "xp": 9,
     "energy": {
       "normal": 25,
       "silver": 35,
@@ -2610,15 +2609,15 @@
       "items": [
         "The Green Bean may be randomly requested in Spring at the \"Help Wanted\" board outside Pierre's General Store for a reward of 120g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 10
   },
   "hops": {
     "seed": "Hops Starter",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "xp": null,
+    "xp": 6,
     "energy": {
       "normal": 45,
       "silver": 63,
@@ -2720,15 +2719,15 @@
     },
     "bundles": {
       "text": "Five Hops are one of the options in the Wild Medicine Bundle in the Crafts Room (Remixed)."
-    }
+    },
+    "growth_day": 11
   },
   "hot_pepper": {
     "seed": "Pepper Seeds",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "xp": null,
+    "xp": 9,
     "energy": {
       "normal": 13,
       "silver": 18,
@@ -2923,15 +2922,15 @@
         "George requests a Hot Pepper by mail on the 25th of Summer in the \"Knee Therapy\" Quest.  The reward is 200g and 1 Friendship heart.",
         "Hot Pepper may be randomly requested in Summer at the \"Help Wanted\" board outside Pierre's General Store for a reward of 120g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 5
   },
   "kale": {
     "seed": "Kale Seeds",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "xp": null,
+    "xp": 17,
     "energy": {
       "normal": 50,
       "silver": 70,
@@ -3074,15 +3073,15 @@
       "items": [
         "Kale may be randomly requested in Spring (year 2+) at the \"Help Wanted\" board outside Pierre's General Store for a reward of 330g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 6
   },
   "melon": {
     "seed": "Melon Seeds",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "xp": null,
+    "xp": 27,
     "energy": {
       "normal": 113,
       "silver": 158,
@@ -3241,15 +3240,15 @@
         "Melon may be randomly requested in Summer at the \"Help Wanted\" board outside Pierre's General Store for a reward of 750g and 150 Friendship points.",
         "A fully-grown and unharvested Melon is required for Gourmand Frog's puzzle on Ginger Island."
       ]
-    }
+    },
+    "growth_day": 12
   },
   "parsnip": {
     "seed": "Parsnip Seeds",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "xp": null,
+    "xp": 8,
     "energy": {
       "normal": 25,
       "silver": 35,
@@ -3399,15 +3398,15 @@
         "Cultivate and harvest a Parsnip for the \"Getting Started\" Quest.",
         "Parsnip may be randomly requested in Spring at the \"Help Wanted\" board outside Pierre's General Store for a reward of 105g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 4
   },
   "pineapple": {
     "seed": "Pineapple Seeds",
-    "growth_time": null,
     "season": [
       "All on ginger island summer in the valley"
     ],
-    "xp": null,
+    "xp": 30,
     "energy": {
       "normal": 138,
       "silver": 193,
@@ -3530,15 +3529,15 @@
         "One Pineapple may be requested by Lionfish in a Fish Pond quest to increase the capacity of the pond from 3 to 5.",
         "Caroline may request 100 Pineapples in the \"Island Ingredients\" Special Order. The reward is gold equivalent to 50% of base crop price and the Solar Panel recipe."
       ]
-    }
+    },
+    "growth_day": 14
   },
   "poppy": {
     "seed": "Poppy Seeds",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "xp": null,
+    "xp": 20,
     "energy": {
       "normal": 45,
       "silver": 63,
@@ -3650,15 +3649,15 @@
     },
     "bundles": {
       "text": "A Poppy is used in the Chef's Bundle on the Bulletin Board."
-    }
+    },
+    "growth_day": 7
   },
   "potato": {
     "seed": "Potato Seeds",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "xp": null,
+    "xp": 14,
     "energy": {
       "normal": 25,
       "silver": 35,
@@ -3795,15 +3794,15 @@
         "Twelve Potatos must be kegged for the \"The Strong Stuff\" special order.",
         "The Potato may be randomly requested in Spring at the \"Help Wanted\" board outside Pierre's General Store for a reward of 240g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 6
   },
   "powdermelon": {
     "seed": "Powdermelon Seeds",
-    "growth_time": null,
     "season": [
       "Winter"
     ],
-    "xp": null,
+    "xp": 12,
     "energy": {
       "normal": 63,
       "silver": 88,
@@ -3916,15 +3915,15 @@
     },
     "quests": {
       "text": "Powdermelon is not used in any quests."
-    }
+    },
+    "growth_day": 7
   },
   "pumpkin": {
     "seed": "Pumpkin Seeds",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "xp": null,
+    "xp": 31,
     "energy": null,
     "sell_prices": {
       "base": {
@@ -4107,11 +4106,11 @@
         "Caroline requests a pumpkin by mail on the 19th of Fall in the \"Carving Pumpkins\" Quest.  The reward is 500g and 1 Friendship heart.",
         "Pumpkin may be randomly requested in Fall at the \"Help Wanted\" board outside Pierre's General Store for a reward of 960g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 13
   },
   "qi_fruit": {
     "seed": "Qi Bean",
-    "growth_time": null,
     "season": [
       "Spring",
       "Summer",
@@ -4218,15 +4217,15 @@
       "items": [
         "Mr. Qi requests the player to ship 500 Qi Fruit in 28 days in the \"Qi's Crop\" quest. The reward is 100."
       ]
-    }
+    },
+    "growth_day": 4
   },
   "radish": {
     "seed": "Radish Seeds",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "xp": null,
+    "xp": 15,
     "energy": {
       "normal": 45,
       "silver": 63,
@@ -4372,15 +4371,15 @@
       "items": [
         "The Radish may be randomly requested in Summer at the \"Help Wanted\" board outside Pierre's General Store for a reward of 270g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 6
   },
   "red_cabbage": {
     "seed": "Red Cabbage Seeds",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "xp": null,
+    "xp": 28,
     "energy": {
       "normal": 75,
       "silver": 105,
@@ -4551,15 +4550,15 @@
       "items": [
         "Red Cabbage may be randomly requested in Summer (year 2+) at the \"Help Wanted\" board outside Pierre's General Store for a reward of 780g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 9
   },
   "rhubarb": {
     "seed": "Rhubarb Seeds",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "xp": null,
+    "xp": 26,
     "energy": null,
     "sell_prices": {
       "base": {
@@ -4677,15 +4676,15 @@
     },
     "quests": {
       "text": "Rhubarb is not used in any quests."
-    }
+    },
+    "growth_day": 13
   },
   "starfruit": {
     "seed": "Starfruit Seeds",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "xp": null,
+    "xp": 43,
     "energy": {
       "normal": 125,
       "silver": 175,
@@ -4782,15 +4781,15 @@
       "items": [
         "Kent requests a Starfruit by mail on the 15th of Summer (year 2) in the \"A Soldier's Star\" Quest.  The reward is 500g and 1 Friendship heart."
       ]
-    }
+    },
+    "growth_day": 13
   },
   "strawberry": {
     "seed": "Strawberry Seeds",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "xp": null,
+    "xp": 18,
     "energy": {
       "normal": 50,
       "silver": 70,
@@ -4904,15 +4903,15 @@
     },
     "quests": {
       "text": "Strawberry is not used in any quests."
-    }
+    },
+    "growth_day": 8
   },
   "summer_spangle": {
     "seed": "Spangle Seeds",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "xp": null,
+    "xp": 15,
     "energy": {
       "normal": 45,
       "silver": 63,
@@ -5006,15 +5005,15 @@
     },
     "quests": {
       "text": "Summer Spangle is not used in any quests."
-    }
+    },
+    "growth_day": 8
   },
   "summer_squash": {
     "seed": "Summer Squash Seeds",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "xp": null,
+    "xp": 9,
     "energy": {
       "normal": 63,
       "silver": 88,
@@ -5112,16 +5111,16 @@
     },
     "quests": {
       "text": "Summer Squash is not used in any quests."
-    }
+    },
+    "growth_day": 6
   },
   "sunflower": {
     "seed": "Sunflower Seeds",
-    "growth_time": null,
     "season": [
       "Summer",
       "Fall"
     ],
-    "xp": null,
+    "xp": 5,
     "energy": {
       "normal": 45,
       "silver": 63,
@@ -5225,18 +5224,18 @@
     },
     "quests": {
       "text": "Sunflower is not used in any quests."
-    }
+    },
+    "growth_day": 8
   },
   "sweet_gem_berry": {
     "null": {
       "null": null
     },
     "seed": "Rare Seed",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "xp": null,
+    "xp": 64,
     "energy": null,
     "regrowth": {
       "regrows": false,
@@ -5285,15 +5284,15 @@
     },
     "quests": {
       "text": "Sweet Gem Berry is not used in any quests."
-    }
+    },
+    "growth_day": 24
   },
   "taro_root": {
     "seed": "Taro Tuber",
-    "growth_time": null,
     "season": [
       "All on ginger island summer in the valley"
     ],
-    "xp": null,
+    "xp": 16,
     "energy": {
       "normal": 38,
       "silver": 53,
@@ -5411,17 +5410,17 @@
         "Ten Taro Roots may be requested by Blue Discus in a Fish Pond quest to increase the capacity of the pond from 5 to 10.",
         "Caroline may request 100 Taro Roots in the \"Island Ingredients\" Special Order. The reward is gold equivalent to 50% of base crop price and the Solar Panel recipe."
       ]
-    }
+    },
+    "growth_day": 10
   },
   "tea_leaves": {
     "seed": "Tea Sapling",
-    "growth_time": null,
     "season": [
       "Spring",
       "Summer",
       "Fall"
     ],
-    "xp": null,
+    "xp": 0,
     "energy": null,
     "sell_prices": {
       "base": {
@@ -5502,15 +5501,15 @@
     },
     "quests": {
       "text": "One Tea Leaves may be requested by Woodskip in a Fish Pond quest to increase the capacity of the pond from 7 to 10."
-    }
+    },
+    "growth_day": 20
   },
   "tomato": {
     "seed": "Tomato Seeds",
-    "growth_time": null,
     "season": [
       "Summer"
     ],
-    "xp": null,
+    "xp": 12,
     "energy": {
       "normal": 20,
       "silver": 28,
@@ -5809,15 +5808,15 @@
     },
     "quests": {
       "text": "The Tomato may be randomly requested in Summer at the \"Help Wanted\" board outside Pierre's General Store for a reward of 180g and 150 Friendship points."
-    }
+    },
+    "growth_day": 11
   },
   "tulip": {
     "seed": "Tulip Bulb",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "xp": null,
+    "xp": 7,
     "energy": {
       "normal": 45,
       "silver": 63,
@@ -5911,15 +5910,15 @@
     },
     "quests": {
       "text": "Tulip is not used in any quests."
-    }
+    },
+    "growth_day": 6
   },
   "unmilled_rice": {
     "seed": "Rice Shoot",
-    "growth_time": null,
     "season": [
       "Spring"
     ],
-    "xp": null,
+    "xp": 7,
     "energy": {
       "normal": 3,
       "silver": 4,
@@ -6032,16 +6031,16 @@
       "items": [
         "Unmilled Rice may be randomly requested in Spring at the \"Help Wanted\" board outside Pierre's General Store for a reward of 90g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 8
   },
   "wheat": {
     "seed": "Wheat Seeds",
-    "growth_time": null,
     "season": [
       "Summer",
       "Fall"
     ],
-    "xp": null,
+    "xp": 6,
     "energy": null,
     "sell_prices": {
       "base": {
@@ -6148,15 +6147,15 @@
         "Wheat may be randomly requested in Summer at the \"Help Wanted\" board outside Pierre's General Store for a reward of 75g and 150 Friendship points.",
         "A fully-grown and unharvested Wheat is required for Gourmand Frog's puzzle on Ginger Island."
       ]
-    }
+    },
+    "growth_day": 4
   },
   "yam": {
     "seed": "Yam Seeds",
-    "growth_time": null,
     "season": [
       "Fall"
     ],
-    "xp": null,
+    "xp": 22,
     "energy": {
       "normal": 45,
       "silver": 63,
@@ -6310,6 +6309,7 @@
       "items": [
         "Yam may be randomly requested in Fall at the \"Help Wanted\" board outside Pierre's General Store for a reward of 480g and 150 Friendship points."
       ]
-    }
+    },
+    "growth_day": 10
   }
 }

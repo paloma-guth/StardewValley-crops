@@ -19,7 +19,7 @@ class DataCleaner:
         return minutes + (seconds / 100)
 
 
-    # Delete keys - entire "rows"
+    # Delete keys
     def delete_keys(self, keys: List[str]): 
         for crop_name, crop_info in self.data.items(): 
             for key in keys:
@@ -37,14 +37,14 @@ class DataCleaner:
                             crop_info[key] = None
                             continue
 
-                        # Handle ranges like "120-1,000"
+                        #ranges like 120-1,000
                         if "-" in val:
                             nums = re.findall(r'\d+', val.replace(",", ""))
                             if len(nums) == 2:
                                 crop_info[key] = (int(nums[0]), int(nums[1]))
                                 continue
 
-                        # Handle multiple values like "80, 100, 200"
+                        # multiple values like 80, 100, 200
                         if "," in val:
                             nums = re.findall(r'\d+', val.replace(",", " "))
                             crop_info[key] = [int(n) for n in nums]
@@ -193,7 +193,6 @@ class DataCleaner:
             "total": "28 Days"
         }
         """
-        #if seasons = All in put all the seasons in the list
-        
+        #if seasons = All in put all the seasons in the list     
 
     # Quests and Bundles - NLP to get useful info - future
