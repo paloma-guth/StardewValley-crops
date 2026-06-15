@@ -10,8 +10,18 @@
       "normal": 45
     },
     "sell_prices": {
-      "base": {},
-      "artisan(+40%)": {}
+      "base": {
+        "multiplier": 1.0,
+        "base": "Base Fish Price",
+        "bonus": 60,
+        "raw": "1 × Base Fish Price + 60"
+      },
+      "artisan(+40%)": {
+        "multiplier": 1.4,
+        "base": "Base Aged Roe Price",
+        "bonus": 0,
+        "raw": "1.4 × Base Aged Roe Price"
+      }
     },
     "equipment": "Preserves Jar",
     "ingredients": {
@@ -113,17 +123,17 @@
       },
       "silver_quality(x_1_25)": {
         "price": 250,
-        "aged_days": 10080
+        "aged_days": 7
       },
       "gold_quality(x_1_5)": {
         "price": 300,
-        "aged_days": 10080,
-        "total_aged_days": 20160
+        "aged_days": 7,
+        "total_aged_days": 14
       },
       "iridium_quality(x_2)": {
         "price": 400,
-        "aged_days": 20160,
-        "total_aged_days": 40320
+        "aged_days": 14,
+        "total_aged_days": 28
       }
     },
     "villager_reactions": {
@@ -307,17 +317,17 @@
       },
       "silver_quality(x_1_25)": {
         "price": 287,
-        "aged_days": 4320
+        "aged_days": 3
       },
       "gold_quality(x_1_5)": {
         "price": 345,
-        "aged_days": 5760,
-        "total_aged_days": 10080
+        "aged_days": 4,
+        "total_aged_days": 7
       },
       "iridium_quality(x_2)": {
         "price": 460,
-        "aged_days": 10080,
-        "total_aged_days": 20160
+        "aged_days": 7,
+        "total_aged_days": 14
       }
     },
     "villager_reactions": {
@@ -875,17 +885,17 @@
       },
       "silver_quality(x_1_25)": {
         "price": 500,
-        "aged_days": 4320
+        "aged_days": 3
       },
       "gold_quality(x_1_5)": {
         "price": 600,
-        "aged_days": 5760,
-        "total_aged_days": 10080
+        "aged_days": 4,
+        "total_aged_days": 7
       },
       "iridium_quality(x_2)": {
         "price": 800,
-        "aged_days": 10080,
-        "total_aged_days": 20160
+        "aged_days": 7,
+        "total_aged_days": 14
       }
     },
     "villager_reactions": {
@@ -1123,8 +1133,18 @@
       "Artisan Goods"
     ],
     "sell_prices": {
-      "base": {},
-      "artisan(+40%)": {}
+      "base": {
+        "multiplier": 2.25,
+        "base": "Base Vegetable",
+        "bonus": 0,
+        "raw": "2.25 × Base Vegetable"
+      },
+      "artisan(+40%)": {
+        "multiplier": 1.4,
+        "base": "Base Juice Price",
+        "bonus": 0,
+        "raw": "1.4 × Base Juice Price"
+      }
     },
     "equipment": "Keg",
     "ingredients": {
@@ -1417,17 +1437,17 @@
       },
       "silver_quality(x_1_25)": {
         "price": 375,
-        "aged_days": 10080
+        "aged_days": 7
       },
       "gold_quality(x_1_5)": {
         "price": 450,
-        "aged_days": 10080,
-        "total_aged_days": 20160
+        "aged_days": 7,
+        "total_aged_days": 14
       },
       "iridium_quality(x_2)": {
         "price": 600,
-        "aged_days": 20160,
-        "total_aged_days": 40320
+        "aged_days": 14,
+        "total_aged_days": 28
       }
     },
     "villager_reactions": {
@@ -1498,13 +1518,13 @@
     },
     "sell_prices": {
       "base": {
-        "null": {
-          "null": null
+        "mystic_syrup": {
+          "normal": 1000
         }
       },
       "tapper(+25%)": {
-        "null": {
-          "null": null
+        "mystic_syrup": {
+          "normal": 1250
         }
       }
     },
@@ -1749,17 +1769,17 @@
       },
       "silver_quality(x_1_25)": {
         "price": 375,
-        "aged_days": 12960
+        "aged_days": 9
       },
       "gold_quality(x_1_5)": {
         "price": 450,
-        "aged_days": 11520,
-        "total_aged_days": 24480
+        "aged_days": 8,
+        "total_aged_days": 17
       },
       "iridium_quality(x_2)": {
         "price": 600,
-        "aged_days": 24480,
-        "total_aged_days": 48960
+        "aged_days": 17,
+        "total_aged_days": 34
       }
     },
     "villager_reactions": {
@@ -2193,8 +2213,18 @@
     "buff(s)": null,
     "buff_duration": null,
     "sell_prices": {
-      "base": {},
-      "artisan(+40%)": {}
+      "base": {
+        "multiplier": 3.0,
+        "base": "Base Fruit Price",
+        "bonus": 0,
+        "raw": "3 × Base Fruit Price"
+      },
+      "artisan(+40%)": {
+        "multiplier": 1.4,
+        "base": "Base Wine Price",
+        "bonus": 0,
+        "raw": "1.4 × Base Wine Price"
+      }
     },
     "equipment": "Keg",
     "ingredients": {
@@ -2204,9 +2234,9 @@
       "normal_quality": {
         "price": {
           "multiplier": 3.0,
-          "base": "FruitBase Sell Price",
+          "base": "Fruit Base Sell Price",
           "bonus": 0,
-          "raw": "3 ×FruitBase Sell Price"
+          "raw": "3 × FruitBase Sell Price"
         }
       },
       "silver_quality(x_1_25)": {
@@ -2216,7 +2246,7 @@
           "bonus": 0,
           "raw": "(3 × Base) × 1.25"
         },
-        "aged_days": 20160
+        "aged_days": 14
       },
       "gold_quality(x_1_5)": {
         "price": {
@@ -2225,8 +2255,8 @@
           "bonus": 0,
           "raw": "(3 × Base) × 1.50"
         },
-        "aged_days": 20160,
-        "total_aged_days": 40320
+        "aged_days": 14,
+        "total_aged_days": 28
       },
       "iridium_quality(x_2)": {
         "price": {
@@ -2235,8 +2265,8 @@
           "bonus": 0,
           "raw": "(3 × Base) × 2"
         },
-        "aged_days": 40320,
-        "total_aged_days": 80640
+        "aged_days": 28,
+        "total_aged_days": 56
       }
     },
     "villager_reactions": {

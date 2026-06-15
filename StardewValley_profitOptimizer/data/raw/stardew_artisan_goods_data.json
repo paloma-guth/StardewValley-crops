@@ -8,8 +8,8 @@
       "normal": 45
     },
     "Sell Prices": {
-      "Base": {},
-      "Artisan(+40%)": {}
+      "Base": "1 × Base Fish Price + 60",
+      "Artisan(+40%)": "1.4 × Base Aged Roe Price"
     },
     "Equipment": "Preserves Jar",
     "Processing Time": "4000m (3-4 days)",
@@ -1135,8 +1135,8 @@
   "Juice": {
     "Source": "Artisan Goods",
     "Sell Prices": {
-      "Base": {},
-      "Artisan(+40%)": {}
+      "Base": "2.25 × Base Vegetable ",
+      "Artisan(+40%)": "1.4 × Base Juice Price"
     },
     "Equipment": "Keg",
     "Processing Time": "6000m (≈4d)",
@@ -1476,13 +1476,13 @@
     },
     "Sell Prices": {
       "Base": {
-        "null": {
-          "null": null
+        "Mystic Syrup": {
+          "normal": 1000
         }
       },
       "Tapper(+25%)": {
-        "null": {
-          "null": null
+        "Mystic Syrup": {
+          "normal": 1250
         }
       }
     },
@@ -2103,8 +2103,8 @@
     "Buff(s)": "Tipsy Speed (−1)",
     "Buff Duration": "30s",
     "Sell Prices": {
-      "Base": {},
-      "Artisan(+40%)": {}
+      "Base": "3 × Base Fruit Price",
+      "Artisan(+40%)": "1.4 × Base Wine Price"
     },
     "Equipment": "Keg",
     "Processing Time": "10,000m (≈7d)",

@@ -273,18 +273,18 @@ class DataCleaner:
                 for quality, details in aged_prices.items():
                     # Price
                     if "price" in details:
-                        details["price"] = self.to_int(details["price"])
+                        details["price"] = self._parse_price_structure(details["price"])
 
                     # Aged days
                     aged_str = details.get("aged")
                     if aged_str:
-                        details["aged_days"] = self.parse_duration(aged_str)
+                        details["aged_days"] = self.to_int(aged_str)
                         details.pop("aged", None)
 
                     # Total days
                     total_str = details.get("total")
                     if total_str:
-                        details["total_aged_days"] = self.parse_duration(total_str)
+                        details["total_aged_days"] = self.to_int(total_str)
                         details.pop("total", None)
 
             # Tools 
@@ -415,6 +415,7 @@ class DataCleaner:
                 price_val[k] = self._parse_price_structure(v)
             return price_val
         return price_val
+    
     def _parse_ingredients(self, ingredients) -> Dict[str, int]: 
         result = {}
     
