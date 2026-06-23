@@ -285,19 +285,6 @@ def load_artisan_goods() -> pd.DataFrame:
                         "raw_string": price_val.get("raw") if is_formula_dict else None
                     })
 
-        aged_block = data.get("aged_price") or {}
-        for qual_key, qual_data in aged_block.items():
-            qual_clean = re.sub(r"_quality.*", "", qual_key).replace("_", " ").title() if isinstance(qual_key, str) else qual_key
-            
-            if isinstance(qual_data, dict):
-                price_val = qual_data.get("price", {})
-                
-                price_rows.append({
-                    "good_name": name,
-                    "quality": qual_clean if isinstance(qual_clean, str) and qual_clean.lower() in ["normal", "silver", "gold", "iridium"] else "Unknown",
-                    "aged_days": qual_data.get("aged_days"),
-                    "sell_price": price_val 
-                })
 
     df_base = pd.DataFrame(base_rows)
     df_prices = pd.DataFrame(price_rows)
